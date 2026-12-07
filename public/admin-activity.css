@@ -1,0 +1,229 @@
+.activity-heading,
+.activity-card-heading,
+.activity-pagination,
+.activity-new {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+.activity-heading h3 {
+  margin: 0;
+}
+.activity-heading p {
+  margin: 7px 0;
+  font-size: 0.84rem;
+}
+.activity-filters {
+  display: grid;
+  grid-template-columns: minmax(180px, 2fr) repeat(3, minmax(120px, 1fr));
+  gap: 12px;
+  margin-top: 18px;
+  padding: 16px;
+  background: linear-gradient(135deg, #f5fbf7, #edf8f1);
+  border: 1px solid #dce9e3;
+  border-radius: 14px;
+}
+.activity-filters label,
+.activity-pagination label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: #345741;
+  min-width: 0;
+}
+.activity-filters input,
+.activity-filters select,
+.activity-pagination select {
+  width: 100%;
+  min-width: 0;
+  min-height: 40px;
+  padding: 8px 10px;
+  border: 1px solid #cddfd3;
+  background: #fff;
+  border-radius: 9px;
+  color: #183c28;
+}
+.activity-filters input:focus-visible,
+.activity-filters select:focus-visible {
+  outline: 2px solid #239e5b;
+  outline-offset: 2px;
+}
+.activity-custom {
+  display: flex;
+  gap: 12px;
+  grid-column: 1/-1;
+}
+.activity-custom label {
+  flex: 1;
+  max-width: 240px;
+}
+.activity-custom[hidden],
+.activity-new[hidden] {
+  display: none;
+}
+.activity-filter-actions {
+  display: flex;
+  gap: 8px;
+  align-items: end;
+  grid-column: 1/-1;
+}
+.activity-disclosure {
+  font-size: 0.75rem;
+  line-height: 1.6;
+}
+.activity-new {
+  padding: 12px;
+  background: #e9f9ee;
+  border: 1px solid #a8d9b8;
+  border-radius: 10px;
+  margin: 14px 0;
+  font-size: 0.85rem;
+}
+#activity-message {
+  font-size: 0.85rem;
+  overflow-wrap: anywhere;
+}
+#activity-list {
+  min-width: 0;
+}
+.activity-group {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  color: #526b5b;
+  margin: 22px 0 10px;
+}
+.activity-card {
+  border: 1px solid #e0ebe4;
+  border-radius: 13px;
+  background: #fff;
+  box-shadow: 0 2px 6px #17342208;
+  padding: 16px;
+  margin-bottom: 10px;
+  overflow-wrap: anywhere;
+}
+.activity-card-heading {
+  justify-content: flex-start;
+  gap: 8px;
+}
+.activity-card-heading h4 {
+  font-size: 0.92rem;
+  margin: 0;
+  flex: 1;
+  min-width: 150px;
+}
+.activity-level,
+.activity-category {
+  padding: 4px 8px;
+  border-radius: 7px;
+  font-size: 0.68rem;
+  font-weight: 700;
+  background: #edf5ef;
+  color: #3f6250;
+}
+.level-warning {
+  background: #fff5d9;
+  color: #7e5b07;
+}
+.level-error {
+  background: #fff0ee;
+  color: #9c332b;
+}
+.level-security {
+  background: #eef0fc;
+  color: #4548a0;
+}
+.activity-card time {
+  display: block;
+  color: #617167;
+  font-size: 0.75rem;
+  margin-top: 7px;
+}
+.activity-description {
+  font-size: 0.82rem;
+  margin: 12px 0;
+  color: #46634f;
+}
+.activity-details {
+  display: grid;
+  grid-template-columns: 140px minmax(0, 1fr);
+  gap: 6px 14px;
+  font-size: 0.8rem;
+  margin: 12px 0;
+}
+.activity-details dt {
+  color: #647769;
+}
+.activity-details dd {
+  margin: 0;
+  color: #244631;
+}
+.activity-reference {
+  font-size: 0.73rem;
+}
+.activity-state {
+  padding: 28px 14px;
+  text-align: center;
+  background: #f7fbf8;
+  border-radius: 12px;
+  color: #526b5b;
+}
+.activity-pagination {
+  border-top: 1px solid #e0ebe4;
+  padding-top: 16px;
+  margin-top: 20px;
+  font-size: 0.8rem;
+}
+.activity-pagination label {
+  flex-direction: row;
+  align-items: center;
+}
+.activity-pagination select {
+  width: 70px;
+}
+.activity-pagination > div {
+  display: flex;
+  gap: 8px;
+}
+@media (max-width: 900px) {
+  .activity-filters {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .activity-search {
+    grid-column: 1/-1;
+  }
+}
+@media (max-width: 480px) {
+  .activity-filters {
+    grid-template-columns: minmax(0, 1fr);
+    padding: 12px;
+  }
+  .activity-details {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 3px;
+  }
+  .activity-details dd {
+    margin-bottom: 8px;
+  }
+  .activity-card {
+    padding: 12px;
+  }
+  .activity-pagination {
+    align-items: flex-start;
+  }
+  .activity-custom {
+    flex-direction: column;
+  }
+  .activity-custom label {
+    max-width: none;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  #activity-panel * {
+    scroll-behavior: auto;
+  }
+}

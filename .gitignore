@@ -1,0 +1,53 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+.output
+.vinxi
+.tanstack/**
+.nitro
+.tmp-waste-*/
+*.local
+ai/.venv/
+ai/models/*.torchscript
+__pycache__/
+.tmp-cctv-browser-tests/
+.tmp-mobile-gps-export/
+
+# Wrangler / Cloudflare
+.wrangler/
+.dev.vars
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Local credentials and temporary development artifacts
+.env
+.env.*
+!.env.example
+!.env.cctv.example
+.tmp-*/
+
+# Temporary scratch files and folders
+.tmp-*
+
+# Local service configuration and scratch files
+/supabase/.temp/
+/mobile/google-services.json
+/tmp/

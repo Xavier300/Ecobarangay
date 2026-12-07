@@ -1,0 +1,188 @@
+.attention-controls,
+.attention-filters,
+.attention-actions,
+.attention-record-top {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+#notifications-menu {
+  width: min(370px, calc(100vw - 28px));
+  max-height: min(600px, 75vh);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+header #notifications-menu p {
+  display: block;
+}
+@media (max-width: 600px) {
+  #notifications-menu,
+  #settings-menu {
+    position: fixed;
+    top: 120px;
+    right: 14px;
+    left: 14px;
+    width: auto;
+    max-height: calc(100dvh - 140px);
+  }
+}
+#notifications-summary .notification-preview {
+  display: grid;
+  gap: 6px;
+  padding: 12px 8px;
+  border-bottom: 1px solid #dcebe2;
+  overflow-wrap: anywhere;
+  min-height: 44px;
+}
+.notification-preview .attention-priority {
+  justify-self: start;
+}
+.notification-preview small,
+#notifications-status {
+  color: #506c61;
+  font-size: 12px;
+  line-height: 1.5;
+}
+.notification-categories {
+  margin-top: 8px;
+}
+#settings-menu a,
+#notifications-menu > a,
+#notifications-refresh {
+  min-height: 44px;
+}
+.header-popover :is(a, button):focus-visible {
+  outline: 2px solid #239e5b;
+  outline-offset: -2px;
+  border-radius: 7px;
+}
+.attention-controls {
+  justify-content: space-between;
+  margin: 18px 0;
+}
+.attention-filters button,
+.attention-action {
+  border: 1px solid #c6dfd0;
+  background: #fff;
+  color: #175c3a;
+  border-radius: 10px;
+  padding: 9px 13px;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+  text-decoration: none;
+}
+.attention-filters button[aria-pressed="true"] {
+  background: #197c48;
+  color: white;
+  border-color: #197c48;
+}
+.attention-status,
+.attention-meta,
+.attention-limitations {
+  font-size: 13px;
+  color: #506c61;
+  overflow-wrap: anywhere;
+}
+.attention-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+.attention-record {
+  min-width: 0;
+  border: 1px solid #dcebe2;
+  border-radius: 16px;
+  padding: 20px;
+  background: linear-gradient(145deg, #fff, #f6fbf8);
+  box-shadow: 0 3px 12px #143c2710;
+  overflow-wrap: anywhere;
+}
+.attention-record-top {
+  justify-content: space-between;
+  align-items: flex-start;
+}
+.attention-record h4 {
+  font-size: 16px;
+  margin: 0;
+  flex: 1;
+  min-width: 0;
+}
+.attention-priority {
+  border-radius: 8px;
+  padding: 5px 9px;
+  font-size: 12px;
+  font-weight: 700;
+  background: #edf5f0;
+  color: #38694e;
+}
+.attention-priority.critical {
+  color: #a32b2b;
+  background: #fff0ee;
+}
+.attention-priority.high {
+  color: #80590c;
+  background: #fff5d9;
+}
+.attention-record dl {
+  display: grid;
+  grid-template-columns: minmax(95px, auto) minmax(0, 1fr);
+  gap: 6px 14px;
+  font-size: 13px;
+  margin: 16px 0;
+}
+.attention-record dt {
+  color: #506c61;
+}
+.attention-record dd {
+  margin: 0;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.attention-limitations {
+  margin-top: 20px;
+}
+#notifications-summary {
+  display: grid;
+  gap: 9px;
+}
+#notifications-summary a {
+  color: #175c3a;
+}
+#attention-bell-count {
+  position: absolute;
+  top: -4px;
+  right: -4px;
+  font-size: 10px;
+  min-width: 18px;
+  border-radius: 10px;
+  background: #197c48;
+  color: white;
+  padding: 2px 4px;
+}
+.attention-controls button:disabled {
+  cursor: wait;
+}
+@media (max-width: 900px) {
+  .attention-list {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+@media (max-width: 480px) {
+  .attention-record {
+    padding: 14px;
+  }
+  .attention-filters {
+    gap: 6px;
+  }
+  .attention-filters button {
+    padding: 8px;
+  }
+  .attention-record dl {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .attention-record dd {
+    margin-bottom: 5px;
+  }
+}

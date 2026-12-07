@@ -1,0 +1,746 @@
+<!doctype html>
+<html lang="en">
+<head>
+<link rel="icon" href="/favicon.ico?v=2" type="image/x-icon" />
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Admin Dashboard | EcoBarangay</title>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/admin-zones.css">
+<link rel="stylesheet" href="/admin-activity.css">
+<link rel="stylesheet" href="/admin-attention.css">
+<link rel="stylesheet" href="/admin-invitations.css">
+<style>
+  :root{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;color:#14241a;background:#eaf6ed}
+  *{box-sizing:border-box}body{margin:0}button,select,input{font:inherit}button{cursor:pointer}
+  header{background:#fff;border-bottom:1px solid #e1ebe6;padding:6px 24px;min-height:59px;display:flex;justify-content:space-between;align-items:center;gap:20px}
+  header h1{font-size:1.15rem;margin:0;color:#10251b}header p{display:none}
+  .signout,.portal-link{border:1px solid #dce8e2;background:#f8fbf9;color:#21573a;border-radius:11px;padding:9px 13px;text-decoration:none;font-size:.9rem}.header-actions{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+  main{max-width:1280px;margin:auto;padding:7px 24px 48px}.intro{display:none}
+  h2{font-size:1.35rem;margin:0 0 8px}h3{font-size:1.08rem;margin:0 0 14px}.muted{color:#5c6f60}.intro p{margin:0}
+  .stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin:18px 0}.stat,.panel{background:#fff;border:1px solid #dce9e3;border-radius:16px;box-shadow:0 4px 12px #17342212}
+  .stat{padding:18px;min-height:154px}.stat-icon{display:inline-grid;place-items:center;width:44px;height:44px;border-radius:13px;background:#e0ecff;font-size:1.1rem}.stat:nth-child(2) .stat-icon{background:#ddf6e6}.stat:nth-child(3) .stat-icon{background:#fff5c7}.stat:nth-child(4) .stat-icon{background:#eee9ff}.stat-tag{float:right;margin-top:10px;background:#def5e4;border-radius:7px;padding:3px 9px;font-size:.75rem;font-weight:700}.stat strong{display:block;font-size:1.9rem;color:#10251b;margin-top:12px;line-height:1}.stat span:last-child{display:block;font-size:.9rem;color:#637b6c;margin-top:5px}
+  .layout{display:grid;grid-template-columns:1fr 1fr;gap:16px}.panel{padding:19px;margin-bottom:16px}.layout .panel{height:fit-content}
+  .panel-head{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}.panel-head h3{margin:0}.search,.filter-select{padding:11px 14px;border:1px solid #dce8e2;border-radius:11px;background:#f8fbf9}.search{width:100%;min-width:0}.filters-grid{display:grid;grid-template-columns:minmax(240px,1fr) 128px 144px 124px;gap:12px;margin-top:15px}.filter-select{width:100%}.filters-panel{margin-bottom:18px}.users-panel{margin-bottom:18px}.link-button{border:0;background:none;color:#18563a;font-size:.88rem;font-weight:700;padding:4px}.icon-button{display:inline-grid;place-items:center;width:44px;height:40px;border:1px solid #dce8e2;border-radius:11px;background:#f8fbf9;text-decoration:none;color:#21573a}.header-actions .portal-link,.header-actions .signout{font-size:.78rem}
+  .table-wrap{overflow-x:auto;margin-top:12px}table{width:100%;border-collapse:collapse;text-align:left}th,td{border-bottom:1px solid #edf2ef;padding:14px 12px;font-size:.88rem;vertical-align:middle}th{color:#668371;font-size:.76rem;text-transform:uppercase;letter-spacing:.03em}td small{display:block;color:#53685b}tr:last-child td{border-bottom:0}.user-name{font-weight:700}.badge{display:inline-block;border-radius:8px;padding:4px 10px;background:#ddf5e4;font-size:.78rem;font-weight:700}.badge.admin{background:#e1ecff;color:#3264a2}.badge.collector{background:#fff3cc;color:#715400}.badge.disabled{background:#fee6e6;color:#a42323}.table-footer{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:16px;font-size:.88rem}.pager{display:flex;align-items:center;gap:6px}.pager button{border:0;background:#f5f7f6;border-radius:9px;padding:8px 12px;color:#18563a}.pager button:disabled{opacity:.45;cursor:default}
+  .role,.invite-field{padding:9px;border:1px solid #c9dacc;border-radius:8px;background:#fff;min-width:110px}.save{padding:9px 12px;border:0;border-radius:8px;background:#1e7843;color:white;font-weight:650}.save:disabled{opacity:.5;cursor:default}.invite-form{display:grid;gap:11px}.invite-form label{display:grid;gap:5px;font-size:.86rem;font-weight:650}.invite-form .invite-field{width:100%}
+  .invite-form label[hidden]{display:none}
+  .permission-modal{position:fixed;inset:0;z-index:30;display:grid;place-items:center;background:#10251b99;padding:16px}.permission-modal[hidden]{display:none}.permission-card{width:min(600px,100%);max-height:90vh;overflow:auto;background:#fff;border-radius:16px;padding:22px;box-shadow:0 18px 45px #10251b40}.permission-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin:18px 0}.permission-grid label{display:flex;align-items:center;gap:8px;padding:9px;border:1px solid #dce8e2;border-radius:9px;font-size:.84rem}.permission-grid input{width:18px;height:18px;accent-color:#1e7843}.permission-actions{display:flex;gap:8px;justify-content:flex-end;flex-wrap:wrap}@media(max-width:550px){.permission-grid{grid-template-columns:1fr}}
+  .account-action{padding:9px 12px;border:1px solid #c9dacc;border-radius:8px;background:#fff;color:#245638;font-weight:650;margin-left:6px}.account-action.danger{color:#a12626;border-color:#e5b7b7}.account-action:disabled{opacity:.5;cursor:default}
+  .header-menu{position:relative}.header-popover{position:absolute;right:0;top:calc(100% + 9px);z-index:10;width:min(310px,calc(100vw - 28px));padding:14px;background:#fff;border:1px solid #dce8e2;border-radius:12px;box-shadow:0 12px 30px #17342225}.header-popover[hidden]{display:none}.header-popover strong{display:block;margin-bottom:8px}.header-popover a,.header-popover button{display:block;width:100%;padding:9px 6px;border:0;background:none;color:#21573a;text-align:left;text-decoration:none;font-size:.9rem}.header-popover a:hover,.header-popover button:hover{background:#edf6ee;border-radius:7px}.header-popover .muted{font-size:.85rem}
+  .notice{padding:12px 14px;border-radius:10px;background:#edf6ee;color:#315a3d;font-size:.88rem;line-height:1.5}.notice a{color:#145e32;font-weight:700}.error{background:#feeaea;color:#9c2020}.success{background:#e0f3e5;color:#1e6939}
+  .log{padding:11px 0;border-bottom:1px solid #e5eee6}.log:last-child{border-bottom:0}.log strong{font-size:.88rem}.log small{display:block;color:#68766c;margin-top:3px}.empty{padding:14px 0;color:#66776a}
+  #logs-body{max-height:300px;overflow-y:auto;padding-right:8px;overflow-wrap:anywhere}
+  body{display:grid;grid-template-columns:210px minmax(0,1fr);grid-template-rows:auto minmax(0,1fr);min-height:100vh}
+  .admin-sidebar{grid-column:1;grid-row:1 / span 2;position:sticky;top:0;height:100vh;background:#0a2218;color:#fff;display:flex;flex-direction:column}
+  .admin-brand{display:flex;align-items:center;gap:9px;padding:20px 12px 22px;border-bottom:1px solid #ffffff0d}.admin-brand-icon{width:30px;height:32px;flex:0 0 30px;background:#a3e635;border-radius:9px;display:grid;place-items:center}.admin-brand img{width:18px;height:18px;object-fit:contain}.admin-brand strong{display:block;font-family:'Sora',system-ui,sans-serif;font-size:14px;line-height:1.2;font-weight:700;letter-spacing:-.2px}.admin-brand small{display:block;color:#ffffff59;font-size:9.5px;margin-top:2px}
+  .admin-nav{display:flex;flex:1;flex-direction:column;gap:1px;overflow-y:auto;padding:14px 10px}.admin-nav-label{color:#ffffff33;font-size:.6rem;font-weight:800;letter-spacing:.1em;padding:10px 10px 5px}.admin-nav a{display:flex;align-items:center;gap:8px;padding:9px 10px;border-radius:9px;color:#ffffff73;text-decoration:none;font-size:.78rem;font-weight:600;white-space:nowrap}.admin-nav a em{font-style:normal}.admin-nav a:hover,.admin-nav a:focus-visible{background:#ffffff0f;color:#ffffffbf}.admin-nav a.active{background:#a3e6351f;color:#a3e635}.admin-nav a span{width:18px;text-align:center;font-size:.88rem}
+  .admin-sidebar-foot{margin-top:auto;border-top:1px solid #ffffff0d;padding:14px;display:flex;align-items:center;gap:9px}.admin-sidebar-avatar{width:32px;height:32px;border-radius:9px;background:#40916c;display:grid;place-items:center}.admin-sidebar-foot strong{display:block;color:#fff;font-size:.7rem}.admin-sidebar-foot small{display:block;color:#ffffff59;font-size:.6rem;margin-top:2px}
+  header{grid-column:2;grid-row:1;position:sticky;top:0;z-index:20}main{grid-column:2;grid-row:2;width:100%;max-width:1280px;margin:0 auto}html{scroll-behavior:smooth}main section[id],main h3[id]{scroll-margin-top:82px}
+  [data-admin-view][hidden]{display:none!important}.intro{display:block}.admin-view-title{font-size:1.4rem;margin:18px 0 6px}.admin-view-panel{max-width:900px}
+  .admin-view-panel:is([data-admin-view="zones"],[data-admin-view="invitations"],[data-admin-view="activity"],[data-admin-view="attention"]){width:100%;max-width:none;min-width:0}
+  .admin-view-panel:is([data-admin-view="zones"],[data-admin-view="invitations"]) .invite-form{width:100%;max-width:640px}
+  .dashboard-overview{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:16px}.dashboard-overview div{padding:16px;border:1px solid #e2ece6;border-radius:12px;background:#f8fcf9}.dashboard-overview strong{display:block;font-size:1.5rem;color:#10251b}.dashboard-overview span{font-size:.82rem;color:#53685b}.dashboard-shortcuts{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}.dashboard-shortcuts a{padding:10px 13px;border-radius:9px;background:#dff4e5;color:#18563a;text-decoration:none;font-size:.85rem;font-weight:700}
+  @media(max-width:700px){.dashboard-overview{grid-template-columns:1fr}}
+  @media(max-width:950px){body{grid-template-columns:185px minmax(0,1fr)}.admin-brand{padding-inline:10px}.admin-brand strong{font-size:.78rem}.admin-nav{padding-inline:8px}.admin-nav a{font-size:.73rem}}
+  @media(max-width:600px){body{display:block}.admin-sidebar{position:sticky;top:0;z-index:25;width:100%;height:auto;overflow:visible;padding:8px 12px;flex-direction:row;align-items:center;gap:10px}.admin-brand{padding:0;border:0}.admin-brand-icon{width:28px;height:28px;flex-basis:28px}.admin-brand img{width:17px;height:17px}.admin-brand>div:last-child{display:none}.admin-nav{display:flex;flex:1;min-width:0;flex-direction:row;gap:3px;overflow-x:auto;padding:0}.admin-nav-label,.admin-sidebar-foot{display:none}.admin-nav a{flex:0 0 auto;padding:8px 10px}.admin-nav a span{font-size:.95rem}header{position:static}main{padding-top:10px}}
+  @media(max-width:850px){.filters-grid{grid-template-columns:1fr 1fr}.filters-grid .search{grid-column:1/-1}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.layout{grid-template-columns:1fr}}@media(max-width:550px){header{padding:10px 16px;align-items:flex-start}.header-actions{justify-content:flex-end}main{padding:8px 14px 100px}.stats{gap:10px}.stat{min-height:125px;padding:13px}.stat strong{font-size:1.5rem}.filters-grid{grid-template-columns:1fr 1fr;gap:8px}.filter-select{font-size:.8rem}.table-footer{flex-wrap:wrap}}
+  /* Admin workspace polish. Keep existing sections and JS hooks intact. */
+  :root{background:#f1f9f4;color:#14271c}
+  body{background:radial-gradient(circle at 75% 0,#e7f5eb 0,transparent 38%),#f4faf6}
+  /* Match the Official portal sidebar while retaining Admin navigation hooks. */
+  .admin-sidebar{background:#0a2218;border-right:0;font-family:'Plus Jakarta Sans',sans-serif}
+  .admin-brand{padding:22px 18px;border-bottom-color:rgba(255,255,255,.05)}
+  .admin-brand-icon{width:32px;height:32px;flex-basis:32px;font-size:16px}
+  .admin-brand strong{font-family:'Sora',sans-serif;font-size:14px;font-weight:800;line-height:normal;letter-spacing:normal}
+  .admin-brand small{color:rgba(255,255,255,.35);margin-top:1px}
+  .admin-nav-label{color:rgba(255,255,255,.2);font-size:9.5px;letter-spacing:1px}
+  .admin-nav::-webkit-scrollbar{display:none}
+  .admin-nav a{border:0;color:rgba(255,255,255,.45);font-size:12.5px;transition:background .15s,color .15s}
+  .admin-nav a span{font-size:14px;flex-shrink:0}
+  .admin-nav a:hover,.admin-nav a:focus-visible{background:rgba(255,255,255,.06);color:rgba(255,255,255,.75)}
+  .admin-nav a:focus-visible{outline:2px solid #40916c;outline-offset:2px}
+  .admin-nav a.active{background:rgba(163,230,53,.12);color:#a3e635}
+  .admin-sidebar-foot{border-top-color:rgba(255,255,255,.05)}
+  .admin-sidebar-foot strong{font-size:11px;font-weight:800}
+  .admin-sidebar-foot small{font-size:9.5px;color:rgba(255,255,255,.35)}
+  header{background:#ffffffdb;border-bottom-color:#dce9e0;backdrop-filter:blur(10px);box-shadow:0 1px 0 #ffffff88}
+  header h1{font-size:1rem;letter-spacing:-.025em}
+  main{max-width:1500px;padding:20px 24px 110px}
+  .admin-view-title{font-size:1.45rem;letter-spacing:-.04em;margin:4px 0 5px}
+  .intro .muted{font-size:.83rem}
+  .notice{border:1px solid #d9e9dc}
+  .notice.error{border-color:#f2cbcb}.notice.success{border-color:#bfe5c9}
+  .stats{gap:14px;margin:18px 0}
+  .stat,.panel{border:1px solid #dce9e1;border-radius:18px;background:#fff;box-shadow:0 3px 12px #1433240b;transition:box-shadow .2s,transform .2s,border-color .2s}
+  .stat:hover,.panel:hover{box-shadow:0 9px 24px #14332416}
+  .stat:hover{transform:translateY(-2px)}
+  .stat{min-height:148px;padding:17px}
+  .stat strong{letter-spacing:-.05em}
+  .stat-tag{margin-top:4px;background:#e6f5e9;color:#286a42}
+  .panel{padding:20px}
+  .panel-head{margin-bottom:12px}
+  .panel-head h3,.panel>h3{letter-spacing:-.025em}
+  .dashboard-overview{gap:12px}
+  .dashboard-overview .operation-card{position:relative;min-height:112px;padding:17px 18px;background:#f9fcfa;border:1px solid #dfece3;border-radius:14px;color:inherit;text-align:left;cursor:pointer;transition:transform .2s,box-shadow .2s,border-color .2s}
+  .dashboard-overview .operation-card:hover{transform:translateY(-2px);box-shadow:0 8px 18px #163a2414;border-color:#bfdac8}
+  .dashboard-overview .operation-card.action-required{border-color:#e7c978;background:#fffdf5;box-shadow:0 3px 13px #a9680010}
+  .operation-card .operation-badge{position:absolute;top:15px;right:15px;color:#8b6411;background:#fff1c6;border-radius:7px;padding:3px 7px;font-size:.66rem;font-weight:700}
+  .operation-card .operation-badge[hidden]{display:none}
+  .dashboard-overview .operation-card strong{font-size:1.65rem;margin-top:25px}
+  .dashboard-overview .operation-card span:last-child{display:block;margin-top:5px}
+  .dashboard-shortcuts a{border:1px solid #cbe9d3;border-radius:10px}
+  .attention-item{display:flex;align-items:center;justify-content:space-between;width:100%;gap:12px;padding:13px 14px;border:1px solid #e2ece5;border-radius:12px;background:#fff;color:#274a32;text-align:left;font-size:.86rem;margin-top:8px}
+  .attention-item:hover{background:#f4faf5;border-color:#c5decc}
+  .attention-count{display:inline-grid;place-items:center;min-width:30px;height:28px;border-radius:8px;background:#e7f4e9;color:#27653e;font-weight:800}
+  .attention-count.has-items{background:#fff1d4;color:#8d620d}
+  .table-wrap{border:1px solid #e6eee9;border-radius:12px}
+  .table-wrap table{min-width:650px}
+  th{position:sticky;top:0;background:#f8fbf9;z-index:1}
+  tbody tr:hover{background:#f9fcfa}
+  .search,.filter-select,.role,.invite-field{border-color:#d7e5db;background:#fbfdfb;min-height:41px}
+  .search:focus,.filter-select:focus,.role:focus,.invite-field:focus{outline:2px solid #70bb8b;outline-offset:1px}
+  .save,.signout,.portal-link,.account-action,.pager button,.icon-button{transition:background .2s,box-shadow .2s,transform .2s}
+  .save:hover:not(:disabled){background:#176736}.icon-button:hover,.account-action:hover:not(:disabled),.pager button:hover:not(:disabled),.portal-link:hover{background:#eaf6ed}
+  .permission-card,.header-popover{border:1px solid #dae8df;border-radius:17px;box-shadow:0 18px 45px #10251b22}
+  #logs-body{max-height:400px}
+  .admin-quick-action{position:fixed;right:25px;bottom:24px;z-index:19;padding:12px 18px;border:0;border-radius:999px;background:linear-gradient(135deg,#2d6a4f,#1b4332);color:#fff;font-size:.78rem;font-weight:800;box-shadow:0 10px 26px #2d6a4f33;transition:transform .2s,box-shadow .2s}
+  .admin-quick-action:hover{transform:scale(1.05);box-shadow:0 13px 30px #2d6a4f42}
+  .admin-quick-action:focus-visible{outline:3px solid #a3e635;outline-offset:3px}
+  .admin-quick-action[hidden],.admin-quick-menu[hidden]{display:none}
+  .admin-quick-menu{position:fixed;right:25px;bottom:80px;z-index:19;width:220px;padding:7px;border:1px solid #e2e8e4;border-radius:15px;background:#fff;box-shadow:0 16px 36px #10251b26}
+  .admin-quick-menu button{display:block;width:100%;padding:11px 12px;border:0;border-radius:9px;background:transparent;color:#183d29;text-align:left;font-size:.78rem;font-weight:700}
+  .admin-quick-menu button:hover,.admin-quick-menu button:focus-visible{background:#f0faf3;outline:none}
+  :focus-visible{outline:2px solid #59b77b;outline-offset:2px}
+  @media(max-width:850px){.dashboard-overview{grid-template-columns:repeat(2,minmax(0,1fr))}}
+  @media(max-width:600px){.admin-quick-action{right:16px;bottom:16px}.admin-quick-menu{right:16px;bottom:70px}.dashboard-overview{grid-template-columns:1fr}.admin-brand{padding:0}.panel{padding:16px}header{position:sticky;top:56px;z-index:20}}
+  @media(prefers-reduced-motion:reduce){.stat,.panel,.operation-card,.admin-nav a,.save,.icon-button,.admin-quick-action{transition:none!important}.stat:hover,.operation-card:hover,.admin-quick-action:hover{transform:none!important}}
+  /* Compact dashboard layout; retain the existing data and navigation hooks. */
+  main{padding-bottom:32px;min-width:0}
+  .intro{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+  .intro>div{min-width:0}.intro .muted{overflow-wrap:anywhere}
+  .dashboard-primary{display:inline-flex;align-items:center;min-height:44px;padding:10px 14px;border-radius:10px;background:#215f40;color:#fff;text-decoration:none;font-size:.85rem;font-weight:700}
+  .dashboard-primary:hover{background:#174b31}.dashboard-primary[hidden]{display:none}
+  #overview .stat{display:grid;grid-template-columns:38px minmax(0,1fr);grid-template-rows:auto auto auto;column-gap:12px;row-gap:4px;min-height:112px;padding:14px 16px;align-content:center}
+  #overview .stat-icon{grid-column:1;grid-row:1 / span 3;width:38px;height:38px;align-self:center;border-radius:11px}
+  #overview .stat-tag{grid-column:2;grid-row:1;justify-self:start;float:none;margin:0;padding:2px 7px;font-size:.65rem}
+  #overview .stat strong{grid-column:2;grid-row:2;margin:0;font-size:1.8rem;overflow-wrap:anywhere}
+  #overview .stat span:last-child{grid-column:2;grid-row:3;margin:0;font-size:.82rem;color:#53685b}
+  .dashboard-grid{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:16px;align-items:start}
+  .dashboard-grid>.panel{width:100%;max-width:none;min-width:0;margin:0;padding:18px}
+  .dashboard-grid .panel-head{margin-bottom:12px;flex-wrap:nowrap}.dashboard-grid .panel-head h3{min-width:0;font-size:1rem}.dashboard-grid .panel-head .link-button{flex-shrink:0;font-size:.8rem}
+  .dashboard-grid .link-button{display:inline-flex;align-items:center;min-height:44px;text-decoration:none}
+  .dashboard-grid .dashboard-overview{grid-template-columns:minmax(0,1fr);gap:8px;margin-top:0}
+  .dashboard-grid .operation-card{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:6px 12px;min-height:60px;padding:12px 14px}
+  .dashboard-grid .operation-card strong{grid-column:2;grid-row:1;display:grid;place-items:center;min-width:36px;min-height:36px;margin:0;padding:4px 8px;border-radius:9px;background:#e7f4e9;font-size:1.2rem}
+  .dashboard-grid .operation-card span:last-child{grid-column:1;grid-row:1;margin:0;font-size:.87rem;font-weight:600;overflow-wrap:anywhere}
+  .dashboard-grid .operation-badge{position:static;grid-column:1;grid-row:2;justify-self:start;padding:2px 6px;font-size:.65rem}
+  .dashboard-grid .operation-card.action-required strong{background:#fff1c6;color:#80590c}
+  .dashboard-grid .operation-card:hover{transform:none}
+  .dashboard-grid .dashboard-overview{padding:0;border:0;border-radius:0;background:transparent}
+  .dashboard-grid .dashboard-shortcuts{gap:8px;margin-top:14px;padding-top:14px;border-top:1px solid #e5eee8}
+  .dashboard-shortcuts a{display:inline-flex;align-items:center;justify-content:center;min-height:44px}
+  .dashboard-activity #logs-body{max-height:340px;padding:0 6px 0 0;scrollbar-gutter:stable;overflow-wrap:anywhere}
+  .dashboard-activity .log{position:relative;padding:10px 0 10px 16px}
+  .dashboard-activity .log:before{content:'';position:absolute;left:0;top:16px;width:6px;height:6px;border-radius:50%;background:#40916c}
+  .dashboard-activity .log strong{line-height:1.4}.dashboard-activity .log small{font-size:.76rem;line-height:1.5}.dashboard-activity .log .activity-context{color:#53685b}
+  .dashboard-activity>.portal-link{display:inline-flex;align-items:center;min-height:44px;margin-top:12px}
+  @media(min-width:1024px){.admin-quick-action,.admin-quick-menu{display:none}}
+  @media(max-width:1023px){.dashboard-grid{grid-template-columns:minmax(0,1fr)}main{padding-bottom:calc(88px + env(safe-area-inset-bottom,0px))}}
+  @media(max-width:850px){#overview .stat{min-height:104px}}
+  @media(max-width:600px){main{padding:16px 14px calc(88px + env(safe-area-inset-bottom,0px))}.dashboard-grid{gap:14px}.dashboard-grid>.panel{padding:14px}#overview{gap:10px;margin:14px 0}#overview .stat{min-height:100px;padding:12px;column-gap:8px;grid-template-columns:30px minmax(0,1fr)}#overview .stat-icon{width:30px;height:34px;font-size:1rem}#overview .stat strong{font-size:1.5rem}#overview .stat span:last-child{font-size:.75rem}.dashboard-grid .operation-card{padding:10px 12px}.dashboard-grid .operation-card span:last-child{font-size:.82rem}.dashboard-grid .dashboard-shortcuts a{flex:1 1 120px;font-size:.8rem}.admin-quick-action{bottom:calc(16px + env(safe-area-inset-bottom,0px));min-height:44px}.admin-quick-menu{bottom:calc(70px + env(safe-area-inset-bottom,0px))}}
+</style>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.110.8/dist/umd/supabase.js"></script>
+<script src="/collection-dates.js"></script>
+<script src="./db.js"></script>
+<link rel="stylesheet" href="/portal-theme.css">
+<script src="/portal-theme.js"></script>
+</head>
+<body class="admin-portal">
+<aside class="admin-sidebar" aria-label="Admin navigation">
+  <div class="admin-brand"><div class="admin-brand-icon" aria-hidden="true">♻️</div><div><strong>Admin EcoBarangay</strong><small>Barangay Admin Portal</small></div></div>
+  <nav class="admin-nav" aria-label="Dashboard sections">
+    <div class="admin-nav-label">MAIN</div>
+    <a class="active" href="/admin.html?view=dashboard" data-view-link="dashboard" aria-label="Dashboard"><span>📊</span><em>Dashboard</em></a>
+    <a href="/admin.html?view=users" data-view-link="users" aria-label="User management"><span>👥</span><em>User management</em></a>
+    <div class="admin-nav-label">MANAGEMENT</div>
+    <a href="/admin.html?view=zones" data-view-link="zones" aria-label="Zones"><span>🏘️</span><em>Zones</em></a>
+    <a href="/admin.html?view=invitations" data-view-link="invitations" aria-label="Invitations"><span>✉️</span><em>Invitations</em></a>
+    <div class="admin-nav-label">ACTIVITY</div>
+    <a href="/admin.html?view=attention" data-view-link="attention" aria-label="Needs attention"><span>🔔</span><em>Needs attention</em></a>
+    <a href="/admin.html?view=activity" data-view-link="activity" aria-label="Recent activity"><span>📋</span><em>Recent activity</em></a>
+  </nav>
+  <div class="admin-sidebar-foot"><span class="admin-sidebar-avatar" aria-hidden="true">🛡️</span><div><strong id="admin-sidebar-name">Administrator</strong><small>EcoBarangay Admin</small></div></div>
+</aside>
+<header><div><h1 id="admin-header-title">Dashboard</h1></div><div class="header-actions">
+<a class="portal-switch-link" href="/official.html?view=official" aria-label="View Official portal"><span class="portal-switch-icon" aria-hidden="true">&#8599;</span><span class="portal-switch-label">Official portal</span></a>
+<span class="official-live-status" id="official-live-status" title="Browser network status"><span class="official-live-dot" aria-hidden="true"></span><span id="official-live-label">EcoBarangay · Online</span></span>
+            <button class="official-command-trigger" id="official-command-trigger" type="button" aria-label="Open command palette" aria-keyshortcuts="Control+K Meta+K"><span aria-hidden="true">⌕</span><span class="command-label">Search sections and actions</span><kbd>Ctrl/⌘ K</kbd></button>
+<div class="header-menu"><button class="icon-button" id="notifications-button" type="button" aria-label="Notifications" aria-expanded="false" aria-controls="notifications-menu">🔔</button><div class="header-popover" id="notifications-menu" hidden><strong>Needs Attention</strong><div id="notifications-summary">Loading alerts...</div><p id="notifications-status" class="muted" role="status" aria-live="polite">Loading current issues...</p><button id="notifications-refresh" type="button">Refresh issues</button><a href="/admin.html?view=attention">View all open issues &rarr;</a></div></div><div class="header-menu"><button class="icon-button" id="settings-button" type="button" aria-label="Admin shortcuts" aria-expanded="false" aria-controls="settings-menu">⚙️</button><div class="header-popover" id="settings-menu" hidden><strong>Admin shortcuts</strong><a href="/admin.html?view=users">&#128101; Manage Users</a><a href="/admin.html?view=zones">&#128205; Manage Zones</a><a href="/admin.html?view=invitations">&#9993; Send Invitation</a><button id="signout" type="button">Sign out</button></div></div><div class="portal-theme" role="group" aria-label="Color theme">
+              <button type="button" data-theme-choice="light" aria-label="Light theme" aria-pressed="true" title="Light theme"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg></button>
+              <button type="button" data-theme-choice="dark" aria-label="Dark theme" aria-pressed="false" title="Dark theme"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.5 14.1A8.7 8.7 0 0 1 9.9 3.5 9 9 0 1 0 20.5 14.1Z"/></svg></button>
+            </div></div></header>
+<main>
+  <div class="intro" data-admin-view="dashboard"><div><h2 class="admin-view-title" id="admin-view-title">Dashboard</h2><p class="muted" id="welcome">Loading your account...</p></div><a class="dashboard-primary" id="dashboard-primary" href="/admin.html?view=invitations" hidden>Send invitation</a></div>
+  <div id="feedback" class="notice" role="status" aria-live="polite" style="margin-top:12px" hidden></div>
+  <section class="stats" id="overview" data-admin-view="dashboard" aria-label="System overview">
+    <div class="stat"><span class="stat-icon">👥</span><span class="stat-tag">Accounts</span><strong id="count-total">—</strong><span>Total Users</span></div>
+    <div class="stat"><span class="stat-icon">🏠</span><span class="stat-tag">Active</span><strong id="count-residents">—</strong><span>Residents</span></div>
+    <div class="stat"><span class="stat-icon">🚛</span><span class="stat-tag">Active</span><strong id="count-collectors">—</strong><span>Collectors</span></div>
+    <div class="stat"><span class="stat-icon">🛡️</span><span class="stat-tag">Active</span><strong id="count-officials">—</strong><span>Admins / Officials</span></div>
+  </section>
+  <div class="dashboard-grid" data-admin-view="dashboard">
+  <section class="panel" aria-labelledby="operations-title">
+    <div class="panel-head"><h3 id="operations-title">Operations overview</h3><a class="link-button" href="/admin.html?view=attention">View details →</a></div>
+    <div class="dashboard-overview">
+      <button class="operation-card" type="button" data-operation-view="attention"><span class="operation-badge" hidden>Action required</span><strong id="overview-unassigned">—</strong><span>Schedules needing attention</span></button>
+      <button class="operation-card" type="button" data-operation-view="attention"><span class="operation-badge" hidden>Action required</span><strong id="overview-reports">—</strong><span>Reports needing attention</span></button>
+      <button class="operation-card" type="button" data-operation-view="attention"><span class="operation-badge" hidden>Action required</span><strong id="overview-forms">—</strong><span>Compliance forms awaiting review</span></button>
+    </div>
+    <nav class="dashboard-shortcuts" aria-label="Dashboard quick actions"><a href="/admin.html?view=users">Manage users</a><a href="/admin.html?view=zones">Manage zones</a></nav>
+  </section>
+  <section class="panel dashboard-activity" aria-labelledby="logs-title"><h3 id="logs-title">Recent activity</h3><div id="logs-body" class="empty">Loading activity...</div><a class="portal-link" href="/admin.html?view=activity">View all Activity Logs</a></section>
+  </div>
+  <section class="panel filters-panel" data-admin-view="users" aria-labelledby="filters-title"><div class="panel-head"><h3 id="filters-title">Filters</h3><button id="add-user" class="link-button" type="button">+ Add New User</button></div><div class="filters-grid"><input id="user-search" class="search" type="search" placeholder="🔍 Search by name, email, or phone..." aria-label="Search users"><select id="role-filter" class="filter-select" aria-label="Filter by role"><option value="">All Roles</option><option value="resident">Residents</option><option value="collector">Collectors</option><option value="official">Officials</option><option value="admin">Admins</option></select><select id="status-filter" class="filter-select" aria-label="Filter by status"><option value="">All Status</option><option value="Active">Active</option><option value="Disabled">Disabled</option></select><select id="zone-filter" class="filter-select" aria-label="Filter by zone"><option value="">All Zones</option></select></div></section>
+  <section class="panel users-panel" data-admin-view="users" aria-labelledby="users-title"><div class="panel-head"><h3 id="users-title">Registered Users</h3><button id="export-users" class="link-button" type="button">Export CSV</button></div><div class="table-wrap"><table><thead><tr><th>User</th><th>Phone</th><th>Role</th><th>Zone</th><th>Joined</th><th>Last Active</th><th>Status</th><th>Action</th></tr></thead><tbody id="users-body"><tr><td colspan="8" class="empty">Loading users...</td></tr></tbody></table></div><div class="table-footer"><span id="user-range">Loading users...</span><div class="pager"><button id="prev-page" type="button">‹ Prev</button><span id="page-label">1</span><button id="next-page" type="button">Next ›</button></div></div></section>
+      <section class="admin-view-panel zones-module" data-admin-view="zones" aria-labelledby="areas-title">
+        <div class="zones-heading"><div><h3 id="areas-title">Zones Management</h3><p class="muted">Barangay Calatagan Proper · Permanent Zone 1–6 overview.</p></div><button id="zones-refresh" class="zones-button" type="button">Refresh</button></div>
+        <div class="zones-stats" aria-label="Zone statistics">
+          <div class="zones-stat"><span>Total Zones</span><strong id="zones-total" class="zones-skeleton" aria-label="Loading total zones">?</strong></div>
+          <div class="zones-stat"><span>Active Zones</span><strong id="zones-active" class="zones-skeleton" aria-label="Loading active zones">?</strong></div>
+          <div class="zones-stat"><span>Inactive Zones</span><strong id="zones-inactive" class="zones-skeleton" aria-label="Loading inactive zones">?</strong></div>
+        </div>
+        <div id="zones-error" class="zones-error" role="alert" hidden><span id="zones-error-message"></span> <button id="zones-retry" class="zones-button" type="button">Retry</button></div>
+        <div id="zones-integrity" class="zones-integrity" role="status" hidden></div>
+        <div id="zones-layout" class="zones-layout">
+          <div class="zones-table-card"><div class="zones-table-title"><h3>Zone Status &amp; Activities</h3><p>Active residents and upcoming scheduled collections by zone. Report totals need a verified incident zone.</p></div>
+            <div id="area-list" class="table-wrap" aria-live="polite"><div class="zones-state" role="status">Loading zones&hellip;<div class="zones-skeleton-line"></div><div class="zones-skeleton-line"></div><div class="zones-skeleton-line"></div></div></div>
+          </div>
+          <dialog id="zones-details" class="zones-details" aria-labelledby="zones-details-title"><div class="zones-details-head"><h3 id="zones-details-title">Zone Details</h3><button id="zones-details-close" class="zones-button" type="button" aria-label="Close zone details">&times;</button></div><div id="zones-details-content" class="zones-details-content"></div></dialog>
+        </div>
+        <p id="zones-updated" class="muted" aria-live="polite" style="font-size:.75rem">Waiting for zone data.</p>
+      </section>
+      <section class="panel admin-view-panel" data-admin-view="attention" aria-labelledby="attention-title"><h3 id="attention-title">Needs attention</h3><div id="attention-body" class="empty">Loading alerts...</div></section>
+      <section class="panel admin-view-panel" data-admin-view="invitations" aria-labelledby="invite-title"><h3 id="invite-title">Invite an account</h3><p class="invite-helper">Review the recipient and access before requesting account setup. Service Area: Barangay Calatagan Proper.</p>
+        <div class="invitation-layout">
+        <form id="invite-form" class="invite-form" novalidate>
+          <fieldset class="invite-section"><legend>ACCOUNT IDENTITY</legend><div class="invite-fields">
+          <label>Email address<input id="invite-email" class="invite-field" type="email" autocomplete="email" maxlength="254" required aria-describedby="invite-email-error"><span id="invite-email-error" class="invite-field-error"></span></label>
+          <label>Confirm email address<input id="invite-confirm-email" class="invite-field" type="email" autocomplete="off" maxlength="254" required aria-describedby="invite-confirm-email-error"><span id="invite-confirm-email-error" class="invite-field-error"></span></label>
+          </div><p class="invite-helper">Addresses are trimmed and converted to lowercase in the review.</p></fieldset>
+          <fieldset class="invite-section"><legend>ACCOUNT ASSIGNMENT</legend><div class="invite-fields">
+          <label>Role<select id="invite-role" class="invite-field" aria-describedby="invite-role-error invite-role-description"><option value="collector">Waste Collector</option><option value="official">Barangay Official</option></select><span id="invite-role-error" class="invite-field-error"></span></label>
+          <label id="invite-position-field" hidden>Official position<select id="invite-position" class="invite-field" aria-describedby="invite-position-error"><option value="barangay_official">Barangay Official</option><option value="secretary">Secretary</option><option value="waste_coordinator">Waste Coordinator</option><option value="cctv_operator">CCTV Operator</option><option value="other">Other approved position</option></select><span id="invite-position-error" class="invite-field-error"></span></label>
+          </div><p id="invite-role-description" class="invite-helper"></p></fieldset>
+          <fieldset id="invite-access-section" class="invite-section" hidden><legend>INITIAL ACCESS</legend><p id="invite-access-policy" class="invite-helper"></p><ul id="invite-access-list" class="invite-access-list"></ul><p class="invite-helper">Position describes responsibility. Permissions control access. Custom grants can be reviewed in existing User Management.</p></fieldset>
+          <p id="invite-request-error" role="alert" tabindex="-1"></p>
+          <button id="invite-submit" class="save" type="submit">Review invitation</button>
+        </form>
+        <aside class="invitation-review" aria-labelledby="invite-review-title"><h4 id="invite-review-title">REVIEW</h4><dl id="invite-review-summary"></dl><p class="invite-helper">An accepted request does not confirm email delivery. The recipient must complete the existing name, contact, password and legal agreement steps.</p></aside>
+        </div>
+        <div id="invite-result" class="invite-result" role="status" tabindex="-1" hidden><h4>Invitation request accepted</h4><p id="invite-result-message"></p><dl id="invite-result-summary"></dl><div class="invite-result-actions"><button id="invite-another" class="account-action" type="button">Invite Another Person</button><a id="invite-user-management" class="portal-link" href="/admin.html?view=users">Open User Management</a><a id="invite-collection-management" class="portal-link" href="/official.html?module=schedules&source=invitations" hidden>Open Collection Schedule Management</a></div></div>
+        <p class="invitation-unavailable">Invitation History, expiration, resend and cancellation are unavailable until authoritative lifecycle tracking is approved. Use Activity Logs for recorded invitation actions.</p>
+      </section>
+      <section id="activity-panel" class="panel admin-view-panel" data-admin-view="activity" aria-labelledby="activity-title"><h3 id="activity-title">Activity Logs</h3><p>Loading activity...</p></section>
+</main>
+<button class="admin-quick-action" id="admin-quick-action" type="button" aria-expanded="false" aria-controls="admin-quick-menu" hidden>+ Quick Action</button>
+<div class="admin-quick-menu" id="admin-quick-menu" role="menu" aria-label="Admin quick actions" hidden>
+  <button type="button" role="menuitem" data-quick-view="users">👥 Manage users</button>
+  <button type="button" role="menuitem" data-quick-view="zones">🏘️ Manage zones</button>
+  <button type="button" role="menuitem" data-quick-view="invitations">✉️ Invite user</button>
+  <button type="button" role="menuitem" data-quick-view="attention">🔔 Needs attention</button>
+</div>
+<dialog class="permission-modal" id="permission-modal" hidden aria-labelledby="permission-title" style="margin:0;width:100%;height:100%;max-width:none;max-height:none;border:0">
+  <div class="permission-card">
+    <h2 id="permission-title" tabindex="-1">Official permissions</h2>
+    <p class="muted" id="permission-user"></p>
+    <p class="muted">Position is descriptive. The permissions selected here control the Official's access.</p>
+    <div class="permission-grid" id="permission-grid"></div>
+    <div id="permission-feedback" class="notice" role="status" aria-live="polite"></div>
+    <div class="permission-actions"><button class="account-action" id="permission-suggested" type="button">Use suggested views</button><button class="account-action" id="permission-cancel" type="button">Cancel</button><button class="save" id="permission-save" type="button">Save permissions</button></div>
+  </div>
+</dialog>
+<dialog id="zones-confirm" class="zones-confirm" aria-labelledby="zones-confirm-title" aria-describedby="zones-confirm-description">
+  <h3 id="zones-confirm-title">Change zone status?</h3><p id="zones-confirm-description"></p><p id="zones-confirm-error" role="alert"></p>
+  <div class="zones-confirm-actions"><button id="zones-confirm-cancel" class="zones-button" type="button">Cancel</button><button id="zones-confirm-save" class="zones-button danger" type="button">Confirm Deactivation</button></div>
+</dialog>
+<div id="zones-toast" class="zones-toast" role="status" aria-live="polite"></div>
+<dialog id="invite-confirm" class="invite-confirm" aria-labelledby="invite-confirm-title"><h3 id="invite-confirm-title">Confirm Invitation</h3><dl id="invite-confirm-summary"></dl><label id="invite-ack-field" class="invite-confirm-ack" hidden><input id="invite-ack" type="checkbox">I confirm this recipient is authorized to receive the Official role and the access described above.</label><p id="invite-confirm-error" role="alert"></p><div class="invite-confirm-actions"><button id="invite-confirm-back" class="account-action" type="button">Back and Edit</button><button id="invite-confirm-send" class="save" type="button">Send Invitation</button></div></dialog>
+<script src="/admin-zones-data.js"></script>
+<script src="/admin-zones.js"></script>
+<script src="/admin-activity-data.js"></script>
+<script src="/admin-attention-data.js"></script>
+<script src="/admin-attention.js"></script>
+<script src="/admin-invitations.js"></script>
+<script src="/user-activity.js"></script>
+<script>
+  const feedback = document.getElementById('feedback');
+  const usersBody = document.getElementById('users-body');
+  const adminViewTitles={dashboard:'Dashboard',users:'User management',zones:'Zones',invitations:'Invitations',attention:'Needs attention',activity:'Activity Logs'};
+  function updateAdminNavigation(){
+    const requested=new URLSearchParams(location.search).get('view');
+    const active=Object.hasOwn(adminViewTitles,requested) ? requested : 'dashboard';
+    document.querySelectorAll('[data-admin-view]').forEach(section => { section.hidden=section.dataset.adminView!==active; });
+    document.getElementById('admin-view-title').textContent=adminViewTitles[active];
+    document.getElementById('admin-header-title').textContent=adminViewTitles[active];
+    document.title=`${adminViewTitles[active]} | EcoBarangay Admin`;
+    document.querySelectorAll('.admin-nav a').forEach(link => {
+      const selected = link.dataset.viewLink === active;
+      link.classList.toggle('active', selected);
+      if (selected) link.setAttribute('aria-current','page');
+      else link.removeAttribute('aria-current');
+    });
+  }
+  updateAdminNavigation();
+  const adminQuickButton=document.getElementById('admin-quick-action');
+  const adminQuickMenu=document.getElementById('admin-quick-menu');
+  function closeAdminQuickMenu(){ adminQuickMenu.hidden=true; adminQuickButton.setAttribute('aria-expanded','false'); }
+  adminQuickButton.addEventListener('click', () => {
+    adminQuickMenu.hidden=!adminQuickMenu.hidden;
+    adminQuickButton.setAttribute('aria-expanded',String(!adminQuickMenu.hidden));
+    if(!adminQuickMenu.hidden) adminQuickMenu.querySelector('button')?.focus();
+  });
+  document.addEventListener('click', event => {
+    if(!adminQuickMenu.hidden && !adminQuickMenu.contains(event.target) && !adminQuickButton.contains(event.target)) closeAdminQuickMenu();
+  });
+  document.addEventListener('keydown', event => {
+    if(event.key==='Escape' && !adminQuickMenu.hidden){ closeAdminQuickMenu(); adminQuickButton.focus(); }
+  });
+  document.querySelectorAll('[data-quick-view],[data-operation-view]').forEach(button => {
+    button.addEventListener('click', () => {
+      const view=button.dataset.quickView || button.dataset.operationView;
+      if(Object.hasOwn(adminViewTitles,view)) location.assign(`/admin.html?view=${view}${button.dataset.issueCategory ? '&issue='+button.dataset.issueCategory : ''}`);
+    });
+  });
+  let users = [];
+  let userPage = 1;
+  const pageSize = 10;
+  const labels = {resident:'Resident',collector:'Collector',official:'Official',admin:'Admin'};
+  const officialPermissionLabels = {
+    'reports.view':'View reports','reports.manage':'Manage reports',
+    'schedules.view':'View schedules','schedules.manage':'Manage schedules',
+    'announcements.view':'View announcements','announcements.manage':'Manage announcements',
+    'compliance.view':'View compliance','compliance.manage':'Manage compliance',
+    'residents.view':'View residents','analytics.view':'View analytics','cctv.view':'View CCTV',
+  };
+  const suggestedOfficialViews = {
+    barangay_official:['reports.view','schedules.view','announcements.view','compliance.view','residents.view','analytics.view'],
+    secretary:['reports.view','announcements.view','residents.view','compliance.view'],
+    waste_coordinator:['schedules.view','compliance.view','reports.view','analytics.view'],
+    cctv_operator:['cctv.view','reports.view'],
+    other:[],
+  };
+  let permissionEditor = null;
+  const permissionDialog = document.getElementById('permission-modal');
+  const permissionSave = document.getElementById('permission-save');
+  const permissionSuggested = document.getElementById('permission-suggested');
+  function permissionMessage(message, error=false){
+    const el=document.getElementById('permission-feedback');
+    el.textContent=message; el.className='notice'+(error?' error':'');
+  }
+  function closeOfficialPermissions(){
+    permissionDialog.close();
+    permissionDialog.hidden=true;
+    permissionEditor=null;
+  }
+  permissionDialog.addEventListener('cancel', event => {
+    event.preventDefault();
+    if (!permissionEditor?.saving) closeOfficialPermissions();
+  });
+  async function openOfficialPermissions(user){
+    if(user.role!=='official' || user.status==='Disabled') return;
+    const editor = {user, original:new Set(), saving:false};
+    permissionEditor=editor;
+    permissionSave.disabled=true;
+    permissionSuggested.disabled=true;
+    permissionDialog.hidden=false;
+    if (!permissionDialog.open) permissionDialog.showModal();
+    document.getElementById('permission-title').focus();
+    document.getElementById('permission-user').textContent=`${user.full_name || user.email} · ${String(user.position || 'Position not assigned').replaceAll('_',' ')}`;
+    permissionMessage('Loading permissions...');
+    const grid=document.getElementById('permission-grid'); grid.replaceChildren();
+    const {data,error}=await window.EB.supabase.from('official_permissions').select('permission').eq('user_id',user.id);
+    if(permissionEditor!==editor) return;
+    if(error){ permissionMessage(error.message || 'Could not load permissions.',true); return; }
+    permissionEditor.original=new Set((data||[]).map(row=>row.permission));
+    for(const [permission,label] of Object.entries(officialPermissionLabels)){
+      const row=document.createElement('label');
+      const checkbox=document.createElement('input'); checkbox.type='checkbox'; checkbox.value=permission; checkbox.checked=permissionEditor.original.has(permission);
+      row.append(checkbox,document.createTextNode(label)); grid.append(row);
+    }
+    permissionMessage('Review and save the permissions for this account.');
+    permissionSave.disabled=false;
+    permissionSuggested.disabled=false;
+  }
+  document.getElementById('permission-cancel').addEventListener('click',closeOfficialPermissions);
+  document.getElementById('permission-suggested').addEventListener('click',()=>{
+    if(!permissionEditor) return;
+    const suggested=new Set(suggestedOfficialViews[permissionEditor.user.position]||[]);
+    for(const checkbox of document.querySelectorAll('#permission-grid input[type=checkbox]')) checkbox.checked=suggested.has(checkbox.value);
+    permissionMessage('Suggested views selected. Save to apply them.');
+  });
+  document.getElementById('permission-save').addEventListener('click',async()=>{
+    if(!permissionEditor) return;
+    const {user,original}=permissionEditor;
+    const selected=new Set([...document.querySelectorAll('#permission-grid input[type=checkbox]:checked')].map(input=>input.value));
+    const changes=Object.keys(officialPermissionLabels).filter(permission=>selected.has(permission)!==original.has(permission));
+    permissionEditor.saving=true;
+    const cancel=document.getElementById('permission-cancel');
+    cancel.disabled=true;
+    permissionSave.disabled=true;
+    permissionSuggested.disabled=true;
+    try{
+      for(const permission of changes){
+        const {error}=await window.EB.supabase.rpc('admin_set_official_permission',{p_user_id:user.id,p_permission:permission,p_enabled:selected.has(permission)});
+        if(error) throw error;
+      }
+      permissionMessage('Permissions saved.');
+      closeOfficialPermissions();
+      setFeedback(`Permissions updated for ${user.full_name || user.email}.`,'success');
+    }catch(error){ permissionMessage(error.message || 'Could not save all permissions. Reload this account and check the selected grants.',true); }
+    finally{
+      cancel.disabled=false;
+      if (permissionEditor) permissionEditor.saving=false;
+    }
+  });
+  function canonicalAreaZone(value){ return window.EBZonesData.canonicalZone(value); }
+  const zonesDashboard = window.EBAdminZones({
+    fetchData: async () => {
+      window.EBAdminAttention.begin();
+      try {
+      if (!window.EB?.state?.session || window.EB.state.role !== 'admin' || window.EB.state.profile?.status === 'Disabled') throw new Error('An active Admin session is required.');
+      const identity=await window.EBActivityData.authorize(window.EB.supabase);
+      const [metrics, areas] = await Promise.all([
+        loadDashboard(),
+        window.EBZonesData.readAll(() => window.EB.supabase.from('service_areas').select('id,zone,active').order('id')),
+      ]);
+      if (!metrics) throw new Error('Could not load activity metrics. Check the connection and retry.');
+      if(window.EB.state.role!=='admin' || window.EB.state.session?.user?.id!==identity) throw new Error('An active Admin session is required.');
+      if(!metrics.profiles.some(row=>row.id===identity && row.status==='Active') || !metrics.roles.some(row=>row.user_id===identity && row.role==='admin')) throw new Error('An active Admin session is required.');
+      window.EBAdminAttention.update({...metrics,areas:areas.data});
+      return { ...metrics, areas: areas.data };
+      } catch(error) { window.EBAdminAttention.fail(); throw error; }
+    },
+    viewResidents: (zone, status = '') => {
+      const url = new URL(location.href); url.searchParams.set('view','users'); url.searchParams.set('role','resident'); url.searchParams.set('zone',zone);
+      if(status)url.searchParams.set('status',status);else url.searchParams.delete('status');
+      url.searchParams.delete('account');url.searchParams.delete('permissions');url.searchParams.delete('issue');
+      history.pushState(null,'',url); updateAdminNavigation();
+      document.getElementById('role-filter').value = 'resident';
+      const filter = document.getElementById('zone-filter');
+      if (![...filter.options].some(option => option.value === zone)) filter.add(new Option(zone,zone));
+      filter.value = zone; document.getElementById('status-filter').value = status; document.getElementById('user-search').value = '';
+      userPage = 1; renderUsers(); document.getElementById('user-search').focus();
+    },
+  });
+  let zoneContextOpened=false;
+  async function loadServiceAreas(){
+    await zonesDashboard.refresh();
+    const id=new URLSearchParams(location.search).get('zone');
+    if(!zoneContextOpened && new URLSearchParams(location.search).get('view')==='zones' && window.EBActivityData.validId(id)){
+      zoneContextOpened=true;
+      if(!zonesDashboard.openRecord(id)) setFeedback('This record is no longer available.','error');
+    }
+  }
+  window.addEventListener('popstate', () => { updateAdminNavigation(); applyUserRouteFilters(); renderUsers(); });
+  let userRouteApplied = '';
+  function applyUserRouteFilters(){
+    if (userRouteApplied === location.search) return;
+    userRouteApplied = location.search;
+    const params = new URLSearchParams(location.search);
+    if (params.get('view') !== 'users') return;
+    const role = params.get('role') || '';
+    document.getElementById('role-filter').value = ['resident','collector','official','admin'].includes(role) ? role : '';
+    const status=params.get('status') || '';
+    document.getElementById('status-filter').value=['Active','Disabled'].includes(status)?status:'';
+    const zone = canonicalAreaZone(params.get('zone'));
+    const filter = document.getElementById('zone-filter');
+    if (zone && ![...filter.options].some(option => option.value === zone)) filter.add(new Option(zone,zone));
+    filter.value = zone; userPage = 1;
+  }
+  document.getElementById('signout').addEventListener('click', () => window.EB.signOut());
+  const menuButtons = [document.getElementById('notifications-button'),document.getElementById('settings-button')];
+  function closeHeaderMenus(){ for(const button of menuButtons){ document.getElementById(button.getAttribute('aria-controls')).hidden = true; button.setAttribute('aria-expanded','false'); } }
+  for(const button of menuButtons) button.addEventListener('click', () => { const menu=document.getElementById(button.getAttribute('aria-controls')); const open=menu.hidden; closeHeaderMenus(); menu.hidden=!open; button.setAttribute('aria-expanded',String(open)); if(open) menu.querySelector('a,button:not(:disabled)')?.focus(); });
+  document.addEventListener('click', event => { if(!event.target.closest('.header-menu')) closeHeaderMenus(); });
+  document.addEventListener('keydown', event => { if(event.key==='Escape'){ const trigger=menuButtons.find(button=>button.getAttribute('aria-expanded')==='true'); closeHeaderMenus(); trigger?.focus(); } });
+  for (const id of ['user-search','role-filter','status-filter','zone-filter']) document.getElementById(id).addEventListener(id === 'user-search' ? 'input' : 'change', () => { userPage = 1; renderUsers(); });
+  document.getElementById('add-user').addEventListener('click', () => { location.assign('/admin.html?view=invitations'); });
+  document.getElementById('prev-page').addEventListener('click', () => { userPage--; renderUsers(); });
+  document.getElementById('next-page').addEventListener('click', () => { userPage++; renderUsers(); });
+  document.getElementById('export-users').addEventListener('click', () => {
+    const rows = [['Name','Email','Phone','Role','Zone','Joined','Last Active (Philippine time)','Status'],...filteredUsers().map(user => [user.full_name || '',user.email || '',user.phone || '',labels[user.role] || 'Unknown',user.zone || '',user.created_at || '',activityUnavailable ? 'Unavailable' : window.EBActivityTime.exact(activityTimes.get(user.id)),user.status || 'Active'])];
+    const csv = rows.map(row => row.map(value => `"${String(value).replaceAll('"','""')}"`).join(',')).join('\r\n');
+    const link = document.createElement('a'); link.href = URL.createObjectURL(new Blob(['\ufeff',csv],{type:'text/csv;charset=utf-8'})); link.download = 'registered-users.csv'; link.click(); setTimeout(() => URL.revokeObjectURL(link.href),1000);
+  });
+  window.EBAdminInvitations({templates:suggestedOfficialViews,labels:officialPermissionLabels,refresh:loadServiceAreas});
+  function setFeedback(message, type='') {
+    feedback.textContent = message;
+    feedback.className = 'notice ' + type;
+    feedback.hidden = !message;
+  }
+  function textCell(value) {
+    const cell = document.createElement('td');
+    cell.textContent = value;
+    return cell;
+  }
+  function filteredUsers() {
+    const query = document.getElementById('user-search').value.trim().toLowerCase();
+    const role = document.getElementById('role-filter').value;
+    const status = document.getElementById('status-filter').value;
+    const zone = document.getElementById('zone-filter').value;
+    const account=new URLSearchParams(location.search).get('account');
+    return users.filter(user => (!window.EBActivityData.validId(account) || user.id === account) && `${user.full_name || ''} ${user.email || ''} ${user.phone || ''}`.toLowerCase().includes(query) && (!role || (user.role === role && (role !== 'resident' || user.roleCount === 1))) && (!status || (user.status || 'Active') === status) && (!zone || user.zone === zone));
+  }
+  function renderUsers() {
+    const visible = filteredUsers();
+    userPage = Math.min(Math.max(1,userPage),Math.max(1,Math.ceil(visible.length/pageSize)));
+    const start = (userPage-1)*pageSize;
+    const pageUsers = visible.slice(start,start+pageSize);
+    document.getElementById('user-range').textContent = visible.length ? `Showing ${start+1}–${Math.min(start+pageSize,visible.length)} of ${visible.length} users` : 'Showing 0 users';
+    document.getElementById('page-label').textContent = String(userPage);
+    document.getElementById('prev-page').disabled = userPage === 1;
+    document.getElementById('next-page').disabled = userPage >= Math.ceil(visible.length/pageSize);
+    usersBody.replaceChildren();
+    if (!visible.length) {
+      const row = document.createElement('tr');
+      const cell = textCell(users.length ? 'No matching users.' : 'No accounts yet.');
+      cell.colSpan = 8;
+      row.append(cell);
+      usersBody.append(row);
+      return;
+    }
+    for (const user of pageUsers) {
+      const row = document.createElement('tr');
+      const name = document.createElement('td');
+      name.textContent = user.full_name || 'Unnamed user';
+      name.className = 'user-name';
+      const email = document.createElement('small');
+      email.textContent = user.email || '';
+      name.append(email);
+      const roleCell = document.createElement('td');
+      const roleBadge = document.createElement('span'); roleBadge.className = 'badge ' + user.role; roleBadge.textContent = labels[user.role] || 'Unknown'; roleCell.append(roleBadge);
+      const area = user.zone || (user.role === 'admin' || user.role === 'official' ? 'Office' : '—');
+      const joined = user.created_at ? new Date(user.created_at).toLocaleDateString(undefined,{month:'short',day:'numeric',year:'numeric'}) : '—';
+      const statusCell = document.createElement('td'); const statusBadge = document.createElement('span'); statusBadge.className = 'badge' + (user.status === 'Disabled' ? ' disabled' : ''); statusBadge.textContent = user.status || 'Active'; statusCell.append(statusBadge);
+      const activityCell = textCell(activityUnavailable ? 'Unavailable' : window.EBActivityTime.relative(activityTimes.get(user.id)));
+      activityCell.title = activityUnavailable ? 'Activity could not be loaded. Try refreshing.' : window.EBActivityTime.exact(activityTimes.get(user.id));
+      row.append(name,textCell(user.phone || '—'),roleCell,textCell(area),textCell(joined),activityCell,statusCell);
+      const actionCell = document.createElement('td');
+      const select = document.createElement('select');
+      select.className = 'role';
+      select.setAttribute('aria-label', `New role for ${user.full_name || user.email || 'user'}`);
+      for (const role of ['resident','collector','official']) {
+        const option = document.createElement('option');
+        option.value = role;
+        option.textContent = labels[role];
+        select.append(option);
+      }
+      select.value = user.role === 'admin' ? 'resident' : user.role;
+      select.disabled = user.role === 'admin' || user.status === 'Disabled';
+      if (user.role !== 'admin') {
+        const save = document.createElement('button');
+        save.type = 'button';
+        save.className = 'save';
+        save.textContent = 'Edit role';
+        save.disabled = select.disabled || select.value === user.role;
+        const edit = document.createElement('button'); edit.type = 'button'; edit.className = 'account-action'; edit.textContent = 'Edit';
+        edit.addEventListener('click', () => { edit.hidden = true; select.hidden = false; save.hidden = false; select.focus(); });
+        select.hidden = true; save.hidden = true;
+        select.addEventListener('change', () => { save.disabled = select.disabled || select.value === user.role; });
+        save.addEventListener('click', async () => {
+          save.disabled = true;
+          try {
+            await window.EB.saveUserRow(user.id, { dbRole: select.value });
+            setFeedback(`${user.full_name || user.email || 'Account'} is now ${labels[select.value]}.`, 'success');
+            await loadServiceAreas();
+            if(select.value==='official'){
+              const updated=users.find(row=>row.id===user.id);
+              if(updated) await openOfficialPermissions(updated);
+            }
+          } catch (error) {
+            setFeedback(error.message || 'Could not change this role.', 'error');
+            save.disabled = false;
+          }
+        });
+        actionCell.append(edit,select,save);
+        const toggle = document.createElement('button');
+        toggle.type = 'button';
+        toggle.className = 'account-action' + (user.status === 'Disabled' ? '' : ' danger');
+        toggle.textContent = user.status === 'Disabled' ? 'Enable' : 'Suspend';
+        toggle.setAttribute('aria-label', `${toggle.textContent} ${user.full_name || user.email || 'account'}`);
+        toggle.addEventListener('click', async () => {
+          const disabled = user.status !== 'Disabled';
+          if (disabled && !confirm(`Disable ${user.full_name || user.email || 'this account'}? They will lose access until you enable the account again.`)) return;
+          toggle.disabled = true;
+          try {
+            const { data, error } = await window.EB.supabase.functions.invoke('admin-account-status', {
+              body: { user_id: user.id, disabled },
+            });
+            if (error) {
+              const details = error.context && typeof error.context.json === 'function'
+                ? await error.context.json().catch(() => null) : null;
+              throw new Error(details?.error || error.message);
+            }
+            if (!data?.ok) throw new Error(data?.error || 'Could not update this account.');
+            setFeedback(data.message || (disabled ? 'Account disabled.' : 'Account enabled.'), 'success');
+            await loadServiceAreas();
+          } catch (error) {
+            setFeedback(error.message || 'Could not update this account.', 'error');
+            toggle.disabled = false;
+          }
+        });
+        actionCell.append(toggle);
+        if(user.role==='official' && user.status!=='Disabled'){
+          const permissions=document.createElement('button'); permissions.type='button'; permissions.className='account-action'; permissions.textContent='Permissions';
+          permissions.addEventListener('click',()=>{ void openOfficialPermissions(user); }); actionCell.append(permissions);
+        }
+      }
+      row.append(actionCell);
+      usersBody.append(row);
+    }
+  }
+  async function loadDashboard() {
+    if (window.EB.state.role !== 'admin') return;
+    void loadActivityTimes();
+    const db = window.EB.supabase;
+    let profilesResult, rolesResult, reportsResult, schedulesResult, formsResult, logsResult;
+    try {
+      [profilesResult, rolesResult, reportsResult, schedulesResult, formsResult, logsResult] = await Promise.race([
+        Promise.all([
+          window.EBZonesData.readAll(() => db.from('profiles').select('id,full_name,email,phone,position,status,zone,created_at').order('id')),
+          window.EBZonesData.readAll(() => db.from('user_roles').select('user_id,role').order('user_id').order('role')),
+          window.EBZonesData.readAll(() => db.from('reports').select('id,title,location,status,severity,official_notes,created_at').in('status',['Pending','For Action','Hazardous']).order('id')),
+          window.EBZonesData.readAll(() => db.from('schedules').select('id,zone,collector_id,status,day_of_week,time_start,time_end,waste_type,notes,created_at').order('id')),
+          window.EBZonesData.readAll(() => db.from('compliance_forms').select('id,resident_id,status,collection_date,collection_zone,schedule_id,created_at').eq('status','Under Review').order('id')),
+          db.from('system_logs').select('id,actor_id,level,action,category,created_at,details').order('created_at',{ascending:false}).order('id',{ascending:false}).limit(8),
+        ]),
+        new Promise((_, reject) => setTimeout(() => reject(new Error('Dashboard data timed out. Check the connection and refresh.')), 15000)),
+      ]);
+    } catch (error) {
+      setFeedback(error.message || 'Could not load dashboard data.', 'error');
+      return;
+    }
+    const error = [profilesResult, rolesResult, reportsResult, schedulesResult, formsResult, logsResult].find(result => result.error)?.error;
+    if (error) { setFeedback(error.message || 'Could not load dashboard data.', 'error'); return; }
+    const roleMap = new Map((rolesResult.data || []).map(item => [item.user_id, item.role]));
+    const roleSets = new Map();
+    for (const item of rolesResult.data || []) {
+      if (!roleSets.has(item.user_id)) roleSets.set(item.user_id,new Set());
+      roleSets.get(item.user_id).add(item.role);
+    }
+    users = (profilesResult.data || []).map(profile => ({
+      ...profile,
+      zone: canonicalAreaZone(profile.zone) || profile.zone,
+      role: roleMap.get(profile.id) || 'unknown',
+      roleCount: roleSets.get(profile.id)?.size || 0,
+    }));
+    const zoneFilter = document.getElementById('zone-filter');
+    const selectedZone = zoneFilter.value;
+    zoneFilter.replaceChildren(new Option('All Zones',''));
+    for (const zone of [...new Set(users.map(user => user.zone).filter(Boolean))].sort()) zoneFilter.add(new Option(zone,zone));
+    if (selectedZone && ![...zoneFilter.options].some(option => option.value === selectedZone)) zoneFilter.add(new Option(selectedZone,selectedZone));
+    zoneFilter.value = selectedZone;
+    applyUserRouteFilters();
+    document.getElementById('count-total').textContent = users.length;
+    document.getElementById('count-residents').textContent = users.filter(user => user.role === 'resident' && user.status !== 'Disabled').length;
+    document.getElementById('count-collectors').textContent = users.filter(user => user.role === 'collector' && user.status !== 'Disabled').length;
+    document.getElementById('count-officials').textContent = users.filter(user => ['official','admin'].includes(user.role) && user.status !== 'Disabled').length;
+    renderUsers();
+    const logsBody = document.getElementById('logs-body');
+    logsBody.replaceChildren();
+    if (!logsResult.data?.length) logsBody.textContent = 'No activity recorded yet.';
+    for (const log of logsResult.data || []) {
+      const item = document.createElement('div');
+      item.className = 'log';
+      const title = document.createElement('strong');
+      const activity=window.EBActivityData.present(log,new Map(users.map(user=>[user.id,user])));
+      title.textContent = activity.title;
+      const date = document.createElement('small');
+      date.textContent = `${activity.actor} · ${activity.date} · ${activity.time}`;
+      const context = document.createElement('small');
+      context.className = 'activity-context';
+      context.textContent = `${activity.level} · ${activity.category}${activity.referenced ? ` · ${activity.affected}` : ''}${activity.before || activity.after ? ` · ${activity.before || 'Not recorded'} → ${activity.after || 'Not recorded'}` : ''}`;
+      item.append(title, date, context);
+      logsBody.append(item);
+    }
+    const account=new URLSearchParams(location.search).get('account');
+    if(window.EBActivityData.validId(account)){
+      const target=users.find(user=>user.id===account);
+      if(!target) setFeedback('This record is no longer available.','error');
+      else if(!accountContextOpened && new URLSearchParams(location.search).get('permissions')==='1'){
+        accountContextOpened=true;
+        if(target.role==='official' && target.status!=='Disabled') void openOfficialPermissions(target);
+        else setFeedback('Official permissions are unavailable for this account.','error');
+      }
+      if(!document.getElementById('clear-account-context')){
+        const back=document.createElement('a');back.id='clear-account-context';back.className='portal-link';back.href='/admin.html?view=users';back.textContent='Show all accounts';document.getElementById('user-range').after(back);
+      }
+    }
+    return { profiles: profilesResult.data || [], roles: rolesResult.data || [], schedules: schedulesResult.data || [], reports: reportsResult.data || [], forms: formsResult.data || [] };
+  }
+  let dashboardStarted = false;
+  let activityTimes = new Map();
+  let activityUnavailable = false;
+  let activityLoading = false;
+  async function loadActivityTimes() {
+    if (activityLoading || window.EB?.state?.role !== 'admin' || !window.EB.state.session) return;
+    activityLoading = true;
+    const actor = window.EB.state.session.user.id;
+    try {
+      const result = await window.EBZonesData.readAll(() => window.EB.supabase.from('user_activity').select('user_id,last_active_at').order('user_id'));
+      if (window.EB.state.session?.user.id !== actor || window.EB.state.role !== 'admin') return;
+      if (result.error) throw result.error;
+      activityTimes = new Map((result.data || []).map(row => [row.user_id, row.last_active_at]));
+      activityUnavailable = false;
+    } catch (_) { activityTimes.clear(); activityUnavailable = true; }
+    finally { activityLoading = false; renderUsers(); }
+  }
+  setInterval(() => {
+    if (document.visibilityState === 'visible' && new URLSearchParams(location.search).get('view') === 'users') void loadActivityTimes();
+  }, 60000);
+  document.addEventListener('visibilitychange', () => {
+    if (document.visibilityState === 'visible' && dashboardStarted) void loadActivityTimes();
+  });
+  let accountContextOpened = false;
+  let adminRefreshTimer = null;
+  window.EBAdminAttention.init(loadServiceAreas);
+  document.addEventListener('eb:data', () => {
+    if (!dashboardStarted) return;
+    clearTimeout(adminRefreshTimer);
+    adminRefreshTimer = setTimeout(() => { void loadServiceAreas(); }, 350);
+  });
+  function startDashboard() {
+    if (dashboardStarted) return;
+    if (!window.EB?.state?.session || window.EB.state.role !== 'admin') {
+      window.EBAdminAttention.fail();
+      setFeedback('Admin session not available. Sign in again at /admin.html.', 'error');
+      return;
+    }
+    dashboardStarted = true;
+    void loadActivityTimes();
+    adminQuickButton.hidden=false;
+    document.getElementById('dashboard-primary').hidden=false;
+    const adminName=window.EB.state.profile?.full_name || window.EB.state.session.user.email || 'Administrator';
+    document.getElementById('welcome').textContent = `Signed in as ${adminName}`;
+    document.getElementById('admin-sidebar-name').textContent=adminName;
+    void loadServiceAreas();
+  }
+  if (window.EB?.state?.ready) startDashboard();
+  else document.addEventListener('eb:ready', startDashboard, {once:true});
+  setTimeout(() => {
+    if (!dashboardStarted && location.pathname.endsWith('/admin.html')) {
+      window.EBAdminAttention.fail();
+      setFeedback('Admin dashboard could not finish signing in. Refresh or sign in again.', 'error');
+    }
+  }, 12000);
+</script>
+<script src="/admin-activity.js"></script>
+<dialog id="official-command-dialog" aria-labelledby="official-command-title">
+  <div class="official-command-head"><span aria-hidden="true">⌕</span><input id="official-command-input" type="search" autocomplete="off" placeholder="Search portal sections and actions" aria-label="Search portal commands" role="combobox" aria-controls="official-command-results" aria-expanded="false" aria-autocomplete="list"><kbd>Esc to close</kbd></div>
+  <div id="official-command-title" class="sr-only">EcoBarangay command palette</div>
+  <div id="official-command-results" class="official-command-results" role="listbox" aria-label="Available commands"></div>
+</dialog>
+<script src="/official-ui.js"></script>
+</body>
+</html>

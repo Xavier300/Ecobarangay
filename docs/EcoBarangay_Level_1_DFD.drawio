@@ -1,0 +1,621 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" compressed="false">
+  <diagram id="ecobarangay-level-1" name="EcoBarangay Level 1 DFD">
+    <mxGraphModel grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" page="1" pageScale="1" pageWidth="2610" pageHeight="1480" background="#fffefa">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="LEVEL 1 DATA FLOW DIAGRAM — ECOBARANGAY" parent="1" style="fontFamily=Arial;fontColor=#272628;html=1;whiteSpace=wrap;text;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=40;fontStyle=1;connectable=0;" vertex="1">
+          <mxGeometry x="30" y="18" width="2550" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="legend" value="Each arrow is one data flow. Repeated entity names and data store IDs refer to the same entity or store." parent="1" style="fontFamily=Arial;fontColor=#272628;html=1;whiteSpace=wrap;text;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=19;fontStyle=0;connectable=0;" vertex="1">
+          <mxGeometry x="30" y="74" width="2550" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="p1" value="1.0" parent="1" style="fontFamily=Arial;fontColor=#272628;html=1;whiteSpace=wrap;swimlane;startSize=42;horizontal=1;rounded=1;arcSize=12;collapsible=0;childLayout=none;fillColor=#fae6a8;swimlaneFillColor=#fff7e2;strokeColor=#7b673b;strokeWidth=2;fontSize=19;fontStyle=1;" vertex="1">
+          <mxGeometry x="572" y="129" width="202" height="291" as="geometry" />
+        </mxCell>
+        <mxCell id="p1-text" value="Account access" parent="p1" style="fontFamily=Arial;fontColor=#272628;html=1;whiteSpace=wrap;text;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=24;fontStyle=1;connectable=0;" vertex="1">
+          <mxGeometry x="8" y="42" width="186" height="249" as="geometry" />
+        </mxCell>
+        <mxCell id="p1-R" value="Residents" parent="1" style="fontFamily=Arial;fontColor=#272628;html=1;whiteSpace=wrap;rounded=0;fillColor=#fae6a8;strokeColor=#7b673b;strokeWidth=2;fontSize=19;fontStyle=1;" vertex="1">
+          <mxGeometry x="41" y="131" width="201" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="p1-R-in" value="" edge="1" parent="1" source="p1-R" target="p1" style="noEdgeStyle=1;orthogonal=1;rounded=0;html=1;endArrow=classic;endFill=1;startArrow=none;endSize=9;strokeWidth=2.5;strokeColor=#1d4f89;exitPerimeter=0;entryPerimeter=0;exitX=1;exitY=0.35555556;entryX=0;entryY=0.11683849;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p1-R-in-label" value="Registration and login details" vertex="1" parent="p1-R-in" style="edgeLabel;align=center;verticalAlign=middle;html=1;fontFamily=Arial;fontSize=16;fontColor=#1d4f89;resizable=1;connectable=0;">
+          <mxGeometry relative="1" x="0" y="0" width="308" height="22" as="geometry">
+            <mxPoint x="0" y="-17" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p1-R-out" value="" edge="1" parent="1" source="p1" target="p1-R" style="noEdgeStyle=1;orthogonal=1;rounded=0;html=1;endArrow=classic;endFill=1;startArrow=none;endSize=9;strokeWidth=2.5;strokeColor=#8b451f;exitPerimeter=0;entryPerimeter=0;exitX=0;exitY=0.26116838;entryX=1;entryY=0.82222222;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p1-R-out-label" value="Sign-in result" vertex="1" parent="p1-R-out" style="edgeLabel;align=center;verticalAlign=middle;html=1;fontFamily=Arial;fontSize=16;fontColor=#8b451f;resizable=1;connectable=0;">
+          <mxGeometry relative="1" x="0" y="0" width="308" height="22" as="geometry">
+            <mxPoint x="0" y="-17" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p1-C" value="Waste Collectors" parent="1" style="fontFamily=Arial;fontColor=#272628;html=1;whiteSpace=wrap;rounded=0;fillColor=#fae6a8;strokeColor=#7b673b;strokeWidth=2;fontSize=19;fontStyle=1;" vertex="1">
+          <mxGeometry x="41" y="230" width="201" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="p1-C-in" value="" edge="1" parent="1" source="p1-C" target="p1" style="noEdgeStyle=1;orthogonal=1;rounded=0;html=1;endArrow=classic;endFill=1;startArrow=none;endSize=9;strokeWidth=2.5;strokeColor=#1d4f89;exitPerimeter=0;entryPerimeter=0;exitX=1;exitY=0.35555556;entryX=0;entryY=0.45704467;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p1-C-in-label" value="Login credentials" vertex="1" parent="p1-C-in" style="edgeLabel;align=center;verticalAlign=middle;html=1;fontFamily=Arial;fontSize=16;fontColor=#1d4f89;resizable=1;connectable=0;">
+          <mxGeometry relative="1" x="0" y="0" width="308" height="22" as="geometry">
+            <mxPoint x="0" y="-17" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p1-C-out" value="" edge="1" parent="1" source="p1" target="p1-C" style="noEdgeStyle=1;orthogonal=1;rounded=0;html=1;endArrow=classic;endFill=1;startArrow=none;endSize=9;strokeWidth=2.5;strokeColor=#8b451f;exitPerimeter=0;entryPerimeter=0;exitX=0;exitY=0.60137457;entryX=1;entryY=0.82222222;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p1-C-out-label" value="Sign-in result" vertex="1" parent="p1-C-out" style="edgeLabel;align=center;verticalAlign=middle;html=1;fontFamily=Arial;fontSize=16;fontColor=#8b451f;resizable=1;connectable=0;">
+          <mxGeometry relative="1" x="0" y="0" width="308" height="22" as="geometry">
+            <mxPoint x="0" y="-17" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p1-store-1" value="" parent="1" style="fontFamily=Arial;fontColor=#272628;html=1;whiteSpace=wrap;shape=partialRectangle;right=0;fillColor=#fff7e2;strokeColor=#7b673b;strokeWidth=2;" vertex="1">
+          <mxGeometry x="1085" y="131" width="203" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="p1-store-1-code" value="D1" parent="p1-store-1" style="fontFamily=Arial;fontColor=#272628;html=1;whiteSpace=wrap;fillColor=#fae6a8;strokeColor=#7b673b;strokeWidth=2;fontSize=16;fontStyle=1;connectable=0;" vertex="1">
+          <mxGeometry x="0" y="0" width="42" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="p1-store-1-text" value="Accounts, roles and permissions" parent="p1-store-1" style="fontFamily=Arial;fontColor=#272628;html=1;whiteSpace=wrap;text;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=16;fontStyle=1;connectable=0;" vertex="1">
+          <mxGeometry x="46" y="0" width="152" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="p1-store-1-write" value="" edge="1" parent="1" source="p1" target="p1-store-1" style="noEdgeStyle=1;orthogonal=1;rounded=0;html=1;endArrow=classic;endFill=1;startArrow=none;endSize=9;strokeWidth=2.5;strokeColor=#41464c;exitPerimeter=0;entryPerimeter=0;exitX=1;exitY=0.11683849;entryX=0;entryY=0.35555556;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p1-store-1-write-label" value="Resident account and profile details" vertex="1" parent="p1-store-1-write" style="edgeLabel;align=center;verticalAlign=middle;html=1;fontFamily=Arial;fontSize=16;fontColor=#41464c;resizable=1;connectable=0;">
+          <mxGeometry relative="1" x="0" y="0" width="289" height="22" as="geometry">
+            <mxPoint x="0" y="-17" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p1-store-1-read" value="" edge="1" parent="1" source="p1-store-1" target="p1" style="noEdgeStyle=1;orthogonal=1;rounded=0;html=1;endArrow=classic;endFill=1;startArrow=none;endSize=9;strokeWidth=2.5;strokeColor=#41464c;exitPerimeter=0;entryPerimeter=0;exitX=0;exitY=0.82222222;entryX=1;entryY=0.26116838;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p1-store-1-read-label" value="Account and role details" vertex="1" parent="p1-store-1-read" style="edgeLabel;align=center;verticalAlign=middle;html=1;fontFamily=Arial;fontSize=16;fontColor=#41464c;resizable=1;connectable=0;">
+          <mxGeometry relative="1" x="0" y="0" width="289" height="22" as="geometry">
+            <mxPoint x="0" y="-17" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p2" value="2.0" parent="1" style="fontFamily=Arial;fontColor=#272628;html=1;whiteSpace=wrap;swimlane;startSize=42;horizontal=1;rounded=1;arcSize=12;collapsible=0;childLayout=none;fillColor=#fae6a8;swimlaneFillColor=#fff7e2;strokeColor=#7b673b;strokeWidth=2;fontSize=19;fontStyle=1;" vertex="1">
+          <mxGeometry x="1872" y="129" width="202" height="291" as="geometry" />
+        </mxCell>
+        <mxCell id="p2-text" value="Collection scheduling" parent="p2" style="fontFamily=Arial;fontColor=#272628;html=1;whiteSpace=wrap;text;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=24;fontStyle=1;connectable=0;" vertex="1">
+          <mxGeometry x="8" y="42" width="186" height="249" as="geometry" />
+        </mxCell>
+        <mxCell id="p2-R" value="Residents" parent="1" style="fontFamily=Arial;fontColor=#272628;html=1;whiteSpace=wrap;rounded=0;fillColor=#fae6a8;strokeColor=#7b673b;strokeWidth=2;fontSize=19;fontStyle=1;" vertex="1">
+          <mxGeometry x="1341" y="131" width="201" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="p2-R-out" value="" edge="1" parent="1" source="p2" target="p2-R" style="noEdgeStyle=1;orthogonal=1;rounded=0;html=1;endArrow=classic;endFill=1;startArrow=none;endSize=9;strokeWidth=2.5;strokeColor=#8b451f;exitPerimeter=0;entryPerimeter=0;exitX=0;exitY=0.18556701;entryX=1;entryY=0.57777778;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p2-R-out-label" value="Waste collection schedule" vertex="1" parent="p2-R-out" style="edgeLabel;align=center;verticalAlign=middle;html=1;fontFamily=Arial;fontSize=16;fontColor=#8b451f;resizable=1;connectable=0;">
+          <mxGeometry relative="1" x="0" y="0" width="308" height="22" as="geometry">
+            <mxPoint x="0" y="-17" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p2-C" value="Waste Collectors" parent="1" style="fontFamily=Arial;fontColor=#272628;html=1;whiteSpace=wrap;rounded=0;fillColor=#fae6a8;strokeColor=#7b673b;strokeWidth=2;fontSize=19;fontStyle=1;" vertex="1">
+          <mxGeometry x="1341" y="230" width="201" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="p2-C-in" value="" edge="1" parent="1" source="p2-C" target="p2" style="noEdgeStyle=1;orthogonal=1;rounded=0;html=1;endArrow=classic;endFill=1;startArrow=none;endSize=9;strokeWidth=2.5;strokeColor=#1d4f89;exitPerimeter=0;entryPerimeter=0;exitX=1;exitY=0.35555556;entryX=0;entryY=0.45704467;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p2-C-in-label" value="Collection completion status" vertex="1" parent="p2-C-in" style="edgeLabel;align=center;verticalAlign=middle;html=1;fontFamily=Arial;fontSize=16;fontColor=#1d4f89;resizable=1;connectable=0;">
+          <mxGeometry relative="1" x="0" y="0" width="308" height="22" as="geometry">
+            <mxPoint x="0" y="-17" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p2-C-out" value="" edge="1" parent="1" source="p2" target="p2-C" style="noEdgeStyle=1;orthogonal=1;rounded=0;html=1;endArrow=classic;endFill=1;startArrow=none;endSize=9;strokeWidth=2.5;strokeColor=#8b451f;exitPerimeter=0;entryPerimeter=0;exitX=0;exitY=0.60137457;entryX=1;entryY=0.82222222;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p2-C-out-label" value="Assigned schedules" vertex="1" parent="p2-C-out" style="edgeLabel;align=center;verticalAlign=middle;html=1;fontFamily=Arial;fontSize=16;fontColor=#8b451f;resizable=1;connectable=0;">
+          <mxGeometry relative="1" x="0" y="0" width="308" height="22" as="geometry">
+            <mxPoint x="0" y="-17" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p2-O" value="Barangay Officials" parent="1" style="fontFamily=Arial;fontColor=#272628;html=1;whiteSpace=wrap;rounded=0;fillColor=#fae6a8;strokeColor=#7b673b;strokeWidth=2;fontSize=19;fontStyle=1;" vertex="1">
+          <mxGeometry x="1341" y="329" width="201" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="p2-O-in" value="" edge="1" parent="1" source="p2-O" target="p2" style="noEdgeStyle=1;orthogonal=1;rounded=0;html=1;endArrow=classic;endFill=1;startArrow=none;endSize=9;strokeWidth=2.5;strokeColor=#1d4f89;exitPerimeter=0;entryPerimeter=0;exitX=1;exitY=0.35555556;entryX=0;entryY=0.79725086;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p2-O-in-label" value="Schedule and assignment details" vertex="1" parent="p2-O-in" style="edgeLabel;align=center;verticalAlign=middle;html=1;fontFamily=Arial;fontSize=16;fontColor=#1d4f89;resizable=1;connectable=0;">
+          <mxGeometry relative="1" x="0" y="0" width="308" height="22" as="geometry">
+            <mxPoint x="0" y="-17" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p2-O-out" value="" edge="1" parent="1" source="p2" target="p2-O" style="noEdgeStyle=1;orthogonal=1;rounded=0;html=1;endArrow=classic;endFill=1;startArrow=none;endSize=9;strokeWidth=2.5;strokeColor=#8b451f;exitPerimeter=0;entryPerimeter=0;exitX=0;exitY=0.94158076;entryX=1;entryY=0.82222222;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p2-O-out-label" value="Collection status" vertex="1" parent="p2-O-out" style="edgeLabel;align=center;verticalAlign=middle;html=1;fontFamily=Arial;fontSize=16;fontColor=#8b451f;resizable=1;connectable=0;">
+          <mxGeometry relative="1" x="0" y="0" width="308" height="22" as="geometry">
+            <mxPoint x="0" y="-17" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p2-store-1" value="" parent="1" style="fontFamily=Arial;fontColor=#272628;html=1;whiteSpace=wrap;shape=partialRectangle;right=0;fillColor=#fff7e2;strokeColor=#7b673b;strokeWidth=2;" vertex="1">
+          <mxGeometry x="2385" y="131" width="203" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="p2-store-1-code" value="D2" parent="p2-store-1" style="fontFamily=Arial;fontColor=#272628;html=1;whiteSpace=wrap;fillColor=#fae6a8;strokeColor=#7b673b;strokeWidth=2;fontSize=16;fontStyle=1;connectable=0;" vertex="1">
+          <mxGeometry x="0" y="0" width="42" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="p2-store-1-text" value="Collection schedules" parent="p2-store-1" style="fontFamily=Arial;fontColor=#272628;html=1;whiteSpace=wrap;text;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=16;fontStyle=1;connectable=0;" vertex="1">
+          <mxGeometry x="46" y="0" width="152" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="p2-store-1-write" value="" edge="1" parent="1" source="p2" target="p2-store-1" style="noEdgeStyle=1;orthogonal=1;rounded=0;html=1;endArrow=classic;endFill=1;startArrow=none;endSize=9;strokeWidth=2.5;strokeColor=#41464c;exitPerimeter=0;entryPerimeter=0;exitX=1;exitY=0.11683849;entryX=0;entryY=0.35555556;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p2-store-1-write-label" value="Schedules and collection updates" vertex="1" parent="p2-store-1-write" style="edgeLabel;align=center;verticalAlign=middle;html=1;fontFamily=Arial;fontSize=16;fontColor=#41464c;resizable=1;connectable=0;">
+          <mxGeometry relative="1" x="0" y="0" width="289" height="22" as="geometry">
+            <mxPoint x="0" y="-17" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p2-store-1-read" value="" edge="1" parent="1" source="p2-store-1" target="p2" style="noEdgeStyle=1;orthogonal=1;rounded=0;html=1;endArrow=classic;endFill=1;startArrow=none;endSize=9;strokeWidth=2.5;strokeColor=#41464c;exitPerimeter=0;entryPerimeter=0;exitX=0;exitY=0.82222222;entryX=1;entryY=0.26116838;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p2-store-1-read-label" value="Collection schedule records" vertex="1" parent="p2-store-1-read" style="edgeLabel;align=center;verticalAlign=middle;html=1;fontFamily=Arial;fontSize=16;fontColor=#41464c;resizable=1;connectable=0;">
+          <mxGeometry relative="1" x="0" y="0" width="289" height="22" as="geometry">
+            <mxPoint x="0" y="-17" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p3" value="3.0" parent="1" style="fontFamily=Arial;fontColor=#272628;html=1;whiteSpace=wrap;swimlane;startSize=42;horizontal=1;rounded=1;arcSize=12;collapsible=0;childLayout=none;fillColor=#fae6a8;swimlaneFillColor=#fff7e2;strokeColor=#7b673b;strokeWidth=2;fontSize=19;fontStyle=1;" vertex="1">
+          <mxGeometry x="572" y="464" width="202" height="291" as="geometry" />
+        </mxCell>
+        <mxCell id="p3-text" value="Incident reporting" parent="p3" style="fontFamily=Arial;fontColor=#272628;html=1;whiteSpace=wrap;text;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=24;fontStyle=1;connectable=0;" vertex="1">
+          <mxGeometry x="8" y="42" width="186" height="249" as="geometry" />
+        </mxCell>
+        <mxCell id="p3-R" value="Residents" parent="1" style="fontFamily=Arial;fontColor=#272628;html=1;whiteSpace=wrap;rounded=0;fillColor=#fae6a8;strokeColor=#7b673b;strokeWidth=2;fontSize=19;fontStyle=1;" vertex="1">
+          <mxGeometry x="41" y="466" width="201" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="p3-R-in" value="" edge="1" parent="1" source="p3-R" target="p3" style="noEdgeStyle=1;orthogonal=1;rounded=0;html=1;endArrow=classic;endFill=1;startArrow=none;endSize=9;strokeWidth=2.5;strokeColor=#1d4f89;exitPerimeter=0;entryPerimeter=0;exitX=1;exitY=0.35555556;entryX=0;entryY=0.11683849;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p3-R-in-label" value="Incident report and evidence" vertex="1" parent="p3-R-in" style="edgeLabel;align=center;verticalAlign=middle;html=1;fontFamily=Arial;fontSize=16;fontColor=#1d4f89;resizable=1;connectable=0;">
+          <mxGeometry relative="1" x="0" y="0" width="308" height="22" as="geometry">
+            <mxPoint x="0" y="-17" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p3-R-out" value="" edge="1" parent="1" source="p3" target="p3-R" style="noEdgeStyle=1;orthogonal=1;rounded=0;html=1;endArrow=classic;endFill=1;startArrow=none;endSize=9;strokeWidth=2.5;strokeColor=#8b451f;exitPerimeter=0;entryPerimeter=0;exitX=0;exitY=0.26116838;entryX=1;entryY=0.82222222;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p3-R-out-label" value="Report status and notes" vertex="1" parent="p3-R-out" style="edgeLabel;align=center;verticalAlign=middle;html=1;fontFamily=Arial;fontSize=16;fontColor=#8b451f;resizable=1;connectable=0;">
+          <mxGeometry relative="1" x="0" y="0" width="308" height="22" as="geometry">
+            <mxPoint x="0" y="-17" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p3-O" value="Barangay Officials" parent="1" style="fontFamily=Arial;fontColor=#272628;html=1;whiteSpace=wrap;rounded=0;fillColor=#fae6a8;strokeColor=#7b673b;strokeWidth=2;fontSize=19;fontStyle=1;" vertex="1">
+          <mxGeometry x="41" y="565" width="201" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="p3-O-in" value="" edge="1" parent="1" source="p3-O" target="p3" style="noEdgeStyle=1;orthogonal=1;rounded=0;html=1;endArrow=classic;endFill=1;startArrow=none;endSize=9;strokeWidth=2.5;strokeColor=#1d4f89;exitPerimeter=0;entryPerimeter=0;exitX=1;exitY=0.35555556;entryX=0;entryY=0.45704467;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p3-O-in-label" value="Report status and review notes" vertex="1" parent="p3-O-in" style="edgeLabel;align=center;verticalAlign=middle;html=1;fontFamily=Arial;fontSize=16;fontColor=#1d4f89;resizable=1;connectable=0;">
+          <mxGeometry relative="1" x="0" y="0" width="308" height="22" as="geometry">
+            <mxPoint x="0" y="-17" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p3-O-out" value="" edge="1" parent="1" source="p3" target="p3-O" style="noEdgeStyle=1;orthogonal=1;rounded=0;html=1;endArrow=classic;endFill=1;startArrow=none;endSize=9;strokeWidth=2.5;strokeColor=#8b451f;exitPerimeter=0;entryPerimeter=0;exitX=0;exitY=0.60137457;entryX=1;entryY=0.82222222;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p3-O-out-label" value="Resident reports and evidence" vertex="1" parent="p3-O-out" style="edgeLabel;align=center;verticalAlign=middle;html=1;fontFamily=Arial;fontSize=16;fontColor=#8b451f;resizable=1;connectable=0;">
+          <mxGeometry relative="1" x="0" y="0" width="308" height="22" as="geometry">
+            <mxPoint x="0" y="-17" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p3-store-1" value="" parent="1" style="fontFamily=Arial;fontColor=#272628;html=1;whiteSpace=wrap;shape=partialRectangle;right=0;fillColor=#fff7e2;strokeColor=#7b673b;strokeWidth=2;" vertex="1">
+          <mxGeometry x="1085" y="466" width="203" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="p3-store-1-code" value="D3" parent="p3-store-1" style="fontFamily=Arial;fontColor=#272628;html=1;whiteSpace=wrap;fillColor=#fae6a8;strokeColor=#7b673b;strokeWidth=2;fontSize=16;fontStyle=1;connectable=0;" vertex="1">
+          <mxGeometry x="0" y="0" width="42" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="p3-store-1-text" value="Reports and status history" parent="p3-store-1" style="fontFamily=Arial;fontColor=#272628;html=1;whiteSpace=wrap;text;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=16;fontStyle=1;connectable=0;" vertex="1">
+          <mxGeometry x="46" y="0" width="152" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="p3-store-1-write" value="" edge="1" parent="1" source="p3" target="p3-store-1" style="noEdgeStyle=1;orthogonal=1;rounded=0;html=1;endArrow=classic;endFill=1;startArrow=none;endSize=9;strokeWidth=2.5;strokeColor=#41464c;exitPerimeter=0;entryPerimeter=0;exitX=1;exitY=0.11683849;entryX=0;entryY=0.35555556;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p3-store-1-write-label" value="Incident reports and review updates" vertex="1" parent="p3-store-1-write" style="edgeLabel;align=center;verticalAlign=middle;html=1;fontFamily=Arial;fontSize=16;fontColor=#41464c;resizable=1;connectable=0;">
+          <mxGeometry relative="1" x="0" y="0" width="289" height="22" as="geometry">
+            <mxPoint x="0" y="-17" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p3-store-1-read" value="" edge="1" parent="1" source="p3-store-1" target="p3" style="noEdgeStyle=1;orthogonal=1;rounded=0;html=1;endArrow=classic;endFill=1;startArrow=none;endSize=9;strokeWidth=2.5;strokeColor=#41464c;exitPerimeter=0;entryPerimeter=0;exitX=0;exitY=0.82222222;entryX=1;entryY=0.26116838;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p3-store-1-read-label" value="Reports and status history" vertex="1" parent="p3-store-1-read" style="edgeLabel;align=center;verticalAlign=middle;html=1;fontFamily=Arial;fontSize=16;fontColor=#41464c;resizable=1;connectable=0;">
+          <mxGeometry relative="1" x="0" y="0" width="289" height="22" as="geometry">
+            <mxPoint x="0" y="-17" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p4" value="4.0" parent="1" style="fontFamily=Arial;fontColor=#272628;html=1;whiteSpace=wrap;swimlane;startSize=42;horizontal=1;rounded=1;arcSize=12;collapsible=0;childLayout=none;fillColor=#fae6a8;swimlaneFillColor=#fff7e2;strokeColor=#7b673b;strokeWidth=2;fontSize=19;fontStyle=1;" vertex="1">
+          <mxGeometry x="1872" y="464" width="202" height="291" as="geometry" />
+        </mxCell>
+        <mxCell id="p4-text" value="Self-Compliance review" parent="p4" style="fontFamily=Arial;fontColor=#272628;html=1;whiteSpace=wrap;text;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=24;fontStyle=1;connectable=0;" vertex="1">
+          <mxGeometry x="8" y="42" width="186" height="249" as="geometry" />
+        </mxCell>
+        <mxCell id="p4-R" value="Residents" parent="1" style="fontFamily=Arial;fontColor=#272628;html=1;whiteSpace=wrap;rounded=0;fillColor=#fae6a8;strokeColor=#7b673b;strokeWidth=2;fontSize=19;fontStyle=1;" vertex="1">
+          <mxGeometry x="1341" y="466" width="201" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="p4-R-in" value="" edge="1" parent="1" source="p4-R" target="p4" style="noEdgeStyle=1;orthogonal=1;rounded=0;html=1;endArrow=classic;endFill=1;startArrow=none;endSize=9;strokeWidth=2.5;strokeColor=#1d4f89;exitPerimeter=0;entryPerimeter=0;exitX=1;exitY=0.35555556;entryX=0;entryY=0.11683849;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p4-R-in-label" value="Self-Compliance form" vertex="1" parent="p4-R-in" style="edgeLabel;align=center;verticalAlign=middle;html=1;fontFamily=Arial;fontSize=16;fontColor=#1d4f89;resizable=1;connectable=0;">
+          <mxGeometry relative="1" x="0" y="0" width="308" height="22" as="geometry">
+            <mxPoint x="0" y="-17" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p4-R-out" value="" edge="1" parent="1" source="p4" target="p4-R" style="noEdgeStyle=1;orthogonal=1;rounded=0;html=1;endArrow=classic;endFill=1;startArrow=none;endSize=9;strokeWidth=2.5;strokeColor=#8b451f;exitPerimeter=0;entryPerimeter=0;exitX=0;exitY=0.26116838;entryX=1;entryY=0.82222222;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p4-R-out-label" value="Compliance status" vertex="1" parent="p4-R-out" style="edgeLabel;align=center;verticalAlign=middle;html=1;fontFamily=Arial;fontSize=16;fontColor=#8b451f;resizable=1;connectable=0;">
+          <mxGeometry relative="1" x="0" y="0" width="308" height="22" as="geometry">
+            <mxPoint x="0" y="-17" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p4-C" value="Waste Collectors" parent="1" style="fontFamily=Arial;fontColor=#272628;html=1;whiteSpace=wrap;rounded=0;fillColor=#fae6a8;strokeColor=#7b673b;strokeWidth=2;fontSize=19;fontStyle=1;" vertex="1">
+          <mxGeometry x="1341" y="565" width="201" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="p4-C-in" value="" edge="1" parent="1" source="p4-C" target="p4" style="noEdgeStyle=1;orthogonal=1;rounded=0;html=1;endArrow=classic;endFill=1;startArrow=none;endSize=9;strokeWidth=2.5;strokeColor=#1d4f89;exitPerimeter=0;entryPerimeter=0;exitX=1;exitY=0.35555556;entryX=0;entryY=0.45704467;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p4-C-in-label" value="Compliance review decision" vertex="1" parent="p4-C-in" style="edgeLabel;align=center;verticalAlign=middle;html=1;fontFamily=Arial;fontSize=16;fontColor=#1d4f89;resizable=1;connectable=0;">
+          <mxGeometry relative="1" x="0" y="0" width="308" height="22" as="geometry">
+            <mxPoint x="0" y="-17" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p4-C-out" value="" edge="1" parent="1" source="p4" target="p4-C" style="noEdgeStyle=1;orthogonal=1;rounded=0;html=1;endArrow=classic;endFill=1;startArrow=none;endSize=9;strokeWidth=2.5;strokeColor=#8b451f;exitPerimeter=0;entryPerimeter=0;exitX=0;exitY=0.60137457;entryX=1;entryY=0.82222222;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p4-C-out-label" value="Eligible household forms" vertex="1" parent="p4-C-out" style="edgeLabel;align=center;verticalAlign=middle;html=1;fontFamily=Arial;fontSize=16;fontColor=#8b451f;resizable=1;connectable=0;">
+          <mxGeometry relative="1" x="0" y="0" width="308" height="22" as="geometry">
+            <mxPoint x="0" y="-17" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p4-O" value="Barangay Officials" parent="1" style="fontFamily=Arial;fontColor=#272628;html=1;whiteSpace=wrap;rounded=0;fillColor=#fae6a8;strokeColor=#7b673b;strokeWidth=2;fontSize=19;fontStyle=1;" vertex="1">
+          <mxGeometry x="1341" y="664" width="201" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="p4-O-in" value="" edge="1" parent="1" source="p4-O" target="p4" style="noEdgeStyle=1;orthogonal=1;rounded=0;html=1;endArrow=classic;endFill=1;startArrow=none;endSize=9;strokeWidth=2.5;strokeColor=#1d4f89;exitPerimeter=0;entryPerimeter=0;exitX=1;exitY=0.35555556;entryX=0;entryY=0.79725086;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p4-O-in-label" value="Compliance review decision" vertex="1" parent="p4-O-in" style="edgeLabel;align=center;verticalAlign=middle;html=1;fontFamily=Arial;fontSize=16;fontColor=#1d4f89;resizable=1;connectable=0;">
+          <mxGeometry relative="1" x="0" y="0" width="308" height="22" as="geometry">
+            <mxPoint x="0" y="-17" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p4-O-out" value="" edge="1" parent="1" source="p4" target="p4-O" style="noEdgeStyle=1;orthogonal=1;rounded=0;html=1;endArrow=classic;endFill=1;startArrow=none;endSize=9;strokeWidth=2.5;strokeColor=#8b451f;exitPerimeter=0;entryPerimeter=0;exitX=0;exitY=0.94158076;entryX=1;entryY=0.82222222;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p4-O-out-label" value="Household compliance records" vertex="1" parent="p4-O-out" style="edgeLabel;align=center;verticalAlign=middle;html=1;fontFamily=Arial;fontSize=16;fontColor=#8b451f;resizable=1;connectable=0;">
+          <mxGeometry relative="1" x="0" y="0" width="308" height="22" as="geometry">
+            <mxPoint x="0" y="-17" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p4-store-1" value="" parent="1" style="fontFamily=Arial;fontColor=#272628;html=1;whiteSpace=wrap;shape=partialRectangle;right=0;fillColor=#fff7e2;strokeColor=#7b673b;strokeWidth=2;" vertex="1">
+          <mxGeometry x="2385" y="466" width="203" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="p4-store-1-code" value="D4" parent="p4-store-1" style="fontFamily=Arial;fontColor=#272628;html=1;whiteSpace=wrap;fillColor=#fae6a8;strokeColor=#7b673b;strokeWidth=2;fontSize=16;fontStyle=1;connectable=0;" vertex="1">
+          <mxGeometry x="0" y="0" width="42" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="p4-store-1-text" value="Self-Compliance forms" parent="p4-store-1" style="fontFamily=Arial;fontColor=#272628;html=1;whiteSpace=wrap;text;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=16;fontStyle=1;connectable=0;" vertex="1">
+          <mxGeometry x="46" y="0" width="152" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="p4-store-1-write" value="" edge="1" parent="1" source="p4" target="p4-store-1" style="noEdgeStyle=1;orthogonal=1;rounded=0;html=1;endArrow=classic;endFill=1;startArrow=none;endSize=9;strokeWidth=2.5;strokeColor=#41464c;exitPerimeter=0;entryPerimeter=0;exitX=1;exitY=0.11683849;entryX=0;entryY=0.35555556;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p4-store-1-write-label" value="Declarations and review decisions" vertex="1" parent="p4-store-1-write" style="edgeLabel;align=center;verticalAlign=middle;html=1;fontFamily=Arial;fontSize=16;fontColor=#41464c;resizable=1;connectable=0;">
+          <mxGeometry relative="1" x="0" y="0" width="289" height="22" as="geometry">
+            <mxPoint x="0" y="-17" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p4-store-1-read" value="" edge="1" parent="1" source="p4-store-1" target="p4" style="noEdgeStyle=1;orthogonal=1;rounded=0;html=1;endArrow=classic;endFill=1;startArrow=none;endSize=9;strokeWidth=2.5;strokeColor=#41464c;exitPerimeter=0;entryPerimeter=0;exitX=0;exitY=0.82222222;entryX=1;entryY=0.26116838;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p4-store-1-read-label" value="Household compliance forms" vertex="1" parent="p4-store-1-read" style="edgeLabel;align=center;verticalAlign=middle;html=1;fontFamily=Arial;fontSize=16;fontColor=#41464c;resizable=1;connectable=0;">
+          <mxGeometry relative="1" x="0" y="0" width="289" height="22" as="geometry">
+            <mxPoint x="0" y="-17" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p5" value="5.0" parent="1" style="fontFamily=Arial;fontColor=#272628;html=1;whiteSpace=wrap;swimlane;startSize=42;horizontal=1;rounded=1;arcSize=12;collapsible=0;childLayout=none;fillColor=#fae6a8;swimlaneFillColor=#fff7e2;strokeColor=#7b673b;strokeWidth=2;fontSize=19;fontStyle=1;" vertex="1">
+          <mxGeometry x="572" y="799" width="202" height="291" as="geometry" />
+        </mxCell>
+        <mxCell id="p5-text" value="Announcements and awareness" parent="p5" style="fontFamily=Arial;fontColor=#272628;html=1;whiteSpace=wrap;text;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=24;fontStyle=1;connectable=0;" vertex="1">
+          <mxGeometry x="8" y="42" width="186" height="249" as="geometry" />
+        </mxCell>
+        <mxCell id="p5-R" value="Residents" parent="1" style="fontFamily=Arial;fontColor=#272628;html=1;whiteSpace=wrap;rounded=0;fillColor=#fae6a8;strokeColor=#7b673b;strokeWidth=2;fontSize=19;fontStyle=1;" vertex="1">
+          <mxGeometry x="41" y="801" width="201" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="p5-R-out" value="" edge="1" parent="1" source="p5" target="p5-R" style="noEdgeStyle=1;orthogonal=1;rounded=0;html=1;endArrow=classic;endFill=1;startArrow=none;endSize=9;strokeWidth=2.5;strokeColor=#8b451f;exitPerimeter=0;entryPerimeter=0;exitX=0;exitY=0.18556701;entryX=1;entryY=0.57777778;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p5-R-out-label" value="Announcements and eco-tips" vertex="1" parent="p5-R-out" style="edgeLabel;align=center;verticalAlign=middle;html=1;fontFamily=Arial;fontSize=16;fontColor=#8b451f;resizable=1;connectable=0;">
+          <mxGeometry relative="1" x="0" y="0" width="308" height="22" as="geometry">
+            <mxPoint x="0" y="-17" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p5-C" value="Waste Collectors" parent="1" style="fontFamily=Arial;fontColor=#272628;html=1;whiteSpace=wrap;rounded=0;fillColor=#fae6a8;strokeColor=#7b673b;strokeWidth=2;fontSize=19;fontStyle=1;" vertex="1">
+          <mxGeometry x="41" y="900" width="201" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="p5-C-out" value="" edge="1" parent="1" source="p5" target="p5-C" style="noEdgeStyle=1;orthogonal=1;rounded=0;html=1;endArrow=classic;endFill=1;startArrow=none;endSize=9;strokeWidth=2.5;strokeColor=#8b451f;exitPerimeter=0;entryPerimeter=0;exitX=0;exitY=0.52577320;entryX=1;entryY=0.57777778;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p5-C-out-label" value="General announcements" vertex="1" parent="p5-C-out" style="edgeLabel;align=center;verticalAlign=middle;html=1;fontFamily=Arial;fontSize=16;fontColor=#8b451f;resizable=1;connectable=0;">
+          <mxGeometry relative="1" x="0" y="0" width="308" height="22" as="geometry">
+            <mxPoint x="0" y="-17" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p5-O" value="Barangay Officials" parent="1" style="fontFamily=Arial;fontColor=#272628;html=1;whiteSpace=wrap;rounded=0;fillColor=#fae6a8;strokeColor=#7b673b;strokeWidth=2;fontSize=19;fontStyle=1;" vertex="1">
+          <mxGeometry x="41" y="999" width="201" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="p5-O-in" value="" edge="1" parent="1" source="p5-O" target="p5" style="noEdgeStyle=1;orthogonal=1;rounded=0;html=1;endArrow=classic;endFill=1;startArrow=none;endSize=9;strokeWidth=2.5;strokeColor=#1d4f89;exitPerimeter=0;entryPerimeter=0;exitX=1;exitY=0.35555556;entryX=0;entryY=0.79725086;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p5-O-in-label" value="Announcement details" vertex="1" parent="p5-O-in" style="edgeLabel;align=center;verticalAlign=middle;html=1;fontFamily=Arial;fontSize=16;fontColor=#1d4f89;resizable=1;connectable=0;">
+          <mxGeometry relative="1" x="0" y="0" width="308" height="22" as="geometry">
+            <mxPoint x="0" y="-17" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p5-O-out" value="" edge="1" parent="1" source="p5" target="p5-O" style="noEdgeStyle=1;orthogonal=1;rounded=0;html=1;endArrow=classic;endFill=1;startArrow=none;endSize=9;strokeWidth=2.5;strokeColor=#8b451f;exitPerimeter=0;entryPerimeter=0;exitX=0;exitY=0.94158076;entryX=1;entryY=0.82222222;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p5-O-out-label" value="Announcement records" vertex="1" parent="p5-O-out" style="edgeLabel;align=center;verticalAlign=middle;html=1;fontFamily=Arial;fontSize=16;fontColor=#8b451f;resizable=1;connectable=0;">
+          <mxGeometry relative="1" x="0" y="0" width="308" height="22" as="geometry">
+            <mxPoint x="0" y="-17" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p5-store-1" value="" parent="1" style="fontFamily=Arial;fontColor=#272628;html=1;whiteSpace=wrap;shape=partialRectangle;right=0;fillColor=#fff7e2;strokeColor=#7b673b;strokeWidth=2;" vertex="1">
+          <mxGeometry x="1085" y="801" width="203" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="p5-store-1-code" value="D5" parent="p5-store-1" style="fontFamily=Arial;fontColor=#272628;html=1;whiteSpace=wrap;fillColor=#fae6a8;strokeColor=#7b673b;strokeWidth=2;fontSize=16;fontStyle=1;connectable=0;" vertex="1">
+          <mxGeometry x="0" y="0" width="42" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="p5-store-1-text" value="Announcements" parent="p5-store-1" style="fontFamily=Arial;fontColor=#272628;html=1;whiteSpace=wrap;text;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=16;fontStyle=1;connectable=0;" vertex="1">
+          <mxGeometry x="46" y="0" width="152" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="p5-store-1-write" value="" edge="1" parent="1" source="p5" target="p5-store-1" style="noEdgeStyle=1;orthogonal=1;rounded=0;html=1;endArrow=classic;endFill=1;startArrow=none;endSize=9;strokeWidth=2.5;strokeColor=#41464c;exitPerimeter=0;entryPerimeter=0;exitX=1;exitY=0.11683849;entryX=0;entryY=0.35555556;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p5-store-1-write-label" value="Announcement details" vertex="1" parent="p5-store-1-write" style="edgeLabel;align=center;verticalAlign=middle;html=1;fontFamily=Arial;fontSize=16;fontColor=#41464c;resizable=1;connectable=0;">
+          <mxGeometry relative="1" x="0" y="0" width="289" height="22" as="geometry">
+            <mxPoint x="0" y="-17" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p5-store-1-read" value="" edge="1" parent="1" source="p5-store-1" target="p5" style="noEdgeStyle=1;orthogonal=1;rounded=0;html=1;endArrow=classic;endFill=1;startArrow=none;endSize=9;strokeWidth=2.5;strokeColor=#41464c;exitPerimeter=0;entryPerimeter=0;exitX=0;exitY=0.82222222;entryX=1;entryY=0.26116838;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p5-store-1-read-label" value="Published announcements" vertex="1" parent="p5-store-1-read" style="edgeLabel;align=center;verticalAlign=middle;html=1;fontFamily=Arial;fontSize=16;fontColor=#41464c;resizable=1;connectable=0;">
+          <mxGeometry relative="1" x="0" y="0" width="289" height="22" as="geometry">
+            <mxPoint x="0" y="-17" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p6" value="6.0" parent="1" style="fontFamily=Arial;fontColor=#272628;html=1;whiteSpace=wrap;swimlane;startSize=42;horizontal=1;rounded=1;arcSize=12;collapsible=0;childLayout=none;fillColor=#fae6a8;swimlaneFillColor=#fff7e2;strokeColor=#7b673b;strokeWidth=2;fontSize=19;fontStyle=1;" vertex="1">
+          <mxGeometry x="1872" y="799" width="202" height="291" as="geometry" />
+        </mxCell>
+        <mxCell id="p6-text" value="User and zone administration" parent="p6" style="fontFamily=Arial;fontColor=#272628;html=1;whiteSpace=wrap;text;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=24;fontStyle=1;connectable=0;" vertex="1">
+          <mxGeometry x="8" y="42" width="186" height="249" as="geometry" />
+        </mxCell>
+        <mxCell id="p6-A" value="Administrator" parent="1" style="fontFamily=Arial;fontColor=#272628;html=1;whiteSpace=wrap;rounded=0;fillColor=#fae6a8;strokeColor=#7b673b;strokeWidth=2;fontSize=19;fontStyle=1;" vertex="1">
+          <mxGeometry x="1341" y="801" width="201" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="p6-A-in" value="" edge="1" parent="1" source="p6-A" target="p6" style="noEdgeStyle=1;orthogonal=1;rounded=0;html=1;endArrow=classic;endFill=1;startArrow=none;endSize=9;strokeWidth=2.5;strokeColor=#1d4f89;exitPerimeter=0;entryPerimeter=0;exitX=1;exitY=0.35555556;entryX=0;entryY=0.11683849;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p6-A-in-label" value="Account, permission and zone changes" vertex="1" parent="p6-A-in" style="edgeLabel;align=center;verticalAlign=middle;html=1;fontFamily=Arial;fontSize=16;fontColor=#1d4f89;resizable=1;connectable=0;">
+          <mxGeometry relative="1" x="0" y="0" width="308" height="22" as="geometry">
+            <mxPoint x="0" y="-17" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p6-A-out" value="" edge="1" parent="1" source="p6" target="p6-A" style="noEdgeStyle=1;orthogonal=1;rounded=0;html=1;endArrow=classic;endFill=1;startArrow=none;endSize=9;strokeWidth=2.5;strokeColor=#8b451f;exitPerimeter=0;entryPerimeter=0;exitX=0;exitY=0.26116838;entryX=1;entryY=0.82222222;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p6-A-out-label" value="Account, zone and activity records" vertex="1" parent="p6-A-out" style="edgeLabel;align=center;verticalAlign=middle;html=1;fontFamily=Arial;fontSize=16;fontColor=#8b451f;resizable=1;connectable=0;">
+          <mxGeometry relative="1" x="0" y="0" width="308" height="22" as="geometry">
+            <mxPoint x="0" y="-17" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p6-store-1" value="" parent="1" style="fontFamily=Arial;fontColor=#272628;html=1;whiteSpace=wrap;shape=partialRectangle;right=0;fillColor=#fff7e2;strokeColor=#7b673b;strokeWidth=2;" vertex="1">
+          <mxGeometry x="2385" y="801" width="203" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="p6-store-1-code" value="D1" parent="p6-store-1" style="fontFamily=Arial;fontColor=#272628;html=1;whiteSpace=wrap;fillColor=#fae6a8;strokeColor=#7b673b;strokeWidth=2;fontSize=16;fontStyle=1;connectable=0;" vertex="1">
+          <mxGeometry x="0" y="0" width="42" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="p6-store-1-text" value="Accounts, roles and permissions" parent="p6-store-1" style="fontFamily=Arial;fontColor=#272628;html=1;whiteSpace=wrap;text;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=16;fontStyle=1;connectable=0;" vertex="1">
+          <mxGeometry x="46" y="0" width="152" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="p6-store-1-write" value="" edge="1" parent="1" source="p6" target="p6-store-1" style="noEdgeStyle=1;orthogonal=1;rounded=0;html=1;endArrow=classic;endFill=1;startArrow=none;endSize=9;strokeWidth=2.5;strokeColor=#41464c;exitPerimeter=0;entryPerimeter=0;exitX=1;exitY=0.11683849;entryX=0;entryY=0.35555556;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p6-store-1-write-label" value="Account and permission updates" vertex="1" parent="p6-store-1-write" style="edgeLabel;align=center;verticalAlign=middle;html=1;fontFamily=Arial;fontSize=16;fontColor=#41464c;resizable=1;connectable=0;">
+          <mxGeometry relative="1" x="0" y="0" width="289" height="22" as="geometry">
+            <mxPoint x="0" y="-17" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p6-store-1-read" value="" edge="1" parent="1" source="p6-store-1" target="p6" style="noEdgeStyle=1;orthogonal=1;rounded=0;html=1;endArrow=classic;endFill=1;startArrow=none;endSize=9;strokeWidth=2.5;strokeColor=#41464c;exitPerimeter=0;entryPerimeter=0;exitX=0;exitY=0.82222222;entryX=1;entryY=0.26116838;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p6-store-1-read-label" value="Account and role details" vertex="1" parent="p6-store-1-read" style="edgeLabel;align=center;verticalAlign=middle;html=1;fontFamily=Arial;fontSize=16;fontColor=#41464c;resizable=1;connectable=0;">
+          <mxGeometry relative="1" x="0" y="0" width="289" height="22" as="geometry">
+            <mxPoint x="0" y="-17" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p6-store-2" value="" parent="1" style="fontFamily=Arial;fontColor=#272628;html=1;whiteSpace=wrap;shape=partialRectangle;right=0;fillColor=#fff7e2;strokeColor=#7b673b;strokeWidth=2;" vertex="1">
+          <mxGeometry x="2385" y="900" width="203" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="p6-store-2-code" value="D6" parent="p6-store-2" style="fontFamily=Arial;fontColor=#272628;html=1;whiteSpace=wrap;fillColor=#fae6a8;strokeColor=#7b673b;strokeWidth=2;fontSize=16;fontStyle=1;connectable=0;" vertex="1">
+          <mxGeometry x="0" y="0" width="42" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="p6-store-2-text" value="Service zones" parent="p6-store-2" style="fontFamily=Arial;fontColor=#272628;html=1;whiteSpace=wrap;text;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=16;fontStyle=1;connectable=0;" vertex="1">
+          <mxGeometry x="46" y="0" width="152" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="p6-store-2-write" value="" edge="1" parent="1" source="p6" target="p6-store-2" style="noEdgeStyle=1;orthogonal=1;rounded=0;html=1;endArrow=classic;endFill=1;startArrow=none;endSize=9;strokeWidth=2.5;strokeColor=#41464c;exitPerimeter=0;entryPerimeter=0;exitX=1;exitY=0.45704467;entryX=0;entryY=0.35555556;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p6-store-2-write-label" value="Zone status updates" vertex="1" parent="p6-store-2-write" style="edgeLabel;align=center;verticalAlign=middle;html=1;fontFamily=Arial;fontSize=16;fontColor=#41464c;resizable=1;connectable=0;">
+          <mxGeometry relative="1" x="0" y="0" width="289" height="22" as="geometry">
+            <mxPoint x="0" y="-17" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p6-store-2-read" value="" edge="1" parent="1" source="p6-store-2" target="p6" style="noEdgeStyle=1;orthogonal=1;rounded=0;html=1;endArrow=classic;endFill=1;startArrow=none;endSize=9;strokeWidth=2.5;strokeColor=#41464c;exitPerimeter=0;entryPerimeter=0;exitX=0;exitY=0.82222222;entryX=1;entryY=0.60137457;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p6-store-2-read-label" value="Service zone records" vertex="1" parent="p6-store-2-read" style="edgeLabel;align=center;verticalAlign=middle;html=1;fontFamily=Arial;fontSize=16;fontColor=#41464c;resizable=1;connectable=0;">
+          <mxGeometry relative="1" x="0" y="0" width="289" height="22" as="geometry">
+            <mxPoint x="0" y="-17" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p6-store-3" value="" parent="1" style="fontFamily=Arial;fontColor=#272628;html=1;whiteSpace=wrap;shape=partialRectangle;right=0;fillColor=#fff7e2;strokeColor=#7b673b;strokeWidth=2;" vertex="1">
+          <mxGeometry x="2385" y="999" width="203" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="p6-store-3-code" value="D7" parent="p6-store-3" style="fontFamily=Arial;fontColor=#272628;html=1;whiteSpace=wrap;fillColor=#fae6a8;strokeColor=#7b673b;strokeWidth=2;fontSize=16;fontStyle=1;connectable=0;" vertex="1">
+          <mxGeometry x="0" y="0" width="42" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="p6-store-3-text" value="Activity logs" parent="p6-store-3" style="fontFamily=Arial;fontColor=#272628;html=1;whiteSpace=wrap;text;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=16;fontStyle=1;connectable=0;" vertex="1">
+          <mxGeometry x="46" y="0" width="152" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="p6-store-3-write" value="" edge="1" parent="1" source="p6" target="p6-store-3" style="noEdgeStyle=1;orthogonal=1;rounded=0;html=1;endArrow=classic;endFill=1;startArrow=none;endSize=9;strokeWidth=2.5;strokeColor=#41464c;exitPerimeter=0;entryPerimeter=0;exitX=1;exitY=0.79725086;entryX=0;entryY=0.35555556;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p6-store-3-write-label" value="Administrative activity records" vertex="1" parent="p6-store-3-write" style="edgeLabel;align=center;verticalAlign=middle;html=1;fontFamily=Arial;fontSize=16;fontColor=#41464c;resizable=1;connectable=0;">
+          <mxGeometry relative="1" x="0" y="0" width="289" height="22" as="geometry">
+            <mxPoint x="0" y="-17" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p6-store-3-read" value="" edge="1" parent="1" source="p6-store-3" target="p6" style="noEdgeStyle=1;orthogonal=1;rounded=0;html=1;endArrow=classic;endFill=1;startArrow=none;endSize=9;strokeWidth=2.5;strokeColor=#41464c;exitPerimeter=0;entryPerimeter=0;exitX=0;exitY=0.82222222;entryX=1;entryY=0.94158076;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p6-store-3-read-label" value="System activity logs" vertex="1" parent="p6-store-3-read" style="edgeLabel;align=center;verticalAlign=middle;html=1;fontFamily=Arial;fontSize=16;fontColor=#41464c;resizable=1;connectable=0;">
+          <mxGeometry relative="1" x="0" y="0" width="289" height="22" as="geometry">
+            <mxPoint x="0" y="-17" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p7" value="7.0" parent="1" style="fontFamily=Arial;fontColor=#272628;html=1;whiteSpace=wrap;swimlane;startSize=42;horizontal=1;rounded=1;arcSize=12;collapsible=0;childLayout=none;fillColor=#fae6a8;swimlaneFillColor=#fff7e2;strokeColor=#7b673b;strokeWidth=2;fontSize=19;fontStyle=1;" vertex="1">
+          <mxGeometry x="572" y="1134" width="202" height="291" as="geometry" />
+        </mxCell>
+        <mxCell id="p7-text" value="Analytics and reporting" parent="p7" style="fontFamily=Arial;fontColor=#272628;html=1;whiteSpace=wrap;text;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=24;fontStyle=1;connectable=0;" vertex="1">
+          <mxGeometry x="8" y="42" width="186" height="249" as="geometry" />
+        </mxCell>
+        <mxCell id="p7-O" value="Barangay Officials" parent="1" style="fontFamily=Arial;fontColor=#272628;html=1;whiteSpace=wrap;rounded=0;fillColor=#fae6a8;strokeColor=#7b673b;strokeWidth=2;fontSize=19;fontStyle=1;" vertex="1">
+          <mxGeometry x="41" y="1136" width="201" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="p7-O-in" value="" edge="1" parent="1" source="p7-O" target="p7" style="noEdgeStyle=1;orthogonal=1;rounded=0;html=1;endArrow=classic;endFill=1;startArrow=none;endSize=9;strokeWidth=2.5;strokeColor=#1d4f89;exitPerimeter=0;entryPerimeter=0;exitX=1;exitY=0.35555556;entryX=0;entryY=0.11683849;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p7-O-in-label" value="Year and zone filters" vertex="1" parent="p7-O-in" style="edgeLabel;align=center;verticalAlign=middle;html=1;fontFamily=Arial;fontSize=16;fontColor=#1d4f89;resizable=1;connectable=0;">
+          <mxGeometry relative="1" x="0" y="0" width="308" height="22" as="geometry">
+            <mxPoint x="0" y="-17" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p7-O-out" value="" edge="1" parent="1" source="p7" target="p7-O" style="noEdgeStyle=1;orthogonal=1;rounded=0;html=1;endArrow=classic;endFill=1;startArrow=none;endSize=9;strokeWidth=2.5;strokeColor=#8b451f;exitPerimeter=0;entryPerimeter=0;exitX=0;exitY=0.26116838;entryX=1;entryY=0.82222222;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p7-O-out-label" value="Analytics and report summaries" vertex="1" parent="p7-O-out" style="edgeLabel;align=center;verticalAlign=middle;html=1;fontFamily=Arial;fontSize=16;fontColor=#8b451f;resizable=1;connectable=0;">
+          <mxGeometry relative="1" x="0" y="0" width="308" height="22" as="geometry">
+            <mxPoint x="0" y="-17" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p7-store-1" value="" parent="1" style="fontFamily=Arial;fontColor=#272628;html=1;whiteSpace=wrap;shape=partialRectangle;right=0;fillColor=#fff7e2;strokeColor=#7b673b;strokeWidth=2;" vertex="1">
+          <mxGeometry x="1085" y="1136" width="203" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="p7-store-1-code" value="D1" parent="p7-store-1" style="fontFamily=Arial;fontColor=#272628;html=1;whiteSpace=wrap;fillColor=#fae6a8;strokeColor=#7b673b;strokeWidth=2;fontSize=16;fontStyle=1;connectable=0;" vertex="1">
+          <mxGeometry x="0" y="0" width="42" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="p7-store-1-text" value="Accounts, roles and permissions" parent="p7-store-1" style="fontFamily=Arial;fontColor=#272628;html=1;whiteSpace=wrap;text;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=16;fontStyle=1;connectable=0;" vertex="1">
+          <mxGeometry x="46" y="0" width="152" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="p7-store-1-read" value="" edge="1" parent="1" source="p7-store-1" target="p7" style="noEdgeStyle=1;orthogonal=1;rounded=0;html=1;endArrow=classic;endFill=1;startArrow=none;endSize=9;strokeWidth=2.5;strokeColor=#41464c;exitPerimeter=0;entryPerimeter=0;exitX=0;exitY=0.57777778;entryX=1;entryY=0.18556701;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p7-store-1-read-label" value="Resident account records" vertex="1" parent="p7-store-1-read" style="edgeLabel;align=center;verticalAlign=middle;html=1;fontFamily=Arial;fontSize=16;fontColor=#41464c;resizable=1;connectable=0;">
+          <mxGeometry relative="1" x="0" y="0" width="289" height="22" as="geometry">
+            <mxPoint x="0" y="-17" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p7-store-2" value="" parent="1" style="fontFamily=Arial;fontColor=#272628;html=1;whiteSpace=wrap;shape=partialRectangle;right=0;fillColor=#fff7e2;strokeColor=#7b673b;strokeWidth=2;" vertex="1">
+          <mxGeometry x="1085" y="1235" width="203" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="p7-store-2-code" value="D3" parent="p7-store-2" style="fontFamily=Arial;fontColor=#272628;html=1;whiteSpace=wrap;fillColor=#fae6a8;strokeColor=#7b673b;strokeWidth=2;fontSize=16;fontStyle=1;connectable=0;" vertex="1">
+          <mxGeometry x="0" y="0" width="42" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="p7-store-2-text" value="Reports and status history" parent="p7-store-2" style="fontFamily=Arial;fontColor=#272628;html=1;whiteSpace=wrap;text;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=16;fontStyle=1;connectable=0;" vertex="1">
+          <mxGeometry x="46" y="0" width="152" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="p7-store-2-read" value="" edge="1" parent="1" source="p7-store-2" target="p7" style="noEdgeStyle=1;orthogonal=1;rounded=0;html=1;endArrow=classic;endFill=1;startArrow=none;endSize=9;strokeWidth=2.5;strokeColor=#41464c;exitPerimeter=0;entryPerimeter=0;exitX=0;exitY=0.57777778;entryX=1;entryY=0.52577320;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p7-store-2-read-label" value="Incident report records" vertex="1" parent="p7-store-2-read" style="edgeLabel;align=center;verticalAlign=middle;html=1;fontFamily=Arial;fontSize=16;fontColor=#41464c;resizable=1;connectable=0;">
+          <mxGeometry relative="1" x="0" y="0" width="289" height="22" as="geometry">
+            <mxPoint x="0" y="-17" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p7-store-3" value="" parent="1" style="fontFamily=Arial;fontColor=#272628;html=1;whiteSpace=wrap;shape=partialRectangle;right=0;fillColor=#fff7e2;strokeColor=#7b673b;strokeWidth=2;" vertex="1">
+          <mxGeometry x="1085" y="1334" width="203" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="p7-store-3-code" value="D4" parent="p7-store-3" style="fontFamily=Arial;fontColor=#272628;html=1;whiteSpace=wrap;fillColor=#fae6a8;strokeColor=#7b673b;strokeWidth=2;fontSize=16;fontStyle=1;connectable=0;" vertex="1">
+          <mxGeometry x="0" y="0" width="42" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="p7-store-3-text" value="Self-Compliance forms" parent="p7-store-3" style="fontFamily=Arial;fontColor=#272628;html=1;whiteSpace=wrap;text;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=16;fontStyle=1;connectable=0;" vertex="1">
+          <mxGeometry x="46" y="0" width="152" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="p7-store-3-read" value="" edge="1" parent="1" source="p7-store-3" target="p7" style="noEdgeStyle=1;orthogonal=1;rounded=0;html=1;endArrow=classic;endFill=1;startArrow=none;endSize=9;strokeWidth=2.5;strokeColor=#41464c;exitPerimeter=0;entryPerimeter=0;exitX=0;exitY=0.57777778;entryX=1;entryY=0.86597938;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p7-store-3-read-label" value="Household compliance records" vertex="1" parent="p7-store-3-read" style="edgeLabel;align=center;verticalAlign=middle;html=1;fontFamily=Arial;fontSize=16;fontColor=#41464c;resizable=1;connectable=0;">
+          <mxGeometry relative="1" x="0" y="0" width="289" height="22" as="geometry">
+            <mxPoint x="0" y="-17" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p8" value="8.0" parent="1" style="fontFamily=Arial;fontColor=#272628;html=1;whiteSpace=wrap;swimlane;startSize=42;horizontal=1;rounded=1;arcSize=12;collapsible=0;childLayout=none;fillColor=#fae6a8;swimlaneFillColor=#fff7e2;strokeColor=#7b673b;strokeWidth=2;fontSize=19;fontStyle=1;" vertex="1">
+          <mxGeometry x="1872" y="1134" width="202" height="291" as="geometry" />
+        </mxCell>
+        <mxCell id="p8-text" value="AI-assisted CCTV monitoring" parent="p8" style="fontFamily=Arial;fontColor=#272628;html=1;whiteSpace=wrap;text;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=24;fontStyle=1;connectable=0;" vertex="1">
+          <mxGeometry x="8" y="42" width="186" height="249" as="geometry" />
+        </mxCell>
+        <mxCell id="p8-O" value="Barangay Officials" parent="1" style="fontFamily=Arial;fontColor=#272628;html=1;whiteSpace=wrap;rounded=0;fillColor=#fae6a8;strokeColor=#7b673b;strokeWidth=2;fontSize=19;fontStyle=1;" vertex="1">
+          <mxGeometry x="1341" y="1136" width="201" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="p8-O-in" value="" edge="1" parent="1" source="p8-O" target="p8" style="noEdgeStyle=1;orthogonal=1;rounded=0;html=1;endArrow=classic;endFill=1;startArrow=none;endSize=9;strokeWidth=2.5;strokeColor=#1d4f89;exitPerimeter=0;entryPerimeter=0;exitX=1;exitY=0.35555556;entryX=0;entryY=0.11683849;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p8-O-in-label" value="Detection review decision" vertex="1" parent="p8-O-in" style="edgeLabel;align=center;verticalAlign=middle;html=1;fontFamily=Arial;fontSize=16;fontColor=#1d4f89;resizable=1;connectable=0;">
+          <mxGeometry relative="1" x="0" y="0" width="308" height="22" as="geometry">
+            <mxPoint x="0" y="-17" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p8-O-out" value="" edge="1" parent="1" source="p8" target="p8-O" style="noEdgeStyle=1;orthogonal=1;rounded=0;html=1;endArrow=classic;endFill=1;startArrow=none;endSize=9;strokeWidth=2.5;strokeColor=#8b451f;exitPerimeter=0;entryPerimeter=0;exitX=0;exitY=0.26116838;entryX=1;entryY=0.82222222;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p8-O-out-label" value="Potential garbage detections" vertex="1" parent="p8-O-out" style="edgeLabel;align=center;verticalAlign=middle;html=1;fontFamily=Arial;fontSize=16;fontColor=#8b451f;resizable=1;connectable=0;">
+          <mxGeometry relative="1" x="0" y="0" width="308" height="22" as="geometry">
+            <mxPoint x="0" y="-17" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p8-store-1" value="" parent="1" style="fontFamily=Arial;fontColor=#272628;html=1;whiteSpace=wrap;shape=partialRectangle;right=0;fillColor=#fff7e2;strokeColor=#7b673b;strokeWidth=2;" vertex="1">
+          <mxGeometry x="2385" y="1136" width="203" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="p8-store-1-code" value="D8" parent="p8-store-1" style="fontFamily=Arial;fontColor=#272628;html=1;whiteSpace=wrap;fillColor=#fae6a8;strokeColor=#7b673b;strokeWidth=2;fontSize=16;fontStyle=1;connectable=0;" vertex="1">
+          <mxGeometry x="0" y="0" width="42" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="p8-store-1-text" value="CCTV detections and evidence" parent="p8-store-1" style="fontFamily=Arial;fontColor=#272628;html=1;whiteSpace=wrap;text;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=16;fontStyle=1;connectable=0;" vertex="1">
+          <mxGeometry x="46" y="0" width="152" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="p8-store-1-write" value="" edge="1" parent="1" source="p8" target="p8-store-1" style="noEdgeStyle=1;orthogonal=1;rounded=0;html=1;endArrow=classic;endFill=1;startArrow=none;endSize=9;strokeWidth=2.5;strokeColor=#41464c;exitPerimeter=0;entryPerimeter=0;exitX=1;exitY=0.11683849;entryX=0;entryY=0.35555556;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p8-store-1-write-label" value="Detection snapshots and review status" vertex="1" parent="p8-store-1-write" style="edgeLabel;align=center;verticalAlign=middle;html=1;fontFamily=Arial;fontSize=16;fontColor=#41464c;resizable=1;connectable=0;">
+          <mxGeometry relative="1" x="0" y="0" width="289" height="22" as="geometry">
+            <mxPoint x="0" y="-17" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p8-store-1-read" value="" edge="1" parent="1" source="p8-store-1" target="p8" style="noEdgeStyle=1;orthogonal=1;rounded=0;html=1;endArrow=classic;endFill=1;startArrow=none;endSize=9;strokeWidth=2.5;strokeColor=#41464c;exitPerimeter=0;entryPerimeter=0;exitX=0;exitY=0.82222222;entryX=1;entryY=0.26116838;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p8-store-1-read-label" value="CCTV detection records" vertex="1" parent="p8-store-1-read" style="edgeLabel;align=center;verticalAlign=middle;html=1;fontFamily=Arial;fontSize=16;fontColor=#41464c;resizable=1;connectable=0;">
+          <mxGeometry relative="1" x="0" y="0" width="289" height="22" as="geometry">
+            <mxPoint x="0" y="-17" as="offset" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

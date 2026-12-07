@@ -1,0 +1,766 @@
+.official-command-trigger { display:flex; align-items:center; gap:10px; width:210px; height:36px; padding:0 11px; background:#f8faf9; border:1px solid #dce6df; border-radius:10px; color:#64796b; font:600 11px 'Plus Jakarta Sans',sans-serif; cursor:pointer; }
+.official-command-trigger kbd { margin-left:auto; padding:2px 5px; border:1px solid #dce6df; border-radius:5px; background:#fff; color:#789083; font:700 10px 'Plus Jakarta Sans',sans-serif; }
+.official-command-trigger:hover { border-color:#b7d9c2; background:#fff; }
+.official-live-status { display:flex; align-items:center; gap:7px; white-space:nowrap; color:#607668; font-size:10.5px; font-weight:700; }
+.official-live-dot { width:7px; height:7px; border-radius:50%; background:#52b788; box-shadow:0 0 0 3px #52b7881f; animation:officialDot 3s ease-in-out infinite; }
+.official-live-status.offline .official-live-dot { background:#94a3a0; box-shadow:none; animation:none; }
+@keyframes officialDot { 50% { opacity:.55; } }
+#official-command-dialog { position:fixed; inset:0 0 auto; width:min(560px,calc(100vw - 32px)); max-height:min(70vh,600px); margin:8vh auto 0; padding:0; overflow:hidden; border:1px solid #dce6df; border-radius:18px; background:#ffffffed; box-shadow:0 24px 60px #10251b3d; backdrop-filter:blur(12px); color:var(--text); }
+#official-command-dialog::backdrop { background:#0a221875; backdrop-filter:blur(5px); }
+.official-command-head { display:flex; align-items:center; gap:10px; padding:14px 16px; border-bottom:1px solid #e7eee9; }
+.official-command-head input { flex:1; min-width:0; border:0; outline:0; background:transparent; color:var(--text); font:600 14px 'Plus Jakarta Sans',sans-serif; }
+.official-command-head kbd { color:#789083; font:700 10px 'Plus Jakarta Sans',sans-serif; }
+.official-command-results { max-height:50vh; overflow-y:auto; padding:8px; }
+.official-command-results button { display:flex; justify-content:space-between; align-items:center; width:100%; padding:12px 13px; border:0; border-radius:10px; background:transparent; color:var(--text-2); text-align:left; font:700 12px 'Plus Jakarta Sans',sans-serif; cursor:pointer; }
+.official-command-results button.active,.official-command-results button:hover,.official-command-results button:focus-visible { background:#edf7ef; color:var(--g700); outline:none; }
+.official-command-results small { color:#789083; font-size:10px; }
+.official-command-empty { padding:20px 14px; color:var(--text-3); font-size:12px; text-align:center; }
+.sr-only { position:absolute!important; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip:rect(0,0,0,0); white-space:nowrap; border:0; }
+:root {
+  color-scheme: light;
+}
+::view-transition {
+  pointer-events: none;
+}
+::view-transition-group(root) {
+  animation-duration: 220ms;
+  animation-timing-function: ease-in-out;
+}
+@media (prefers-reduced-motion: reduce) {
+  ::view-transition-group(root),
+  ::view-transition-old(root),
+  ::view-transition-new(root) {
+    animation-duration: 0s;
+  }
+}
+.portal-theme {
+  display: inline-flex;
+  flex-shrink: 0;
+  gap: 2px;
+  padding: 3px;
+  border: 1px solid #dce8e2;
+  border-radius: 999px;
+  background: #edf3ef;
+}
+.portal-theme button {
+  display: grid;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  color: #607568;
+  cursor: pointer;
+}
+.portal-theme button[aria-pressed="true"] {
+  background: #fff;
+  color: #215f40;
+  box-shadow: 0 1px 5px #123b2524;
+}
+.portal-theme button:hover {
+  color: #215f40;
+}
+.portal-theme button:focus-visible {
+  outline: 3px solid #40916c;
+  outline-offset: 2px;
+}
+.portal-theme svg {
+  width: 20px;
+  height: 20px;
+  pointer-events: none;
+}
+.portal-switch-link {
+  flex-shrink: 0;
+  color: var(--portal-switch-color, #21573a);
+  white-space: nowrap;
+  font-size: 11px;
+  font-weight: 800;
+  text-underline-offset: 2px;
+}
+.portal-switch-icon { display: none; }
+.admin-portal { --g700: #21573a; --text: #10251b; --text-2: #2d4a37; --text-3: #53685b; }
+.admin-portal > header .header-actions { gap: 8px; justify-content: flex-end; }
+.admin-portal > header .icon-button {
+  width: 36px;
+  height: 36px;
+  padding: 0;
+  border-radius: 10px;
+  font-size: 14px;
+}
+.admin-portal > header .official-command-trigger { flex-shrink: 0; }
+html[data-theme="dark"] .portal-switch-link { --portal-switch-color: #b7e4c7; }
+html[data-theme="dark"] .admin-portal {
+  --text: #ecf5ef;
+  --text-2: #d3e5d9;
+  --text-3: #a9c3b3;
+}
+@media (max-width: 1024px) {
+  .admin-portal .official-live-status { display: none; }
+  .admin-portal .official-command-trigger { width: 170px; }
+}
+@media (max-width: 768px) {
+  .admin-portal > header .header-actions { gap: 5px; }
+  .admin-portal .official-command-trigger {
+    width: 36px;
+    padding: 0;
+    justify-content: center;
+  }
+  .admin-portal .official-command-trigger :is(.command-label, kbd),
+  .portal-switch-link .portal-switch-label { display: none; }
+  .portal-switch-link .portal-switch-icon {
+    display: grid;
+    place-items: center;
+    width: 30px;
+    min-height: 36px;
+    font-size: 16px;
+  }
+}
+@media (max-width: 420px) {
+  .admin-portal > header { display: grid; grid-template-columns: minmax(0, 1fr); gap: 6px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .official-live-dot { animation: none; }
+}
+html[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #101d17;
+  --card: #192a21;
+  --border: #344b3e;
+  --text: #ecf5ef;
+  --text-2: #d3e5d9;
+  --text-3: #a9c3b3;
+  --text-4: #91ad9b;
+  --chart-accent: #b7e4c7;
+  --chart-warning: #fcd27b;
+  --chart-low: #ffada2;
+  --shadow-sm: 0 2px 8px #0003;
+  --shadow: 0 4px 20px #0004;
+  --shadow-lg: 0 12px 40px #0005;
+  background: var(--bg);
+  color: var(--text);
+}
+html[data-theme="dark"] body,
+html[data-theme="dark"] main,
+html[data-theme="dark"] .a-content,
+html[data-theme="dark"] .a-body {
+  background: var(--bg) !important;
+  color: var(--text);
+}
+html[data-theme="dark"] .portal-theme {
+  background: #232c27;
+  border-color: #39483f;
+}
+html[data-theme="dark"] .portal-theme button {
+  color: #a9b8ae;
+}
+html[data-theme="dark"] .portal-theme button[aria-pressed="true"] {
+  background: #3a423d;
+  color: #fff;
+  box-shadow: 0 1px 5px #0004;
+}
+html[data-theme="dark"] .portal-theme button:hover {
+  color: #fff;
+}
+html[data-theme="dark"]
+  :is(
+    header,
+    .stat,
+    .panel,
+    .header-popover,
+    .admin-quick-menu,
+    .zones-stat,
+    .zones-card,
+    .zones-drawer,
+    .activity-card,
+    .activity-filters,
+    .attention-card,
+    .invite-preview,
+    .invite-confirmation,
+    .a-topbar,
+    .a-card,
+    .a-stat,
+    .settings-card,
+    .official-command-dialog,
+    .official-notifications-panel
+  ) {
+  background: var(--card) !important;
+  border-color: var(--border) !important;
+  color: var(--text);
+  box-shadow: var(--shadow-sm);
+}
+html[data-theme="dark"]
+  :is(
+    h1,
+    h2,
+    h3,
+    h4,
+    .stat strong,
+    .zones-stat strong,
+    .zones-card h4,
+    .activity-card strong,
+    .operation-card strong,
+    .dashboard-grid .operation-card span:last-child,
+    .a-card-title,
+    .settings-head h2,
+    .settings-section h3
+  ) {
+  color: var(--text) !important;
+}
+html[data-theme="dark"]
+  :is(
+    .muted,
+    .empty,
+    .log small,
+    .stat span:last-child,
+    .zones-heading p,
+    .zones-stat span,
+    .zones-card p,
+    .activity-heading p,
+    .activity-meta,
+    .invite-helper,
+    .settings-hint,
+    .a-stat-lbl
+  ) {
+  color: var(--text-3) !important;
+}
+html[data-theme="dark"]
+  :is(
+    input,
+    select,
+    textarea,
+    .search,
+    .filter-select,
+    .icon-button,
+    .signout,
+    .portal-link,
+    .pager button,
+    .settings-close,
+    .settings-actions button,
+    .a-icon-btn,
+    .a-menu-btn
+  ) {
+  background: #14241b !important;
+  border-color: var(--border) !important;
+  color: var(--text) !important;
+}
+html[data-theme="dark"] input::placeholder,
+html[data-theme="dark"] textarea::placeholder {
+  color: var(--text-3);
+  opacity: 1;
+}
+html[data-theme="dark"]
+  :is(
+    .operation-card,
+    .dashboard-grid .operation-card,
+    .activity-filters,
+    .attention-details,
+    .invite-summary,
+    .zones-resident,
+    .zones-detail-stat
+  ) {
+  background: #14241b !important;
+  border-color: var(--border) !important;
+  color: var(--text);
+}
+html[data-theme="dark"] .dashboard-grid .operation-card strong,
+html[data-theme="dark"]
+  :is(.dashboard-shortcuts a, .stat-tag, .settings-account button, .a-stat-change.up) {
+  background: #244b35 !important;
+  color: #c5efcf !important;
+  border-color: #3d6c4d;
+}
+html[data-theme="dark"] .dashboard-grid .operation-card.action-required {
+  background: #302b19 !important;
+  border-color: #77633b !important;
+}
+html[data-theme="dark"]
+  :is(.operation-badge, .dashboard-grid .operation-card.action-required strong) {
+  background: #51411c !important;
+  color: #ffe3a0 !important;
+}
+html[data-theme="dark"] :is(th, thead) {
+  background: #20362a !important;
+  color: #d3e5d9 !important;
+}
+html[data-theme="dark"]
+  :is(
+    td,
+    .log,
+    .table-footer,
+    .dashboard-shortcuts,
+    .activity-card,
+    .zones-drawer-header,
+    .zones-drawer-footer
+  ) {
+  border-color: var(--border) !important;
+}
+html[data-theme="dark"] tbody tr:hover,
+html[data-theme="dark"] .a-table tbody tr:hover td {
+  background: #223c2c !important;
+}
+html[data-theme="dark"] ::selection {
+  background: #b7e4c7;
+  color: #101d17;
+}
+html[data-theme="dark"]
+  :is(
+    .admin-quick-menu button,
+    .official-quick-menu button,
+    .header-popover a,
+    .header-popover button,
+    .attention-item,
+    .official-command-results button
+  ):is(:hover, :focus-visible),
+html[data-theme="dark"] .official-command-results button.active {
+  background: #244b35 !important;
+  color: #ecf5ef !important;
+}
+html[data-theme="dark"] .official-command-results small {
+  color: var(--text-3);
+}
+html[data-theme="dark"]
+  :is(
+    .link-button,
+    .header-popover a,
+    .activity-card a,
+    .zones-card a,
+    .attention-actions a,
+    .settings-message
+  ) {
+  color: #b7e4c7 !important;
+}
+html[data-theme="dark"] .notice {
+  background: #203b2a;
+  border-color: #3d6c4d;
+  color: #d1efda;
+}
+html[data-theme="dark"] :is(.notice.error, .settings-message.error) {
+  background: #422422;
+  color: #ffc1b8;
+  border-color: #82453f;
+}
+html[data-theme="dark"] :is(.dashboard-primary, .save, .settings-actions .settings-save) {
+  background: #276443 !important;
+  color: #fff !important;
+}
+/* Legacy Official modules use some inline light surfaces; scope overrides to
+   content/dialogs, never camera images, charts, sidebar branding or status badges. */
+html[data-theme="dark"]
+  :is(.a-body, .settings-card, #official-notification-panel)
+  [style*="background:#fff"],
+html[data-theme="dark"] :is(.a-body, .settings-card) [style*="background: #fff"],
+html[data-theme="dark"] #official-notification-panel {
+  background: var(--card) !important;
+  color: var(--text) !important;
+  border-color: var(--border) !important;
+}
+html[data-theme="dark"] .a-body [style*="background:#f"],
+html[data-theme="dark"] .a-body [style*="background: #f"] {
+  background: #20362a !important;
+}
+html[data-theme="dark"] .a-body [style*="color:var(--g900)"],
+html[data-theme="dark"] .a-body [style*="color:var(--g700)"],
+html[data-theme="dark"] .a-body [style*="color:#166534"],
+html[data-theme="dark"] #official-notification-panel button {
+  color: #b7e4c7 !important;
+}
+html[data-theme="dark"] :focus-visible {
+  outline-color: #a3e635;
+}
+html[data-theme="dark"]
+  :is(
+    .zones-table-card,
+    .zones-details,
+    .zones-details-head,
+    .zones-confirm,
+    .activity-entry,
+    .invitation-preview,
+    .invitation-confirm,
+    .official-quick-menu,
+    #official-command-dialog,
+    #rep-modal-body,
+    #a-cctv .review-card
+  ) {
+  background: var(--card) !important;
+  color: var(--text) !important;
+  border-color: var(--border) !important;
+}
+html[data-theme="dark"]
+  :is(.zones-button, .official-command-trigger, .official-command-trigger kbd) {
+  background: #14241b !important;
+  color: var(--text) !important;
+  border-color: var(--border) !important;
+}
+html[data-theme="dark"]
+  :is(
+    .zones-table-card td:first-child,
+    .zones-resident-stats strong,
+    .zones-collection strong,
+    .zones-details-content h4,
+    .a-card-title,
+    .official-quick-menu button
+  ) {
+  color: var(--text) !important;
+}
+html[data-theme="dark"]
+  :is(
+    .zones-table-title p,
+    .zones-details-content p,
+    .zones-collection p,
+    .zones-collection small,
+    .official-live-status
+  ) {
+  color: var(--text-3) !important;
+}
+html[data-theme="dark"] .zones-table-card tr.selected {
+  background: #244b35 !important;
+}
+html[data-theme="dark"] .official-quick-menu button:hover {
+  background: #244b35 !important;
+}
+/* Selection controls and confirmation dialogs are shared by all Official tables. */
+html[data-theme="dark"] :is(.official-bulk-toolbar, .official-bulk-dialog) {
+  background: var(--card) !important;
+  color: var(--text);
+  border-color: var(--border);
+}
+html[data-theme="dark"] .official-bulk-toolbar small {
+  color: var(--text-3);
+}
+html[data-theme="dark"] .official-bulk-toolbar [data-bulk-clear] {
+  background: #294434;
+  color: var(--text);
+}
+html[data-theme="dark"] .official-bulk-toolbar button:disabled {
+  opacity: 1;
+  background: #26372e;
+  color: #a9c3b3;
+}
+html[data-theme="dark"] .official-bulk-toolbar [data-bulk-delete]:disabled {
+  background: #3c2927;
+  color: #e8b4ad;
+}
+html[data-theme="dark"] :is(#bulk-delete-error, #ann-notify-error) {
+  color: #ffc1b8;
+}
+html[data-theme="dark"] .a-card-action {
+  color: #b7e4c7;
+}
+/* Admin modules have independent legacy palettes; theme their actual selectors. */
+html[data-theme="dark"] .admin-portal :is(.notification-preview small, #notifications-status) {
+  color: var(--text-3);
+}
+html[data-theme="dark"] .admin-portal .notification-preview {
+  border-color: var(--border) !important;
+}
+html[data-theme="dark"]
+  .admin-portal
+  :is(
+    .attention-record,
+    .invitation-review,
+    .invite-confirm,
+    .invite-result,
+    .permission-card,
+    .activity-state,
+    .activity-new,
+    .attention-item
+  ) {
+  background: var(--card) !important;
+  color: var(--text) !important;
+  border-color: var(--border) !important;
+}
+html[data-theme="dark"]
+  .admin-portal
+  :is(
+    .activity-filters label,
+    .activity-pagination label,
+    .activity-description,
+    .activity-details dd,
+    .invite-section legend,
+    .invitation-review h4,
+    .invite-form label,
+    .permission-grid label,
+    .zones-heading h3
+  ) {
+  color: var(--text-2) !important;
+}
+html[data-theme="dark"]
+  .admin-portal
+  :is(
+    td small,
+    .activity-context,
+    .activity-group,
+    .activity-card time,
+    .activity-details dt,
+    .activity-state,
+    .attention-status,
+    .attention-meta,
+    .attention-limitations,
+    .attention-record dt,
+    .invitation-review dt,
+    .invite-confirm dt,
+    .invite-result dt,
+    .invitation-unavailable,
+    .zones-unavailable,
+    .zones-state,
+    .zones-resident-stats span,
+    .zones-confirm p
+  ) {
+  color: var(--text-3) !important;
+}
+html[data-theme="dark"]
+  .admin-portal
+  :is(
+    .account-action,
+    .attention-action,
+    .attention-filters button,
+    .header-popover button,
+    .admin-quick-menu button,
+    .zones-count-button,
+    .notice a
+  ) {
+  background: #14241b !important;
+  color: #b7e4c7 !important;
+  border-color: var(--border) !important;
+}
+html[data-theme="dark"] .admin-portal #notifications-summary a {
+  color: #b7e4c7 !important;
+}
+html[data-theme="dark"]
+  .admin-portal
+  :is(
+    .attention-filters button[aria-pressed="true"],
+    .badge,
+    .zones-badge,
+    .attention-priority,
+    .attention-count
+  ) {
+  background: #244b35 !important;
+  color: #c5efcf !important;
+}
+html[data-theme="dark"] .admin-portal :is(.badge.admin, .level-security) {
+  background: #283750 !important;
+  color: #c9dcff !important;
+}
+html[data-theme="dark"]
+  .admin-portal
+  :is(.badge.collector, .attention-priority.high, .attention-count.has-items, .zones-integrity) {
+  background: #51411c !important;
+  color: #ffe3a0 !important;
+}
+html[data-theme="dark"]
+  .admin-portal
+  :is(.badge.disabled, .attention-priority.critical, .zones-error, .zones-toast.error, .error) {
+  background: #422422 !important;
+  color: #ffc1b8 !important;
+}
+html[data-theme="dark"]
+  .admin-portal
+  :is(
+    .invite-field-error,
+    #invite-request-error,
+    .invite-confirm [role="alert"],
+    .account-action.danger,
+    .zones-button.danger
+  ) {
+  color: #ffc1b8 !important;
+}
+html[data-theme="dark"]
+  .admin-portal
+  :is(.zones-badge.inactive, .activity-level, .activity-category) {
+  background: #294434;
+  color: #d3e5d9;
+}
+html[data-theme="dark"] .admin-portal :is(.success, .zones-toast) {
+  background: #203b2a;
+  color: #d1efda;
+}
+html[data-theme="dark"]
+  .admin-portal
+  :is(
+    .permission-grid label,
+    .invite-section,
+    .activity-pagination,
+    .zones-details-content section,
+    .zones-collection
+  ) {
+  border-color: var(--border);
+}
+html[data-theme="dark"]
+  .admin-portal
+  :is(
+    .account-action,
+    .attention-action,
+    .attention-filters button,
+    .zones-count-button,
+    .admin-quick-menu button,
+    .header-popover button,
+    .header-popover a
+  ):is(:hover, :focus-visible) {
+  background: #244b35 !important;
+  color: #ecf5ef !important;
+}
+@media (max-width: 600px) {
+  .portal-theme button {
+    width: 34px;
+    height: 38px;
+  }
+  .a-topbar-right {
+    gap: 5px;
+  }
+}
+
+/* Shared portal finish. The opaque base colors keep text and charts readable. */
+:root {
+  --dashboard-gloss:
+    radial-gradient(ellipse at 8% 0%, #c3eed75c, transparent 68%),
+    linear-gradient(155deg, #ffffff80, transparent 46%, #def3e66b);
+  --dashboard-rail:
+    radial-gradient(ellipse at 4% 0%, #4b9e6c42, transparent 49%),
+    linear-gradient(155deg, #143929, #0a2218 58%, #0e2d21);
+  --dashboard-rim: inset 0 1px 0 #fff, inset 0 -1px 0 #327a5321;
+  --dashboard-shadow: 0 7px 21px #164a3020, 0 2px 5px #164a3010;
+  --dashboard-tile-gloss: linear-gradient(150deg, #fff9, transparent 74%);
+}
+html[data-theme="dark"] {
+  --dashboard-gloss:
+    radial-gradient(ellipse at 8% 0%, #64c88e28, transparent 68%),
+    linear-gradient(155deg, #b1f7cd0f, transparent 46%, #091d1666);
+  --dashboard-rim: inset 0 1px 0 #a7e8c230, inset 0 -1px 0 #02170e72;
+  --dashboard-shadow: 0 7px 21px #0004, 0 2px 5px #0003;
+  --dashboard-tile-gloss: linear-gradient(150deg, #c5f7da29, transparent 75%);
+}
+
+:root :is(.admin-sidebar, .a-sidebar) {
+  background-image: var(--dashboard-rail);
+  box-shadow: inset -1px 0 #b8f2cc19;
+}
+
+/* Layer the finish above each theme's existing background shorthand. */
+:root :is(.admin-portal > header, .a-topbar),
+:root [data-admin-view="dashboard"] :is(.stat, .panel),
+:root .admin-portal :is(.panel[data-admin-view], .zones-stat, .activity-day, .attention-record),
+:root .admin-portal #zones-layout .zones-table-card,
+:root .a-screen :is(.a-card, .a-stat) {
+  background-image: var(--portal-surface-gloss, var(--dashboard-gloss)) !important;
+  box-shadow: var(--dashboard-rim), var(--dashboard-shadow);
+}
+
+html:root [data-admin-view="dashboard"].dashboard-grid .operation-card,
+:root [data-admin-view="dashboard"] .stat-icon,
+:root .a-screen .a-stat-icon,
+:root :is(.admin-brand-icon, .a-logo-icon) {
+  background-image: var(--dashboard-tile-gloss) !important;
+  box-shadow: var(--dashboard-rim);
+}
+
+:root :is(.admin-nav a.active, .a-nav-item.on) {
+  background-image: linear-gradient(165deg, #c4f47a23, transparent);
+  box-shadow: inset 0 1px 0 #cff48d26;
+}
+
+:root :is(.admin-nav a:not(.active), .a-nav-item:not(.on)) {
+  color: #c5ded0;
+}
+
+:root :is(.admin-nav-label, .a-nav-section, .admin-sidebar-foot small) {
+  color: #a5c5b3;
+}
+
+html[data-theme="light"] .admin-portal :is(.header-actions .portal-link, .header-actions .signout, .dashboard-activity > .portal-link) {
+  background-color: #f8fbf9;
+  color: #21573a;
+}
+
+html[data-theme="light"] .admin-portal :is(.header-actions .portal-link, .header-actions .signout, .dashboard-activity > .portal-link):is(:hover, :focus-visible) {
+  background-color: #eaf6ed;
+}
+
+/* Subtle rules inside the glossy management and activity surfaces. */
+:root {
+  --record-frame: #d2e5d9;
+  --record-rule: #dce9e1;
+  --record-heading: #edf6f0;
+  --record-heading-text: #395b48;
+}
+html[data-theme="dark"] {
+  --record-frame: var(--border);
+  --record-rule: #344e40;
+  --record-heading: #20362a;
+  --record-heading-text: #d3e5d9;
+}
+
+:root :is(.users-panel .table-wrap, .a-table, .activity-day) {
+  border: 1px solid var(--record-frame);
+  border-radius: 12px;
+}
+
+:root .a-table {
+  border-collapse: separate;
+  border-spacing: 0;
+  overflow: hidden;
+}
+
+:root :is(.users-panel, .zones-table-card, .a-table) thead th,
+:root .activity-day > .activity-group {
+  border-bottom: 1px solid var(--record-frame);
+  background: var(--record-heading) !important;
+  color: var(--record-heading-text) !important;
+}
+
+:root :is(.users-panel, .a-table) tbody tr:not(:last-child) > td,
+:root .zones-table-card tbody tr:not(:last-child) > td {
+  border-bottom-color: var(--record-rule) !important;
+}
+
+@media (min-width: 601px) {
+  :root .zones-table-card .table-wrap:has(> table) {
+    margin: 12px;
+    border: 1px solid var(--record-frame);
+    border-radius: 12px;
+  }
+}
+
+@media (max-width: 600px) {
+  :root .zones-table-card tbody > tr {
+    border-color: var(--record-frame);
+  }
+  :root .zones-table-card tbody tr > td + td {
+    border-top: 1px solid var(--record-rule);
+  }
+}
+
+:root .activity-day {
+  margin-top: 16px;
+  overflow: hidden;
+  background-color: #fff;
+}
+html[data-theme="dark"] .activity-day {
+  background-color: var(--card);
+}
+:root .activity-day > .activity-group {
+  margin: 0;
+  padding: 11px 16px;
+}
+:root .admin-portal .activity-day > .activity-card {
+  margin: 0;
+  background: transparent !important;
+  border-width: 0;
+  border-radius: 0;
+  box-shadow: none;
+}
+:root .activity-day > .activity-card + .activity-card {
+  border-top: 1px solid var(--record-rule);
+  border-top-color: var(--record-rule) !important;
+}
+
+:root .attention-list .attention-record {
+  --portal-surface-gloss: var(--dashboard-tile-gloss);
+  border-color: var(--record-frame) !important;
+}
+:root .attention-list .attention-record-top {
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--record-rule);
+}

@@ -1,0 +1,60 @@
+{
+  "name": "ecobarangay-mobile",
+  "type": "module",
+  "main": "expo-router/entry",
+  "version": "1.0.0",
+  "dependencies": {
+    "@react-native-community/datetimepicker": "9.1.0",
+    "@supabase/supabase-js": "^2.117.1",
+    "expo": "~57.0.28",
+    "expo-constants": "~57.0.19",
+    "expo-crypto": "~57.0.4",
+    "expo-device": "~57.0.2",
+    "expo-file-system": "~57.0.7",
+    "expo-font": "~57.0.4",
+    "expo-image-picker": "~57.0.20",
+    "expo-linear-gradient": "~57.0.2",
+    "expo-linking": "~57.0.12",
+    "expo-location": "~57.0.21",
+    "expo-network": "~57.0.2",
+    "expo-notifications": "~57.0.22",
+    "expo-router": "~57.0.26",
+    "expo-splash-screen": "~57.0.10",
+    "expo-sqlite": "~57.0.4",
+    "expo-status-bar": "~57.0.1",
+    "expo-symbols": "~57.0.3",
+    "expo-system-ui": "~57.0.4",
+    "expo-web-browser": "~57.0.3",
+    "react": "19.2.3",
+    "react-dom": "19.2.3",
+    "react-native": "0.86.3",
+    "react-native-maps": "1.27.2",
+    "react-native-reanimated": "4.5.1",
+    "react-native-safe-area-context": "~5.7.0",
+    "react-native-screens": "~4.26.0",
+    "react-native-web": "~0.21.0",
+    "react-native-webview": "13.16.1",
+    "react-native-worklets": "0.10.1"
+  },
+  "devDependencies": {
+    "@types/react": "~19.2.2",
+    "typescript": "~6.0.3"
+  },
+  "scripts": {
+    "start": "expo start",
+    "android": "expo start --android",
+    "ios": "expo start --ios",
+    "web": "expo start --web",
+    "typecheck": "tsc --noEmit",
+    "test:profile:ui": "node tests/profile-ui.test.mjs",
+    "test:resident:ui": "node tests/profile-ui.test.mjs",
+    "test": "node --test src/components/OfflineStatus.test.mjs src/auth/roles.test.mjs src/shared/zones.test.mjs src/shared/phone.test.mjs src/shared/locationFix.test.mjs src/shared/reportMap.test.mjs src/shared/schedule.test.mjs src/shared/noticePreferences.test.mjs src/shared/wasteDeclaration.test.mjs src/services/profilePhoto.test.mjs src/shared/complianceDate.test.mjs src/services/residentCompliance.test.mjs src/shared/collectorNotices.test.mjs src/services/collector.test.mjs src/shared/reportMapHtml.test.mjs src/offline/store.test.mjs src/offline/actions.test.mjs src/auth/offlineAuth.test.mjs src/services/residentReport.test.mjs src/appearance/preferences.test.mjs src/shared/reportReview.test.mjs src/notifications/push.test.mjs src/resident/awarenessContent.test.mjs src/shared/mobileAlerts.test.mjs src/services/noticeRecords.test.mjs src/shared/compliancePresentation.test.mjs src/services/residentData.test.mjs",
+    "lint": "eslint src"
+  },
+  "private": true,
+  "overrides": {
+    "xcode": {
+      "uuid": "11.1.1"
+    }
+  }
+}

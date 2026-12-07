@@ -1,0 +1,94 @@
+.official-bulk-toolbar {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 0 0 14px;
+  padding: 12px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--g50);
+  font-size: 12px;
+}
+.official-bulk-toolbar[hidden],
+[data-bulk-column][hidden] {
+  display: none !important;
+}
+.official-bulk-toolbar label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  min-height: 32px;
+}
+.official-bulk-toolbar small,
+.official-bulk-toolbar p {
+  flex-basis: 100%;
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+.official-bulk-toolbar p:empty {
+  display: none;
+}
+.official-bulk-toolbar input,
+.official-bulk-checkbox {
+  width: 18px;
+  height: 18px;
+  accent-color: var(--g600);
+  cursor: pointer;
+}
+.official-bulk-checkbox:disabled {
+  cursor: not-allowed;
+}
+.official-bulk-toolbar button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+.official-bulk-dialog {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  margin: 0;
+  width: min(540px, 92vw);
+  max-height: 85dvh;
+  overflow: auto;
+  box-sizing: border-box;
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 22px;
+  color: var(--text);
+  background: white;
+}
+.official-bulk-dialog::backdrop {
+  background: rgba(15, 23, 42, 0.6);
+}
+.official-bulk-dialog h3 {
+  margin-bottom: 12px;
+}
+.official-bulk-dialog p {
+  font-size: 13px;
+  line-height: 1.6;
+  margin: 10px 0;
+  overflow-wrap: anywhere;
+}
+.official-bulk-dialog ul {
+  padding-left: 22px;
+  max-height: 180px;
+  overflow: auto;
+  font-size: 12px;
+  overflow-wrap: anywhere;
+}
+.official-bulk-dialog footer {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  justify-content: flex-end;
+  margin-top: 18px;
+}
+#bulk-delete-error {
+  color: #b91c1c;
+}
+[data-bulk-column] {
+  width: 40px;
+}

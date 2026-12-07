@@ -1,0 +1,357 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" compressed="false">
+  <diagram id="waste-collector-activity" name="Waste Collector Process Swimlane">
+    <mxGraphModel grid="1" gridSize="10" guides="1" connect="1" arrows="1" page="1" pageScale="1" pageWidth="1680" pageHeight="2540" background="#ffffff">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="EcoBarangay Waste Collector Process Swimlane" parent="1" vertex="1" style="fontFamily=Arial;fontColor=#000000;html=1;whiteSpace=wrap;text;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=30;fontStyle=1;">
+          <mxGeometry as="geometry" x="35" y="15" width="1610" height="40" />
+        </mxCell>
+        <mxCell id="collector" value="Waste Collector" parent="1" vertex="1" style="fontFamily=Arial;fontColor=#000000;html=1;whiteSpace=wrap;swimlane;horizontal=1;startSize=45;rounded=0;collapsible=0;fillColor=#e7e7e7;swimlaneFillColor=#ffffff;strokeColor=#000000;strokeWidth=1.6;fontSize=22;fontStyle=1;">
+          <mxGeometry as="geometry" x="35" y="69" width="805" height="2450" />
+        </mxCell>
+        <mxCell id="system" value="EcoBarangay Mobile App" parent="1" vertex="1" style="fontFamily=Arial;fontColor=#000000;html=1;whiteSpace=wrap;swimlane;horizontal=1;startSize=45;rounded=0;collapsible=0;fillColor=#e7e7e7;swimlaneFillColor=#ffffff;strokeColor=#000000;strokeWidth=1.6;fontSize=22;fontStyle=1;">
+          <mxGeometry as="geometry" x="840" y="69" width="805" height="2450" />
+        </mxCell>
+        <mxCell id="start" value="" parent="collector" vertex="1" style="fontFamily=Arial;fontColor=#000000;html=1;whiteSpace=wrap;ellipse;fillColor=#000000;strokeColor=#000000;">
+          <mxGeometry as="geometry" x="463" y="55" width="24" height="24" />
+        </mxCell>
+        <mxCell id="open" value="Open the EcoBarangay mobile app" parent="collector" vertex="1" style="fontFamily=Arial;fontColor=#000000;html=1;whiteSpace=wrap;rounded=1;arcSize=18;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;fontSize=16;spacing=7;">
+          <mxGeometry as="geometry" x="325" y="94" width="300" height="50" />
+        </mxCell>
+        <mxCell id="register" value="Request a collector invitation from the administrator" parent="collector" vertex="1" style="fontFamily=Arial;fontColor=#000000;html=1;whiteSpace=wrap;rounded=1;arcSize=18;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;fontSize=16;spacing=7;">
+          <mxGeometry as="geometry" x="325" y="254" width="300" height="50" />
+        </mxCell>
+        <mxCell id="verify-email" value="Accept the invitation and complete web account setup" parent="collector" vertex="1" style="fontFamily=Arial;fontColor=#000000;html=1;whiteSpace=wrap;rounded=1;arcSize=18;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;fontSize=16;spacing=7;">
+          <mxGeometry as="geometry" x="325" y="326" width="300" height="50" />
+        </mxCell>
+        <mxCell id="signin" value="Sign in with your waste collector account" parent="collector" vertex="1" style="fontFamily=Arial;fontColor=#000000;html=1;whiteSpace=wrap;rounded=1;arcSize=18;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;fontSize=16;spacing=7;">
+          <mxGeometry as="geometry" x="325" y="405" width="300" height="50" />
+        </mxCell>
+        <mxCell id="finish" value="Sign out of the mobile app" parent="collector" vertex="1" style="fontFamily=Arial;fontColor=#000000;html=1;whiteSpace=wrap;rounded=1;arcSize=18;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;fontSize=16;spacing=7;">
+          <mxGeometry as="geometry" x="325" y="2347" width="300" height="50" />
+        </mxCell>
+        <mxCell id="account" value="Have a collector account?" parent="collector" vertex="1" style="fontFamily=Arial;fontColor=#000000;html=1;whiteSpace=wrap;rhombus;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;fontSize=16;">
+          <mxGeometry as="geometry" x="379" y="167" width="192" height="68" />
+        </mxCell>
+        <mxCell id="task" value="Choose a task" parent="collector" vertex="1" style="fontFamily=Arial;fontColor=#000000;html=1;whiteSpace=wrap;rhombus;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;fontSize=16;">
+          <mxGeometry as="geometry" x="379" y="712" width="192" height="68" />
+        </mxCell>
+        <mxCell id="continue" value="Another task?" parent="collector" vertex="1" style="fontFamily=Arial;fontColor=#000000;html=1;whiteSpace=wrap;rhombus;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;fontSize=16;">
+          <mxGeometry as="geometry" x="379" y="2270" width="192" height="68" />
+        </mxCell>
+        <mxCell id="validate" value="Verify credentials and collector access" parent="system" vertex="1" style="fontFamily=Arial;fontColor=#000000;html=1;whiteSpace=wrap;rounded=1;arcSize=18;fillColor=#f0f0f0;strokeColor=#000000;strokeWidth=1.5;fontSize=16;spacing=7;">
+          <mxGeometry as="geometry" x="190" y="469" width="300" height="50" />
+        </mxCell>
+        <mxCell id="success" value="Sign-in successful?" parent="system" vertex="1" style="fontFamily=Arial;fontColor=#000000;html=1;whiteSpace=wrap;rhombus;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;fontSize=16;">
+          <mxGeometry as="geometry" x="244" y="542" width="192" height="68" />
+        </mxCell>
+        <mxCell id="error" value="Show the sign-in error" parent="system" vertex="1" style="fontFamily=Arial;fontColor=#000000;html=1;whiteSpace=wrap;rounded=1;arcSize=18;fillColor=#f0f0f0;strokeColor=#000000;strokeWidth=1.5;fontSize=16;spacing=7;">
+          <mxGeometry as="geometry" x="15" y="551" width="156" height="50" />
+        </mxCell>
+        <mxCell id="retry" value="Correct the sign-in details" parent="collector" vertex="1" style="fontFamily=Arial;fontColor=#000000;html=1;whiteSpace=wrap;rounded=1;arcSize=18;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;fontSize=16;spacing=7;">
+          <mxGeometry as="geometry" x="325" y="551" width="300" height="50" />
+        </mxCell>
+        <mxCell id="home" value="Open the collector dashboard" parent="system" vertex="1" style="fontFamily=Arial;fontColor=#000000;html=1;whiteSpace=wrap;rounded=1;arcSize=18;fillColor=#f0f0f0;strokeColor=#000000;strokeWidth=1.5;fontSize=16;spacing=7;">
+          <mxGeometry as="geometry" x="190" y="634" width="300" height="50" />
+        </mxCell>
+        <mxCell id="merge" value="" parent="system" vertex="1" style="fontFamily=Arial;fontColor=#000000;html=1;whiteSpace=wrap;rhombus;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;fontSize=16;">
+          <mxGeometry as="geometry" x="314" y="2192" width="52" height="52" />
+        </mxCell>
+        <mxCell id="end" value="" parent="collector" vertex="1" style="fontFamily=Arial;fontColor=#000000;html=1;whiteSpace=wrap;shape=doubleEllipse;fillColor=#000000;strokeColor=#000000;strokeWidth=1.6;margin=4;">
+          <mxGeometry as="geometry" x="462" y="2409" width="26" height="26" />
+        </mxCell>
+        <mxCell id="start-to-open" value="" source="start" target="open" parent="1" edge="1" style="fontFamily=Arial;fontColor=#000000;html=1;whiteSpace=wrap;noEdgeStyle=1;rounded=0;strokeColor=#000000;strokeWidth=1.35;endArrow=classic;endFill=1;endSize=8;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="open-to-account" value="" source="open" target="account" parent="1" edge="1" style="fontFamily=Arial;fontColor=#000000;html=1;whiteSpace=wrap;noEdgeStyle=1;rounded=0;strokeColor=#000000;strokeWidth=1.35;endArrow=classic;endFill=1;endSize=8;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="register-to-verify-email" value="" source="register" target="verify-email" parent="1" edge="1" style="fontFamily=Arial;fontColor=#000000;html=1;whiteSpace=wrap;noEdgeStyle=1;rounded=0;strokeColor=#000000;strokeWidth=1.35;endArrow=classic;endFill=1;endSize=8;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="verify-email-to-signin" value="" source="verify-email" target="signin" parent="1" edge="1" style="fontFamily=Arial;fontColor=#000000;html=1;whiteSpace=wrap;noEdgeStyle=1;rounded=0;strokeColor=#000000;strokeWidth=1.35;endArrow=classic;endFill=1;endSize=8;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="validate-to-success" value="" source="validate" target="success" parent="1" edge="1" style="fontFamily=Arial;fontColor=#000000;html=1;whiteSpace=wrap;noEdgeStyle=1;rounded=0;strokeColor=#000000;strokeWidth=1.35;endArrow=classic;endFill=1;endSize=8;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="account-to-register" value="[No]" source="account" target="register" parent="1" edge="1" style="fontFamily=Arial;fontColor=#000000;html=1;whiteSpace=wrap;noEdgeStyle=1;rounded=0;strokeColor=#000000;strokeWidth=1.35;endArrow=classic;endFill=1;endSize=8;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="account-to-signin" value="[Yes]" source="account" target="signin" parent="1" edge="1" style="fontFamily=Arial;fontColor=#000000;html=1;whiteSpace=wrap;noEdgeStyle=1;rounded=0;strokeColor=#000000;strokeWidth=1.35;endArrow=classic;endFill=1;endSize=8;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;entryX=1;entryY=0.5;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="740" y="270" />
+              <mxPoint x="740" y="499" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="signin-to-validate" value="" source="signin" target="validate" parent="1" edge="1" style="fontFamily=Arial;fontColor=#000000;html=1;whiteSpace=wrap;noEdgeStyle=1;rounded=0;strokeColor=#000000;strokeWidth=1.35;endArrow=classic;endFill=1;endSize=8;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="510" y="563" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="success-to-error" value="[No]" source="success" target="error" parent="1" edge="1" style="fontFamily=Arial;fontColor=#000000;html=1;whiteSpace=wrap;noEdgeStyle=1;rounded=0;strokeColor=#000000;strokeWidth=1.35;endArrow=classic;endFill=1;endSize=8;labelBackgroundColor=#ffffff;exitX=0;exitY=0.5;entryX=1;entryY=0.5;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="error-to-retry" value="" source="error" target="retry" parent="1" edge="1" style="fontFamily=Arial;fontColor=#000000;html=1;whiteSpace=wrap;noEdgeStyle=1;rounded=0;strokeColor=#000000;strokeWidth=1.35;endArrow=classic;endFill=1;endSize=8;labelBackgroundColor=#ffffff;exitX=0;exitY=0.5;entryX=1;entryY=0.5;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="retry-to-signin" value="" source="retry" target="signin" parent="1" edge="1" style="fontFamily=Arial;fontColor=#000000;html=1;whiteSpace=wrap;noEdgeStyle=1;rounded=0;strokeColor=#000000;strokeWidth=1.35;endArrow=classic;endFill=1;endSize=8;labelBackgroundColor=#ffffff;exitX=0;exitY=0.5;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="315" y="645" />
+              <mxPoint x="315" y="499" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="success-to-home" value="[Yes]" source="success" target="home" parent="1" edge="1" style="fontFamily=Arial;fontColor=#000000;html=1;whiteSpace=wrap;noEdgeStyle=1;rounded=0;strokeColor=#000000;strokeWidth=1.35;endArrow=classic;endFill=1;endSize=8;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="home-to-task" value="" source="home" target="task" parent="1" edge="1" style="fontFamily=Arial;fontColor=#000000;html=1;whiteSpace=wrap;noEdgeStyle=1;rounded=0;strokeColor=#000000;strokeWidth=1.35;endArrow=classic;endFill=1;endSize=8;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;entryX=1;entryY=0.5;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="1180" y="815" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="merge-to-continue" value="" source="merge" target="continue" parent="1" edge="1" style="fontFamily=Arial;fontColor=#000000;html=1;whiteSpace=wrap;noEdgeStyle=1;rounded=0;strokeColor=#000000;strokeWidth=1.35;endArrow=classic;endFill=1;endSize=8;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="1180" y="2328" />
+              <mxPoint x="510" y="2328" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="continue-to-home" value="[Yes]" source="continue" target="home" parent="1" edge="1" style="fontFamily=Arial;fontColor=#000000;html=1;whiteSpace=wrap;noEdgeStyle=1;rounded=0;strokeColor=#000000;strokeWidth=1.35;endArrow=classic;endFill=1;endSize=8;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;entryX=1;entryY=0.5;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="1620" y="2373" />
+              <mxPoint x="1620" y="728" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="continue-to-finish" value="[No]" source="continue" target="finish" parent="1" edge="1" style="fontFamily=Arial;fontColor=#000000;html=1;whiteSpace=wrap;noEdgeStyle=1;rounded=0;strokeColor=#000000;strokeWidth=1.35;endArrow=classic;endFill=1;endSize=8;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="finish-to-end" value="" source="finish" target="end" parent="1" edge="1" style="fontFamily=Arial;fontColor=#000000;html=1;whiteSpace=wrap;noEdgeStyle=1;rounded=0;strokeColor=#000000;strokeWidth=1.35;endArrow=classic;endFill=1;endSize=8;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="assigned-schedule-1" value="Open the assigned collection schedule" parent="collector" vertex="1" style="fontFamily=Arial;fontColor=#000000;html=1;whiteSpace=wrap;rounded=1;arcSize=18;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;fontSize=16;spacing=7;">
+          <mxGeometry as="geometry" x="325" y="801" width="300" height="50" />
+        </mxCell>
+        <mxCell id="assigned-schedule-2" value="Select a collection date or assigned zone" parent="collector" vertex="1" style="fontFamily=Arial;fontColor=#000000;html=1;whiteSpace=wrap;rounded=1;arcSize=18;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;fontSize=16;spacing=7;">
+          <mxGeometry as="geometry" x="325" y="870" width="300" height="50" />
+        </mxCell>
+        <mxCell id="assigned-schedule-3" value="Show the assigned collection details" parent="system" vertex="1" style="fontFamily=Arial;fontColor=#000000;html=1;whiteSpace=wrap;rounded=1;arcSize=18;fillColor=#f0f0f0;strokeColor=#000000;strokeWidth=1.5;fontSize=16;spacing=7;">
+          <mxGeometry as="geometry" x="188" y="939" width="305" height="50" />
+        </mxCell>
+        <mxCell id="task-to-assigned-schedule-1" value="" source="task" target="assigned-schedule-1" parent="1" edge="1" style="fontFamily=Arial;fontColor=#000000;html=1;whiteSpace=wrap;noEdgeStyle=1;rounded=0;strokeColor=#000000;strokeWidth=1.35;endArrow=classic;endFill=1;endSize=8;labelBackgroundColor=#ffffff;exitX=0;exitY=0.5;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="295" y="815" />
+              <mxPoint x="295" y="895" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="assigned-schedule-1-to-assigned-schedule-2" value="" source="assigned-schedule-1" target="assigned-schedule-2" parent="1" edge="1" style="fontFamily=Arial;fontColor=#000000;html=1;whiteSpace=wrap;noEdgeStyle=1;rounded=0;strokeColor=#000000;strokeWidth=1.35;endArrow=classic;endFill=1;endSize=8;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="assigned-schedule-2-to-assigned-schedule-3" value="" source="assigned-schedule-2" target="assigned-schedule-3" parent="1" edge="1" style="fontFamily=Arial;fontColor=#000000;html=1;whiteSpace=wrap;noEdgeStyle=1;rounded=0;strokeColor=#000000;strokeWidth=1.35;endArrow=classic;endFill=1;endSize=8;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="510" y="1033" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="assigned-schedule-3-to-merge" value="" source="assigned-schedule-3" target="merge" parent="1" edge="1" style="fontFamily=Arial;fontColor=#000000;html=1;whiteSpace=wrap;noEdgeStyle=1;rounded=0;strokeColor=#000000;strokeWidth=1.35;endArrow=classic;endFill=1;endSize=8;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;entryX=0.9;entryY=0.4;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="1560" y="1033" />
+              <mxPoint x="1560" y="2281.8" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="collection-completion-1" value="Open a scheduled collection" parent="collector" vertex="1" style="fontFamily=Arial;fontColor=#000000;html=1;whiteSpace=wrap;rounded=1;arcSize=18;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;fontSize=16;spacing=7;">
+          <mxGeometry as="geometry" x="325" y="1019" width="300" height="50" />
+        </mxCell>
+        <mxCell id="collection-completion-2" value="Follow No Segregation, No Collection and confirm completion" parent="collector" vertex="1" style="fontFamily=Arial;fontColor=#000000;html=1;whiteSpace=wrap;rounded=1;arcSize=18;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;fontSize=16;spacing=7;">
+          <mxGeometry as="geometry" x="325" y="1088" width="300" height="50" />
+        </mxCell>
+        <mxCell id="collection-completion-3" value="Mark the collection complete or save the update for sync" parent="system" vertex="1" style="fontFamily=Arial;fontColor=#000000;html=1;whiteSpace=wrap;rounded=1;arcSize=18;fillColor=#f0f0f0;strokeColor=#000000;strokeWidth=1.5;fontSize=16;spacing=7;">
+          <mxGeometry as="geometry" x="188" y="1157" width="305" height="50" />
+        </mxCell>
+        <mxCell id="task-to-collection-completion-1" value="" source="task" target="collection-completion-1" parent="1" edge="1" style="fontFamily=Arial;fontColor=#000000;html=1;whiteSpace=wrap;noEdgeStyle=1;rounded=0;strokeColor=#000000;strokeWidth=1.35;endArrow=classic;endFill=1;endSize=8;labelBackgroundColor=#ffffff;exitX=0;exitY=0.5;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="253" y="801" />
+              <mxPoint x="253" y="1113" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="collection-completion-1-to-collection-completion-2" value="" source="collection-completion-1" target="collection-completion-2" parent="1" edge="1" style="fontFamily=Arial;fontColor=#000000;html=1;whiteSpace=wrap;noEdgeStyle=1;rounded=0;strokeColor=#000000;strokeWidth=1.35;endArrow=classic;endFill=1;endSize=8;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="collection-completion-2-to-collection-completion-3" value="" source="collection-completion-2" target="collection-completion-3" parent="1" edge="1" style="fontFamily=Arial;fontColor=#000000;html=1;whiteSpace=wrap;noEdgeStyle=1;rounded=0;strokeColor=#000000;strokeWidth=1.35;endArrow=classic;endFill=1;endSize=8;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="510" y="1251" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="collection-completion-3-to-merge" value="" source="collection-completion-3" target="merge" parent="1" edge="1" style="fontFamily=Arial;fontColor=#000000;html=1;whiteSpace=wrap;noEdgeStyle=1;rounded=0;strokeColor=#000000;strokeWidth=1.35;endArrow=classic;endFill=1;endSize=8;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;entryX=0.836;entryY=0.336;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="1523" y="1251" />
+              <mxPoint x="1523" y="2278.472" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="compliance-review-1" value="Open eligible household forms" parent="collector" vertex="1" style="fontFamily=Arial;fontColor=#000000;html=1;whiteSpace=wrap;rounded=1;arcSize=18;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;fontSize=16;spacing=7;">
+          <mxGeometry as="geometry" x="325" y="1237" width="300" height="50" />
+        </mxCell>
+        <mxCell id="compliance-review-2" value="Approve or disapprove the form and explain any disapproval" parent="collector" vertex="1" style="fontFamily=Arial;fontColor=#000000;html=1;whiteSpace=wrap;rounded=1;arcSize=18;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;fontSize=16;spacing=7;">
+          <mxGeometry as="geometry" x="325" y="1306" width="300" height="50" />
+        </mxCell>
+        <mxCell id="compliance-review-3" value="Save the review decision or queue it for sync" parent="system" vertex="1" style="fontFamily=Arial;fontColor=#000000;html=1;whiteSpace=wrap;rounded=1;arcSize=18;fillColor=#f0f0f0;strokeColor=#000000;strokeWidth=1.5;fontSize=16;spacing=7;">
+          <mxGeometry as="geometry" x="188" y="1375" width="305" height="50" />
+        </mxCell>
+        <mxCell id="task-to-compliance-review-1" value="" source="task" target="compliance-review-1" parent="1" edge="1" style="fontFamily=Arial;fontColor=#000000;html=1;whiteSpace=wrap;noEdgeStyle=1;rounded=0;strokeColor=#000000;strokeWidth=1.35;endArrow=classic;endFill=1;endSize=8;labelBackgroundColor=#ffffff;exitX=0;exitY=0.5;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="211" y="787" />
+              <mxPoint x="211" y="1331" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="compliance-review-1-to-compliance-review-2" value="" source="compliance-review-1" target="compliance-review-2" parent="1" edge="1" style="fontFamily=Arial;fontColor=#000000;html=1;whiteSpace=wrap;noEdgeStyle=1;rounded=0;strokeColor=#000000;strokeWidth=1.35;endArrow=classic;endFill=1;endSize=8;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="compliance-review-2-to-compliance-review-3" value="" source="compliance-review-2" target="compliance-review-3" parent="1" edge="1" style="fontFamily=Arial;fontColor=#000000;html=1;whiteSpace=wrap;noEdgeStyle=1;rounded=0;strokeColor=#000000;strokeWidth=1.35;endArrow=classic;endFill=1;endSize=8;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="510" y="1469" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="compliance-review-3-to-merge" value="" source="compliance-review-3" target="merge" parent="1" edge="1" style="fontFamily=Arial;fontColor=#000000;html=1;whiteSpace=wrap;noEdgeStyle=1;rounded=0;strokeColor=#000000;strokeWidth=1.35;endArrow=classic;endFill=1;endSize=8;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;entryX=0.772;entryY=0.272;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="1486" y="1469" />
+              <mxPoint x="1486" y="2275.144" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="collection-history-1" value="Open the Collection tab" parent="collector" vertex="1" style="fontFamily=Arial;fontColor=#000000;html=1;whiteSpace=wrap;rounded=1;arcSize=18;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;fontSize=16;spacing=7;">
+          <mxGeometry as="geometry" x="325" y="1455" width="300" height="50" />
+        </mxCell>
+        <mxCell id="collection-history-2" value="Select a date to check completed collections" parent="collector" vertex="1" style="fontFamily=Arial;fontColor=#000000;html=1;whiteSpace=wrap;rounded=1;arcSize=18;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;fontSize=16;spacing=7;">
+          <mxGeometry as="geometry" x="325" y="1524" width="300" height="50" />
+        </mxCell>
+        <mxCell id="collection-history-3" value="Display completed collections for the selected date" parent="system" vertex="1" style="fontFamily=Arial;fontColor=#000000;html=1;whiteSpace=wrap;rounded=1;arcSize=18;fillColor=#f0f0f0;strokeColor=#000000;strokeWidth=1.5;fontSize=16;spacing=7;">
+          <mxGeometry as="geometry" x="188" y="1593" width="305" height="50" />
+        </mxCell>
+        <mxCell id="task-to-collection-history-1" value="" source="task" target="collection-history-1" parent="1" edge="1" style="fontFamily=Arial;fontColor=#000000;html=1;whiteSpace=wrap;noEdgeStyle=1;rounded=0;strokeColor=#000000;strokeWidth=1.35;endArrow=classic;endFill=1;endSize=8;labelBackgroundColor=#ffffff;exitX=0;exitY=0.5;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="169" y="773" />
+              <mxPoint x="169" y="1549" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="collection-history-1-to-collection-history-2" value="" source="collection-history-1" target="collection-history-2" parent="1" edge="1" style="fontFamily=Arial;fontColor=#000000;html=1;whiteSpace=wrap;noEdgeStyle=1;rounded=0;strokeColor=#000000;strokeWidth=1.35;endArrow=classic;endFill=1;endSize=8;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="collection-history-2-to-collection-history-3" value="" source="collection-history-2" target="collection-history-3" parent="1" edge="1" style="fontFamily=Arial;fontColor=#000000;html=1;whiteSpace=wrap;noEdgeStyle=1;rounded=0;strokeColor=#000000;strokeWidth=1.35;endArrow=classic;endFill=1;endSize=8;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="510" y="1687" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="collection-history-3-to-merge" value="" source="collection-history-3" target="merge" parent="1" edge="1" style="fontFamily=Arial;fontColor=#000000;html=1;whiteSpace=wrap;noEdgeStyle=1;rounded=0;strokeColor=#000000;strokeWidth=1.35;endArrow=classic;endFill=1;endSize=8;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;entryX=0.708;entryY=0.208;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="1449" y="1687" />
+              <mxPoint x="1449" y="2271.816" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="announcements-1" value="Open Notifications or Barangay Announcements" parent="collector" vertex="1" style="fontFamily=Arial;fontColor=#000000;html=1;whiteSpace=wrap;rounded=1;arcSize=18;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;fontSize=16;spacing=7;">
+          <mxGeometry as="geometry" x="325" y="1673" width="300" height="50" />
+        </mxCell>
+        <mxCell id="announcements-2" value="Select an available notice or announcement" parent="collector" vertex="1" style="fontFamily=Arial;fontColor=#000000;html=1;whiteSpace=wrap;rounded=1;arcSize=18;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;fontSize=16;spacing=7;">
+          <mxGeometry as="geometry" x="325" y="1742" width="300" height="50" />
+        </mxCell>
+        <mxCell id="announcements-3" value="Display the notice or announcement details" parent="system" vertex="1" style="fontFamily=Arial;fontColor=#000000;html=1;whiteSpace=wrap;rounded=1;arcSize=18;fillColor=#f0f0f0;strokeColor=#000000;strokeWidth=1.5;fontSize=16;spacing=7;">
+          <mxGeometry as="geometry" x="188" y="1811" width="305" height="50" />
+        </mxCell>
+        <mxCell id="task-to-announcements-1" value="" source="task" target="announcements-1" parent="1" edge="1" style="fontFamily=Arial;fontColor=#000000;html=1;whiteSpace=wrap;noEdgeStyle=1;rounded=0;strokeColor=#000000;strokeWidth=1.35;endArrow=classic;endFill=1;endSize=8;labelBackgroundColor=#ffffff;exitX=0;exitY=0.5;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="127" y="759" />
+              <mxPoint x="127" y="1767" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="announcements-1-to-announcements-2" value="" source="announcements-1" target="announcements-2" parent="1" edge="1" style="fontFamily=Arial;fontColor=#000000;html=1;whiteSpace=wrap;noEdgeStyle=1;rounded=0;strokeColor=#000000;strokeWidth=1.35;endArrow=classic;endFill=1;endSize=8;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="announcements-2-to-announcements-3" value="" source="announcements-2" target="announcements-3" parent="1" edge="1" style="fontFamily=Arial;fontColor=#000000;html=1;whiteSpace=wrap;noEdgeStyle=1;rounded=0;strokeColor=#000000;strokeWidth=1.35;endArrow=classic;endFill=1;endSize=8;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="510" y="1905" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="announcements-3-to-merge" value="" source="announcements-3" target="merge" parent="1" edge="1" style="fontFamily=Arial;fontColor=#000000;html=1;whiteSpace=wrap;noEdgeStyle=1;rounded=0;strokeColor=#000000;strokeWidth=1.35;endArrow=classic;endFill=1;endSize=8;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;entryX=0.644;entryY=0.144;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="1412" y="1905" />
+              <mxPoint x="1412" y="2268.488" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="saved-actions-1" value="Open Saved actions" parent="collector" vertex="1" style="fontFamily=Arial;fontColor=#000000;html=1;whiteSpace=wrap;rounded=1;arcSize=18;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;fontSize=16;spacing=7;">
+          <mxGeometry as="geometry" x="325" y="1891" width="300" height="50" />
+        </mxCell>
+        <mxCell id="saved-actions-2" value="Check pending updates or select Retry / sync" parent="collector" vertex="1" style="fontFamily=Arial;fontColor=#000000;html=1;whiteSpace=wrap;rounded=1;arcSize=18;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;fontSize=16;spacing=7;">
+          <mxGeometry as="geometry" x="325" y="1960" width="300" height="50" />
+        </mxCell>
+        <mxCell id="saved-actions-3" value="Display sync status and retry updates when connected" parent="system" vertex="1" style="fontFamily=Arial;fontColor=#000000;html=1;whiteSpace=wrap;rounded=1;arcSize=18;fillColor=#f0f0f0;strokeColor=#000000;strokeWidth=1.5;fontSize=16;spacing=7;">
+          <mxGeometry as="geometry" x="188" y="2029" width="305" height="50" />
+        </mxCell>
+        <mxCell id="task-to-saved-actions-1" value="" source="task" target="saved-actions-1" parent="1" edge="1" style="fontFamily=Arial;fontColor=#000000;html=1;whiteSpace=wrap;noEdgeStyle=1;rounded=0;strokeColor=#000000;strokeWidth=1.35;endArrow=classic;endFill=1;endSize=8;labelBackgroundColor=#ffffff;exitX=0;exitY=0.5;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="85" y="745" />
+              <mxPoint x="85" y="1985" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="saved-actions-1-to-saved-actions-2" value="" source="saved-actions-1" target="saved-actions-2" parent="1" edge="1" style="fontFamily=Arial;fontColor=#000000;html=1;whiteSpace=wrap;noEdgeStyle=1;rounded=0;strokeColor=#000000;strokeWidth=1.35;endArrow=classic;endFill=1;endSize=8;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="saved-actions-2-to-saved-actions-3" value="" source="saved-actions-2" target="saved-actions-3" parent="1" edge="1" style="fontFamily=Arial;fontColor=#000000;html=1;whiteSpace=wrap;noEdgeStyle=1;rounded=0;strokeColor=#000000;strokeWidth=1.35;endArrow=classic;endFill=1;endSize=8;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="510" y="2123" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="saved-actions-3-to-merge" value="" source="saved-actions-3" target="merge" parent="1" edge="1" style="fontFamily=Arial;fontColor=#000000;html=1;whiteSpace=wrap;noEdgeStyle=1;rounded=0;strokeColor=#000000;strokeWidth=1.35;endArrow=classic;endFill=1;endSize=8;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;entryX=0.58;entryY=0.08;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="1375" y="2123" />
+              <mxPoint x="1375" y="2265.16" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

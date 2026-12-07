@@ -1,0 +1,8 @@
+project_id = "cbyrpmknmcgujiioaoxs"
+
+[auth]
+site_url = "https://ecobarangay-web.pages.dev/signin.html"
+additional_redirect_urls = ["ecobarangay://login", "ecobarangay:///login", "http://localhost:3000", "https://ecobarangay-web.pages.dev/signin.html"]
+
+[functions.dispatch-push-notifications]
+verify_jwt = false

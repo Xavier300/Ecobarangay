@@ -1,0 +1,1069 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" compressed="false">
+  <diagram id="use-cases" name="Use Case Diagram">
+    <mxGraphModel grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" page="1" pageScale="1" pageWidth="1510" pageHeight="1662" background="#ffffff">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="EcoBarangay Use Case Diagram" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontSize=34;fontStyle=1;connectable=0;">
+          <mxGeometry as="geometry" x="32" y="20" width="1420" height="43" />
+        </mxCell>
+        <mxCell id="caption" value="The eight Level 1 DFD processes are shown below. Repeated actor symbols represent the same role." vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontSize=17;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="32" y="67" width="1420" height="28" />
+        </mxCell>
+        <mxCell id="p1-boundary" value="" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#7b673b;strokeWidth=1.5;fillColor=#fffcf1;connectable=0;">
+          <mxGeometry as="geometry" x="190" y="108" width="530" height="420" />
+        </mxCell>
+        <mxCell id="p1-heading" value="1.0  Account access" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontSize=21;fontStyle=1;connectable=0;">
+          <mxGeometry as="geometry" x="208" y="118" width="490" height="29" />
+        </mxCell>
+        <mxCell id="p1-actor-0" value="" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;shape=umlActor;fillColor=none;strokeColor=#000000;strokeWidth=2;">
+          <mxGeometry as="geometry" x="86" y="182" width="37" height="46" />
+        </mxCell>
+        <mxCell id="p1-actor-0-label" value="Residents" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;align=center;fontSize=15;connectable=0;">
+          <mxGeometry as="geometry" x="32" y="230" width="145" height="22" />
+        </mxCell>
+        <mxCell id="uc-1.1" value="Register or submit login details" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;ellipse;fillColor=#fae6a8;strokeColor=#7b673b;strokeWidth=1.4;fontSize=17;fontStyle=1;spacing=4;">
+          <mxGeometry as="geometry" x="264" y="159" width="432" height="48" />
+        </mxCell>
+        <mxCell id="uc-1.1-association" source="p1-actor-0" target="uc-1.1" edge="1" parent="1" style="noEdgeStyle=1;dashed=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=1.5;exitX=1;exitY=0.34;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="uc-1.2" value="Receive sign-in result" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;ellipse;fillColor=#fae6a8;strokeColor=#7b673b;strokeWidth=1.4;fontSize=17;fontStyle=1;spacing=4;">
+          <mxGeometry as="geometry" x="264" y="219" width="432" height="48" />
+        </mxCell>
+        <mxCell id="uc-1.2-association" source="p1-actor-0" target="uc-1.2" edge="1" parent="1" style="noEdgeStyle=1;dashed=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=1.5;exitX=1;exitY=0.66;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="p1-actor-1" value="" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;shape=umlActor;fillColor=none;strokeColor=#000000;strokeWidth=2;">
+          <mxGeometry as="geometry" x="86" y="312" width="37" height="46" />
+        </mxCell>
+        <mxCell id="p1-actor-1-label" value="Waste Collectors" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;align=center;fontSize=15;connectable=0;">
+          <mxGeometry as="geometry" x="32" y="360" width="145" height="22" />
+        </mxCell>
+        <mxCell id="uc-1.3" value="Sign in as a waste collector" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;ellipse;fillColor=#fae6a8;strokeColor=#7b673b;strokeWidth=1.4;fontSize=17;fontStyle=1;spacing=4;">
+          <mxGeometry as="geometry" x="264" y="289" width="432" height="48" />
+        </mxCell>
+        <mxCell id="uc-1.3-association" source="p1-actor-1" target="uc-1.3" edge="1" parent="1" style="noEdgeStyle=1;dashed=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=1.5;exitX=1;exitY=0.34;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="uc-1.4" value="Receive sign-in result" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;ellipse;fillColor=#fae6a8;strokeColor=#7b673b;strokeWidth=1.4;fontSize=17;fontStyle=1;spacing=4;">
+          <mxGeometry as="geometry" x="264" y="349" width="432" height="48" />
+        </mxCell>
+        <mxCell id="uc-1.4-association" source="p1-actor-1" target="uc-1.4" edge="1" parent="1" style="noEdgeStyle=1;dashed=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=1.5;exitX=1;exitY=0.66;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="p2-boundary" value="" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#7b673b;strokeWidth=1.5;fillColor=#fffcf1;connectable=0;">
+          <mxGeometry as="geometry" x="925" y="108" width="530" height="420" />
+        </mxCell>
+        <mxCell id="p2-heading" value="2.0  Collection scheduling" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontSize=21;fontStyle=1;connectable=0;">
+          <mxGeometry as="geometry" x="943" y="118" width="490" height="29" />
+        </mxCell>
+        <mxCell id="p2-actor-0" value="" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;shape=umlActor;fillColor=none;strokeColor=#000000;strokeWidth=2;">
+          <mxGeometry as="geometry" x="821" y="165" width="37" height="46" />
+        </mxCell>
+        <mxCell id="p2-actor-0-label" value="Residents" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;align=center;fontSize=15;connectable=0;">
+          <mxGeometry as="geometry" x="767" y="213" width="145" height="22" />
+        </mxCell>
+        <mxCell id="uc-2.1" value="View waste collection schedule" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;ellipse;fillColor=#fae6a8;strokeColor=#7b673b;strokeWidth=1.4;fontSize=17;fontStyle=1;spacing=4;">
+          <mxGeometry as="geometry" x="999" y="172" width="432" height="48" />
+        </mxCell>
+        <mxCell id="uc-2.1-association" source="p2-actor-0" target="uc-2.1" edge="1" parent="1" style="noEdgeStyle=1;dashed=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=1.5;exitX=1;exitY=0.5;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="p2-actor-1" value="" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;shape=umlActor;fillColor=none;strokeColor=#000000;strokeWidth=2;">
+          <mxGeometry as="geometry" x="821" y="278" width="37" height="46" />
+        </mxCell>
+        <mxCell id="p2-actor-1-label" value="Waste Collectors" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;align=center;fontSize=15;connectable=0;">
+          <mxGeometry as="geometry" x="767" y="326" width="145" height="22" />
+        </mxCell>
+        <mxCell id="uc-2.2" value="Report collection completion" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;ellipse;fillColor=#fae6a8;strokeColor=#7b673b;strokeWidth=1.4;fontSize=17;fontStyle=1;spacing=4;">
+          <mxGeometry as="geometry" x="999" y="255" width="432" height="48" />
+        </mxCell>
+        <mxCell id="uc-2.2-association" source="p2-actor-1" target="uc-2.2" edge="1" parent="1" style="noEdgeStyle=1;dashed=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=1.5;exitX=1;exitY=0.34;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="uc-2.3" value="View assigned schedules" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;ellipse;fillColor=#fae6a8;strokeColor=#7b673b;strokeWidth=1.4;fontSize=17;fontStyle=1;spacing=4;">
+          <mxGeometry as="geometry" x="999" y="315" width="432" height="48" />
+        </mxCell>
+        <mxCell id="uc-2.3-association" source="p2-actor-1" target="uc-2.3" edge="1" parent="1" style="noEdgeStyle=1;dashed=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=1.5;exitX=1;exitY=0.66;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="p2-actor-2" value="" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;shape=umlActor;fillColor=none;strokeColor=#000000;strokeWidth=2;">
+          <mxGeometry as="geometry" x="821" y="408" width="37" height="46" />
+        </mxCell>
+        <mxCell id="p2-actor-2-label" value="Barangay Officials" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;align=center;fontSize=15;connectable=0;">
+          <mxGeometry as="geometry" x="767" y="456" width="145" height="22" />
+        </mxCell>
+        <mxCell id="uc-2.4" value="Set schedules and assignments" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;ellipse;fillColor=#fae6a8;strokeColor=#7b673b;strokeWidth=1.4;fontSize=17;fontStyle=1;spacing=4;">
+          <mxGeometry as="geometry" x="999" y="385" width="432" height="48" />
+        </mxCell>
+        <mxCell id="uc-2.4-association" source="p2-actor-2" target="uc-2.4" edge="1" parent="1" style="noEdgeStyle=1;dashed=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=1.5;exitX=1;exitY=0.34;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="uc-2.5" value="View collection status" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;ellipse;fillColor=#fae6a8;strokeColor=#7b673b;strokeWidth=1.4;fontSize=17;fontStyle=1;spacing=4;">
+          <mxGeometry as="geometry" x="999" y="445" width="432" height="48" />
+        </mxCell>
+        <mxCell id="uc-2.5-association" source="p2-actor-2" target="uc-2.5" edge="1" parent="1" style="noEdgeStyle=1;dashed=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=1.5;exitX=1;exitY=0.66;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="p3-boundary" value="" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#7b673b;strokeWidth=1.5;fillColor=#fffcf1;connectable=0;">
+          <mxGeometry as="geometry" x="190" y="550" width="530" height="454" />
+        </mxCell>
+        <mxCell id="p3-heading" value="3.0  Incident reporting" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontSize=21;fontStyle=1;connectable=0;">
+          <mxGeometry as="geometry" x="208" y="560" width="490" height="29" />
+        </mxCell>
+        <mxCell id="p3-actor-0" value="" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;shape=umlActor;fillColor=none;strokeColor=#000000;strokeWidth=2;">
+          <mxGeometry as="geometry" x="86" y="624" width="37" height="46" />
+        </mxCell>
+        <mxCell id="p3-actor-0-label" value="Residents" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;align=center;fontSize=15;connectable=0;">
+          <mxGeometry as="geometry" x="32" y="672" width="145" height="22" />
+        </mxCell>
+        <mxCell id="uc-3.1" value="Submit incident report and evidence" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;ellipse;fillColor=#fae6a8;strokeColor=#7b673b;strokeWidth=1.4;fontSize=17;fontStyle=1;spacing=4;">
+          <mxGeometry as="geometry" x="264" y="601" width="432" height="48" />
+        </mxCell>
+        <mxCell id="uc-3.1-association" source="p3-actor-0" target="uc-3.1" edge="1" parent="1" style="noEdgeStyle=1;dashed=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=1.5;exitX=1;exitY=0.34;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="uc-3.2" value="View report status and notes" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;ellipse;fillColor=#fae6a8;strokeColor=#7b673b;strokeWidth=1.4;fontSize=17;fontStyle=1;spacing=4;">
+          <mxGeometry as="geometry" x="264" y="661" width="432" height="48" />
+        </mxCell>
+        <mxCell id="uc-3.2-association" source="p3-actor-0" target="uc-3.2" edge="1" parent="1" style="noEdgeStyle=1;dashed=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=1.5;exitX=1;exitY=0.66;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="p3-actor-1" value="" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;shape=umlActor;fillColor=none;strokeColor=#000000;strokeWidth=2;">
+          <mxGeometry as="geometry" x="86" y="754" width="37" height="46" />
+        </mxCell>
+        <mxCell id="p3-actor-1-label" value="Barangay Officials" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;align=center;fontSize=15;connectable=0;">
+          <mxGeometry as="geometry" x="32" y="802" width="145" height="22" />
+        </mxCell>
+        <mxCell id="uc-3.3" value="Update report status and review notes" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;ellipse;fillColor=#fae6a8;strokeColor=#7b673b;strokeWidth=1.4;fontSize=17;fontStyle=1;spacing=4;">
+          <mxGeometry as="geometry" x="264" y="731" width="432" height="48" />
+        </mxCell>
+        <mxCell id="uc-3.3-association" source="p3-actor-1" target="uc-3.3" edge="1" parent="1" style="noEdgeStyle=1;dashed=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=1.5;exitX=1;exitY=0.34;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="uc-3.4" value="Review resident reports and evidence" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;ellipse;fillColor=#fae6a8;strokeColor=#7b673b;strokeWidth=1.4;fontSize=17;fontStyle=1;spacing=4;">
+          <mxGeometry as="geometry" x="264" y="791" width="432" height="48" />
+        </mxCell>
+        <mxCell id="uc-3.4-association" source="p3-actor-1" target="uc-3.4" edge="1" parent="1" style="noEdgeStyle=1;dashed=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=1.5;exitX=1;exitY=0.66;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="p4-boundary" value="" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#7b673b;strokeWidth=1.5;fillColor=#fffcf1;connectable=0;">
+          <mxGeometry as="geometry" x="925" y="550" width="530" height="454" />
+        </mxCell>
+        <mxCell id="p4-heading" value="4.0  Self-Compliance review" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontSize=21;fontStyle=1;connectable=0;">
+          <mxGeometry as="geometry" x="943" y="560" width="490" height="29" />
+        </mxCell>
+        <mxCell id="p4-actor-0" value="" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;shape=umlActor;fillColor=none;strokeColor=#000000;strokeWidth=2;">
+          <mxGeometry as="geometry" x="821" y="624" width="37" height="46" />
+        </mxCell>
+        <mxCell id="p4-actor-0-label" value="Residents" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;align=center;fontSize=15;connectable=0;">
+          <mxGeometry as="geometry" x="767" y="672" width="145" height="22" />
+        </mxCell>
+        <mxCell id="uc-4.1" value="Submit self-compliance form" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;ellipse;fillColor=#fae6a8;strokeColor=#7b673b;strokeWidth=1.4;fontSize=17;fontStyle=1;spacing=4;">
+          <mxGeometry as="geometry" x="999" y="601" width="432" height="48" />
+        </mxCell>
+        <mxCell id="uc-4.1-association" source="p4-actor-0" target="uc-4.1" edge="1" parent="1" style="noEdgeStyle=1;dashed=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=1.5;exitX=1;exitY=0.34;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="uc-4.2" value="View compliance status" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;ellipse;fillColor=#fae6a8;strokeColor=#7b673b;strokeWidth=1.4;fontSize=17;fontStyle=1;spacing=4;">
+          <mxGeometry as="geometry" x="999" y="661" width="432" height="48" />
+        </mxCell>
+        <mxCell id="uc-4.2-association" source="p4-actor-0" target="uc-4.2" edge="1" parent="1" style="noEdgeStyle=1;dashed=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=1.5;exitX=1;exitY=0.66;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="p4-actor-1" value="" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;shape=umlActor;fillColor=none;strokeColor=#000000;strokeWidth=2;">
+          <mxGeometry as="geometry" x="821" y="754" width="37" height="46" />
+        </mxCell>
+        <mxCell id="p4-actor-1-label" value="Waste Collectors" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;align=center;fontSize=15;connectable=0;">
+          <mxGeometry as="geometry" x="767" y="802" width="145" height="22" />
+        </mxCell>
+        <mxCell id="uc-4.3" value="Submit compliance review decision" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;ellipse;fillColor=#fae6a8;strokeColor=#7b673b;strokeWidth=1.4;fontSize=17;fontStyle=1;spacing=4;">
+          <mxGeometry as="geometry" x="999" y="731" width="432" height="48" />
+        </mxCell>
+        <mxCell id="uc-4.3-association" source="p4-actor-1" target="uc-4.3" edge="1" parent="1" style="noEdgeStyle=1;dashed=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=1.5;exitX=1;exitY=0.34;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="uc-4.4" value="View eligible household forms" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;ellipse;fillColor=#fae6a8;strokeColor=#7b673b;strokeWidth=1.4;fontSize=17;fontStyle=1;spacing=4;">
+          <mxGeometry as="geometry" x="999" y="791" width="432" height="48" />
+        </mxCell>
+        <mxCell id="uc-4.4-association" source="p4-actor-1" target="uc-4.4" edge="1" parent="1" style="noEdgeStyle=1;dashed=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=1.5;exitX=1;exitY=0.66;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="p4-actor-2" value="" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;shape=umlActor;fillColor=none;strokeColor=#000000;strokeWidth=2;">
+          <mxGeometry as="geometry" x="821" y="884" width="37" height="46" />
+        </mxCell>
+        <mxCell id="p4-actor-2-label" value="Barangay Officials" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;align=center;fontSize=15;connectable=0;">
+          <mxGeometry as="geometry" x="767" y="932" width="145" height="22" />
+        </mxCell>
+        <mxCell id="uc-4.5" value="Submit compliance review decision" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;ellipse;fillColor=#fae6a8;strokeColor=#7b673b;strokeWidth=1.4;fontSize=17;fontStyle=1;spacing=4;">
+          <mxGeometry as="geometry" x="999" y="861" width="432" height="48" />
+        </mxCell>
+        <mxCell id="uc-4.5-association" source="p4-actor-2" target="uc-4.5" edge="1" parent="1" style="noEdgeStyle=1;dashed=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=1.5;exitX=1;exitY=0.34;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="uc-4.6" value="View household compliance records" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;ellipse;fillColor=#fae6a8;strokeColor=#7b673b;strokeWidth=1.4;fontSize=17;fontStyle=1;spacing=4;">
+          <mxGeometry as="geometry" x="999" y="921" width="432" height="48" />
+        </mxCell>
+        <mxCell id="uc-4.6-association" source="p4-actor-2" target="uc-4.6" edge="1" parent="1" style="noEdgeStyle=1;dashed=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=1.5;exitX=1;exitY=0.66;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="p5-boundary" value="" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#7b673b;strokeWidth=1.5;fillColor=#fffcf1;connectable=0;">
+          <mxGeometry as="geometry" x="190" y="1026" width="530" height="386" />
+        </mxCell>
+        <mxCell id="p5-heading" value="5.0  Announcements and awareness" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontSize=21;fontStyle=1;connectable=0;">
+          <mxGeometry as="geometry" x="208" y="1036" width="490" height="29" />
+        </mxCell>
+        <mxCell id="p5-actor-0" value="" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;shape=umlActor;fillColor=none;strokeColor=#000000;strokeWidth=2;">
+          <mxGeometry as="geometry" x="86" y="1083" width="37" height="46" />
+        </mxCell>
+        <mxCell id="p5-actor-0-label" value="Residents" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;align=center;fontSize=15;connectable=0;">
+          <mxGeometry as="geometry" x="32" y="1131" width="145" height="22" />
+        </mxCell>
+        <mxCell id="uc-5.1" value="View announcements and eco-tips" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;ellipse;fillColor=#fae6a8;strokeColor=#7b673b;strokeWidth=1.4;fontSize=17;fontStyle=1;spacing=4;">
+          <mxGeometry as="geometry" x="264" y="1090" width="432" height="48" />
+        </mxCell>
+        <mxCell id="uc-5.1-association" source="p5-actor-0" target="uc-5.1" edge="1" parent="1" style="noEdgeStyle=1;dashed=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=1.5;exitX=1;exitY=0.5;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="p5-actor-1" value="" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;shape=umlActor;fillColor=none;strokeColor=#000000;strokeWidth=2;">
+          <mxGeometry as="geometry" x="86" y="1179" width="37" height="46" />
+        </mxCell>
+        <mxCell id="p5-actor-1-label" value="Waste Collectors" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;align=center;fontSize=15;connectable=0;">
+          <mxGeometry as="geometry" x="32" y="1227" width="145" height="22" />
+        </mxCell>
+        <mxCell id="uc-5.2" value="View general announcements" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;ellipse;fillColor=#fae6a8;strokeColor=#7b673b;strokeWidth=1.4;fontSize=17;fontStyle=1;spacing=4;">
+          <mxGeometry as="geometry" x="264" y="1186" width="432" height="48" />
+        </mxCell>
+        <mxCell id="uc-5.2-association" source="p5-actor-1" target="uc-5.2" edge="1" parent="1" style="noEdgeStyle=1;dashed=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=1.5;exitX=1;exitY=0.5;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="p5-actor-2" value="" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;shape=umlActor;fillColor=none;strokeColor=#000000;strokeWidth=2;">
+          <mxGeometry as="geometry" x="86" y="1292" width="37" height="46" />
+        </mxCell>
+        <mxCell id="p5-actor-2-label" value="Barangay Officials" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;align=center;fontSize=15;connectable=0;">
+          <mxGeometry as="geometry" x="32" y="1340" width="145" height="22" />
+        </mxCell>
+        <mxCell id="uc-5.3" value="Publish announcements" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;ellipse;fillColor=#fae6a8;strokeColor=#7b673b;strokeWidth=1.4;fontSize=17;fontStyle=1;spacing=4;">
+          <mxGeometry as="geometry" x="264" y="1269" width="432" height="48" />
+        </mxCell>
+        <mxCell id="uc-5.3-association" source="p5-actor-2" target="uc-5.3" edge="1" parent="1" style="noEdgeStyle=1;dashed=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=1.5;exitX=1;exitY=0.34;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="uc-5.4" value="View announcement records" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;ellipse;fillColor=#fae6a8;strokeColor=#7b673b;strokeWidth=1.4;fontSize=17;fontStyle=1;spacing=4;">
+          <mxGeometry as="geometry" x="264" y="1329" width="432" height="48" />
+        </mxCell>
+        <mxCell id="uc-5.4-association" source="p5-actor-2" target="uc-5.4" edge="1" parent="1" style="noEdgeStyle=1;dashed=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=1.5;exitX=1;exitY=0.66;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="p6-boundary" value="" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#7b673b;strokeWidth=1.5;fillColor=#fffcf1;connectable=0;">
+          <mxGeometry as="geometry" x="925" y="1026" width="530" height="386" />
+        </mxCell>
+        <mxCell id="p6-heading" value="6.0  User and zone administration" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontSize=21;fontStyle=1;connectable=0;">
+          <mxGeometry as="geometry" x="943" y="1036" width="490" height="29" />
+        </mxCell>
+        <mxCell id="p6-actor-0" value="" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;shape=umlActor;fillColor=none;strokeColor=#000000;strokeWidth=2;">
+          <mxGeometry as="geometry" x="821" y="1100" width="37" height="46" />
+        </mxCell>
+        <mxCell id="p6-actor-0-label" value="Administrator" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;align=center;fontSize=15;connectable=0;">
+          <mxGeometry as="geometry" x="767" y="1148" width="145" height="22" />
+        </mxCell>
+        <mxCell id="uc-6.1" value="Manage accounts, permissions and zones" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;ellipse;fillColor=#fae6a8;strokeColor=#7b673b;strokeWidth=1.4;fontSize=17;fontStyle=1;spacing=4;">
+          <mxGeometry as="geometry" x="999" y="1077" width="432" height="48" />
+        </mxCell>
+        <mxCell id="uc-6.1-association" source="p6-actor-0" target="uc-6.1" edge="1" parent="1" style="noEdgeStyle=1;dashed=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=1.5;exitX=1;exitY=0.34;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="uc-6.2" value="View account, zone and activity records" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;ellipse;fillColor=#fae6a8;strokeColor=#7b673b;strokeWidth=1.4;fontSize=17;fontStyle=1;spacing=4;">
+          <mxGeometry as="geometry" x="999" y="1137" width="432" height="48" />
+        </mxCell>
+        <mxCell id="uc-6.2-association" source="p6-actor-0" target="uc-6.2" edge="1" parent="1" style="noEdgeStyle=1;dashed=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=1.5;exitX=1;exitY=0.66;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="p7-boundary" value="" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#7b673b;strokeWidth=1.5;fillColor=#fffcf1;connectable=0;">
+          <mxGeometry as="geometry" x="190" y="1434" width="530" height="194" />
+        </mxCell>
+        <mxCell id="p7-heading" value="7.0  Analytics and reporting" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontSize=21;fontStyle=1;connectable=0;">
+          <mxGeometry as="geometry" x="208" y="1444" width="490" height="29" />
+        </mxCell>
+        <mxCell id="p7-actor-0" value="" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;shape=umlActor;fillColor=none;strokeColor=#000000;strokeWidth=2;">
+          <mxGeometry as="geometry" x="86" y="1508" width="37" height="46" />
+        </mxCell>
+        <mxCell id="p7-actor-0-label" value="Barangay Officials" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;align=center;fontSize=15;connectable=0;">
+          <mxGeometry as="geometry" x="32" y="1556" width="145" height="22" />
+        </mxCell>
+        <mxCell id="uc-7.1" value="Filter analytics by year and zone" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;ellipse;fillColor=#fae6a8;strokeColor=#7b673b;strokeWidth=1.4;fontSize=17;fontStyle=1;spacing=4;">
+          <mxGeometry as="geometry" x="264" y="1485" width="432" height="48" />
+        </mxCell>
+        <mxCell id="uc-7.1-association" source="p7-actor-0" target="uc-7.1" edge="1" parent="1" style="noEdgeStyle=1;dashed=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=1.5;exitX=1;exitY=0.34;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="uc-7.2" value="View analytics and report summaries" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;ellipse;fillColor=#fae6a8;strokeColor=#7b673b;strokeWidth=1.4;fontSize=17;fontStyle=1;spacing=4;">
+          <mxGeometry as="geometry" x="264" y="1545" width="432" height="48" />
+        </mxCell>
+        <mxCell id="uc-7.2-association" source="p7-actor-0" target="uc-7.2" edge="1" parent="1" style="noEdgeStyle=1;dashed=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=1.5;exitX=1;exitY=0.66;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="p8-boundary" value="" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#7b673b;strokeWidth=1.5;fillColor=#fffcf1;connectable=0;">
+          <mxGeometry as="geometry" x="925" y="1434" width="530" height="194" />
+        </mxCell>
+        <mxCell id="p8-heading" value="8.0  AI-assisted CCTV monitoring" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontSize=21;fontStyle=1;connectable=0;">
+          <mxGeometry as="geometry" x="943" y="1444" width="490" height="29" />
+        </mxCell>
+        <mxCell id="p8-actor-0" value="" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;shape=umlActor;fillColor=none;strokeColor=#000000;strokeWidth=2;">
+          <mxGeometry as="geometry" x="821" y="1508" width="37" height="46" />
+        </mxCell>
+        <mxCell id="p8-actor-0-label" value="Barangay Officials" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;align=center;fontSize=15;connectable=0;">
+          <mxGeometry as="geometry" x="767" y="1556" width="145" height="22" />
+        </mxCell>
+        <mxCell id="uc-8.1" value="Submit detection review decision" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;ellipse;fillColor=#fae6a8;strokeColor=#7b673b;strokeWidth=1.4;fontSize=17;fontStyle=1;spacing=4;">
+          <mxGeometry as="geometry" x="999" y="1485" width="432" height="48" />
+        </mxCell>
+        <mxCell id="uc-8.1-association" source="p8-actor-0" target="uc-8.1" edge="1" parent="1" style="noEdgeStyle=1;dashed=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=1.5;exitX=1;exitY=0.34;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="uc-8.2" value="View potential garbage detections" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;ellipse;fillColor=#fae6a8;strokeColor=#7b673b;strokeWidth=1.4;fontSize=17;fontStyle=1;spacing=4;">
+          <mxGeometry as="geometry" x="999" y="1545" width="432" height="48" />
+        </mxCell>
+        <mxCell id="uc-8.2-association" source="p8-actor-0" target="uc-8.2" edge="1" parent="1" style="noEdgeStyle=1;dashed=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=1.5;exitX=1;exitY=0.66;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="dfd-mapping" name="DFD Flow Mapping">
+    <mxGraphModel grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" page="1" pageScale="1" pageWidth="1510" pageHeight="2781" background="#ffffff">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="Level 1 DFD Flow Mapping" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontSize=34;fontStyle=1;connectable=0;">
+          <mxGeometry as="geometry" x="32" y="20" width="1420" height="43" />
+        </mxCell>
+        <mxCell id="caption" value="Each row maps a DFD arrow to a use case or internal system action. D1 through D8 are data stores." vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontSize=17;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="32" y="67" width="1420" height="28" />
+        </mxCell>
+        <mxCell id="map-p1" value="1.0  Account access" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontSize=21;fontStyle=1;connectable=0;">
+          <mxGeometry as="geometry" x="32" y="108" width="1420" height="26" />
+        </mxCell>
+        <mxCell id="map-p1-h0" value="Flow" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#fae6a8;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=1;connectable=0;">
+          <mxGeometry as="geometry" x="32" y="138" width="62" height="29" />
+        </mxCell>
+        <mxCell id="map-p1-h1" value="Sender to receiver" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#fae6a8;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=1;connectable=0;">
+          <mxGeometry as="geometry" x="94" y="138" width="434" height="29" />
+        </mxCell>
+        <mxCell id="map-p1-h2" value="DFD arrow label" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#fae6a8;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=1;connectable=0;">
+          <mxGeometry as="geometry" x="528" y="138" width="432" height="29" />
+        </mxCell>
+        <mxCell id="map-p1-h3" value="Use case or internal action" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#fae6a8;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=1;connectable=0;">
+          <mxGeometry as="geometry" x="960" y="138" width="518" height="29" />
+        </mxCell>
+        <mxCell id="map-1.1-c0" value="1.1" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="32" y="167" width="62" height="41" />
+        </mxCell>
+        <mxCell id="map-1.1-c1" value="Residents → 1.0" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="94" y="167" width="434" height="41" />
+        </mxCell>
+        <mxCell id="map-1.1-c2" value="Registration and login details" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="528" y="167" width="432" height="41" />
+        </mxCell>
+        <mxCell id="map-1.1-c3" value="Register or submit login details" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=1;connectable=0;">
+          <mxGeometry as="geometry" x="960" y="167" width="518" height="41" />
+        </mxCell>
+        <mxCell id="map-1.2-c0" value="1.2" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#fffcf4;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="32" y="208" width="62" height="41" />
+        </mxCell>
+        <mxCell id="map-1.2-c1" value="1.0 → Residents" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#fffcf4;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="94" y="208" width="434" height="41" />
+        </mxCell>
+        <mxCell id="map-1.2-c2" value="Sign-in result" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#fffcf4;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="528" y="208" width="432" height="41" />
+        </mxCell>
+        <mxCell id="map-1.2-c3" value="Receive sign-in result" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#fffcf4;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=1;connectable=0;">
+          <mxGeometry as="geometry" x="960" y="208" width="518" height="41" />
+        </mxCell>
+        <mxCell id="map-1.3-c0" value="1.3" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="32" y="249" width="62" height="41" />
+        </mxCell>
+        <mxCell id="map-1.3-c1" value="Waste Collectors → 1.0" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="94" y="249" width="434" height="41" />
+        </mxCell>
+        <mxCell id="map-1.3-c2" value="Login credentials" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="528" y="249" width="432" height="41" />
+        </mxCell>
+        <mxCell id="map-1.3-c3" value="Sign in as a waste collector" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=1;connectable=0;">
+          <mxGeometry as="geometry" x="960" y="249" width="518" height="41" />
+        </mxCell>
+        <mxCell id="map-1.4-c0" value="1.4" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#fffcf4;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="32" y="290" width="62" height="41" />
+        </mxCell>
+        <mxCell id="map-1.4-c1" value="1.0 → Waste Collectors" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#fffcf4;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="94" y="290" width="434" height="41" />
+        </mxCell>
+        <mxCell id="map-1.4-c2" value="Sign-in result" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#fffcf4;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="528" y="290" width="432" height="41" />
+        </mxCell>
+        <mxCell id="map-1.4-c3" value="Receive sign-in result" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#fffcf4;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=1;connectable=0;">
+          <mxGeometry as="geometry" x="960" y="290" width="518" height="41" />
+        </mxCell>
+        <mxCell id="map-1.5-c0" value="1.5" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="32" y="331" width="62" height="41" />
+        </mxCell>
+        <mxCell id="map-1.5-c1" value="1.0 → D1" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="94" y="331" width="434" height="41" />
+        </mxCell>
+        <mxCell id="map-1.5-c2" value="Resident account and profile details" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="528" y="331" width="432" height="41" />
+        </mxCell>
+        <mxCell id="map-1.5-c3" value="Save resident account and profile" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="960" y="331" width="518" height="41" />
+        </mxCell>
+        <mxCell id="map-1.6-c0" value="1.6" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#fffcf4;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="32" y="372" width="62" height="41" />
+        </mxCell>
+        <mxCell id="map-1.6-c1" value="D1 → 1.0" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#fffcf4;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="94" y="372" width="434" height="41" />
+        </mxCell>
+        <mxCell id="map-1.6-c2" value="Account and role details" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#fffcf4;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="528" y="372" width="432" height="41" />
+        </mxCell>
+        <mxCell id="map-1.6-c3" value="Read account and role details" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#fffcf4;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="960" y="372" width="518" height="41" />
+        </mxCell>
+        <mxCell id="map-p2" value="2.0  Collection scheduling" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontSize=21;fontStyle=1;connectable=0;">
+          <mxGeometry as="geometry" x="32" y="431" width="1420" height="26" />
+        </mxCell>
+        <mxCell id="map-p2-h0" value="Flow" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#fae6a8;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=1;connectable=0;">
+          <mxGeometry as="geometry" x="32" y="461" width="62" height="29" />
+        </mxCell>
+        <mxCell id="map-p2-h1" value="Sender to receiver" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#fae6a8;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=1;connectable=0;">
+          <mxGeometry as="geometry" x="94" y="461" width="434" height="29" />
+        </mxCell>
+        <mxCell id="map-p2-h2" value="DFD arrow label" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#fae6a8;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=1;connectable=0;">
+          <mxGeometry as="geometry" x="528" y="461" width="432" height="29" />
+        </mxCell>
+        <mxCell id="map-p2-h3" value="Use case or internal action" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#fae6a8;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=1;connectable=0;">
+          <mxGeometry as="geometry" x="960" y="461" width="518" height="29" />
+        </mxCell>
+        <mxCell id="map-2.1-c0" value="2.1" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="32" y="490" width="62" height="41" />
+        </mxCell>
+        <mxCell id="map-2.1-c1" value="2.0 → Residents" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="94" y="490" width="434" height="41" />
+        </mxCell>
+        <mxCell id="map-2.1-c2" value="Waste collection schedule" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="528" y="490" width="432" height="41" />
+        </mxCell>
+        <mxCell id="map-2.1-c3" value="View waste collection schedule" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=1;connectable=0;">
+          <mxGeometry as="geometry" x="960" y="490" width="518" height="41" />
+        </mxCell>
+        <mxCell id="map-2.2-c0" value="2.2" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#fffcf4;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="32" y="531" width="62" height="41" />
+        </mxCell>
+        <mxCell id="map-2.2-c1" value="Waste Collectors → 2.0" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#fffcf4;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="94" y="531" width="434" height="41" />
+        </mxCell>
+        <mxCell id="map-2.2-c2" value="Collection completion status" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#fffcf4;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="528" y="531" width="432" height="41" />
+        </mxCell>
+        <mxCell id="map-2.2-c3" value="Report collection completion" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#fffcf4;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=1;connectable=0;">
+          <mxGeometry as="geometry" x="960" y="531" width="518" height="41" />
+        </mxCell>
+        <mxCell id="map-2.3-c0" value="2.3" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="32" y="572" width="62" height="41" />
+        </mxCell>
+        <mxCell id="map-2.3-c1" value="2.0 → Waste Collectors" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="94" y="572" width="434" height="41" />
+        </mxCell>
+        <mxCell id="map-2.3-c2" value="Assigned schedules" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="528" y="572" width="432" height="41" />
+        </mxCell>
+        <mxCell id="map-2.3-c3" value="View assigned schedules" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=1;connectable=0;">
+          <mxGeometry as="geometry" x="960" y="572" width="518" height="41" />
+        </mxCell>
+        <mxCell id="map-2.4-c0" value="2.4" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#fffcf4;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="32" y="613" width="62" height="41" />
+        </mxCell>
+        <mxCell id="map-2.4-c1" value="Barangay Officials → 2.0" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#fffcf4;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="94" y="613" width="434" height="41" />
+        </mxCell>
+        <mxCell id="map-2.4-c2" value="Schedule and assignment details" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#fffcf4;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="528" y="613" width="432" height="41" />
+        </mxCell>
+        <mxCell id="map-2.4-c3" value="Set schedules and assignments" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#fffcf4;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=1;connectable=0;">
+          <mxGeometry as="geometry" x="960" y="613" width="518" height="41" />
+        </mxCell>
+        <mxCell id="map-2.5-c0" value="2.5" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="32" y="654" width="62" height="41" />
+        </mxCell>
+        <mxCell id="map-2.5-c1" value="2.0 → Barangay Officials" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="94" y="654" width="434" height="41" />
+        </mxCell>
+        <mxCell id="map-2.5-c2" value="Collection status" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="528" y="654" width="432" height="41" />
+        </mxCell>
+        <mxCell id="map-2.5-c3" value="View collection status" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=1;connectable=0;">
+          <mxGeometry as="geometry" x="960" y="654" width="518" height="41" />
+        </mxCell>
+        <mxCell id="map-2.6-c0" value="2.6" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#fffcf4;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="32" y="695" width="62" height="41" />
+        </mxCell>
+        <mxCell id="map-2.6-c1" value="2.0 → D2" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#fffcf4;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="94" y="695" width="434" height="41" />
+        </mxCell>
+        <mxCell id="map-2.6-c2" value="Schedules and collection updates" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#fffcf4;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="528" y="695" width="432" height="41" />
+        </mxCell>
+        <mxCell id="map-2.6-c3" value="Save schedules and collection updates" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#fffcf4;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="960" y="695" width="518" height="41" />
+        </mxCell>
+        <mxCell id="map-2.7-c0" value="2.7" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="32" y="736" width="62" height="41" />
+        </mxCell>
+        <mxCell id="map-2.7-c1" value="D2 → 2.0" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="94" y="736" width="434" height="41" />
+        </mxCell>
+        <mxCell id="map-2.7-c2" value="Collection schedule records" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="528" y="736" width="432" height="41" />
+        </mxCell>
+        <mxCell id="map-2.7-c3" value="Read collection schedule records" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="960" y="736" width="518" height="41" />
+        </mxCell>
+        <mxCell id="map-p3" value="3.0  Incident reporting" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontSize=21;fontStyle=1;connectable=0;">
+          <mxGeometry as="geometry" x="32" y="795" width="1420" height="26" />
+        </mxCell>
+        <mxCell id="map-p3-h0" value="Flow" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#fae6a8;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=1;connectable=0;">
+          <mxGeometry as="geometry" x="32" y="825" width="62" height="29" />
+        </mxCell>
+        <mxCell id="map-p3-h1" value="Sender to receiver" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#fae6a8;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=1;connectable=0;">
+          <mxGeometry as="geometry" x="94" y="825" width="434" height="29" />
+        </mxCell>
+        <mxCell id="map-p3-h2" value="DFD arrow label" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#fae6a8;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=1;connectable=0;">
+          <mxGeometry as="geometry" x="528" y="825" width="432" height="29" />
+        </mxCell>
+        <mxCell id="map-p3-h3" value="Use case or internal action" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#fae6a8;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=1;connectable=0;">
+          <mxGeometry as="geometry" x="960" y="825" width="518" height="29" />
+        </mxCell>
+        <mxCell id="map-3.1-c0" value="3.1" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="32" y="854" width="62" height="41" />
+        </mxCell>
+        <mxCell id="map-3.1-c1" value="Residents → 3.0" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="94" y="854" width="434" height="41" />
+        </mxCell>
+        <mxCell id="map-3.1-c2" value="Incident report and evidence" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="528" y="854" width="432" height="41" />
+        </mxCell>
+        <mxCell id="map-3.1-c3" value="Submit incident report and evidence" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=1;connectable=0;">
+          <mxGeometry as="geometry" x="960" y="854" width="518" height="41" />
+        </mxCell>
+        <mxCell id="map-3.2-c0" value="3.2" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#fffcf4;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="32" y="895" width="62" height="41" />
+        </mxCell>
+        <mxCell id="map-3.2-c1" value="3.0 → Residents" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#fffcf4;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="94" y="895" width="434" height="41" />
+        </mxCell>
+        <mxCell id="map-3.2-c2" value="Report status and notes" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#fffcf4;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="528" y="895" width="432" height="41" />
+        </mxCell>
+        <mxCell id="map-3.2-c3" value="View report status and notes" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#fffcf4;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=1;connectable=0;">
+          <mxGeometry as="geometry" x="960" y="895" width="518" height="41" />
+        </mxCell>
+        <mxCell id="map-3.3-c0" value="3.3" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="32" y="936" width="62" height="41" />
+        </mxCell>
+        <mxCell id="map-3.3-c1" value="Barangay Officials → 3.0" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="94" y="936" width="434" height="41" />
+        </mxCell>
+        <mxCell id="map-3.3-c2" value="Report status and review notes" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="528" y="936" width="432" height="41" />
+        </mxCell>
+        <mxCell id="map-3.3-c3" value="Update report status and review notes" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=1;connectable=0;">
+          <mxGeometry as="geometry" x="960" y="936" width="518" height="41" />
+        </mxCell>
+        <mxCell id="map-3.4-c0" value="3.4" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#fffcf4;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="32" y="977" width="62" height="41" />
+        </mxCell>
+        <mxCell id="map-3.4-c1" value="3.0 → Barangay Officials" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#fffcf4;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="94" y="977" width="434" height="41" />
+        </mxCell>
+        <mxCell id="map-3.4-c2" value="Resident reports and evidence" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#fffcf4;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="528" y="977" width="432" height="41" />
+        </mxCell>
+        <mxCell id="map-3.4-c3" value="Review resident reports and evidence" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#fffcf4;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=1;connectable=0;">
+          <mxGeometry as="geometry" x="960" y="977" width="518" height="41" />
+        </mxCell>
+        <mxCell id="map-3.5-c0" value="3.5" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="32" y="1018" width="62" height="41" />
+        </mxCell>
+        <mxCell id="map-3.5-c1" value="3.0 → D3" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="94" y="1018" width="434" height="41" />
+        </mxCell>
+        <mxCell id="map-3.5-c2" value="Incident reports and review updates" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="528" y="1018" width="432" height="41" />
+        </mxCell>
+        <mxCell id="map-3.5-c3" value="Save reports and review updates" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="960" y="1018" width="518" height="41" />
+        </mxCell>
+        <mxCell id="map-3.6-c0" value="3.6" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#fffcf4;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="32" y="1059" width="62" height="41" />
+        </mxCell>
+        <mxCell id="map-3.6-c1" value="D3 → 3.0" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#fffcf4;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="94" y="1059" width="434" height="41" />
+        </mxCell>
+        <mxCell id="map-3.6-c2" value="Reports and status history" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#fffcf4;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="528" y="1059" width="432" height="41" />
+        </mxCell>
+        <mxCell id="map-3.6-c3" value="Read reports and status history" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#fffcf4;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="960" y="1059" width="518" height="41" />
+        </mxCell>
+        <mxCell id="map-p4" value="4.0  Self-Compliance review" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontSize=21;fontStyle=1;connectable=0;">
+          <mxGeometry as="geometry" x="32" y="1118" width="1420" height="26" />
+        </mxCell>
+        <mxCell id="map-p4-h0" value="Flow" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#fae6a8;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=1;connectable=0;">
+          <mxGeometry as="geometry" x="32" y="1148" width="62" height="29" />
+        </mxCell>
+        <mxCell id="map-p4-h1" value="Sender to receiver" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#fae6a8;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=1;connectable=0;">
+          <mxGeometry as="geometry" x="94" y="1148" width="434" height="29" />
+        </mxCell>
+        <mxCell id="map-p4-h2" value="DFD arrow label" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#fae6a8;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=1;connectable=0;">
+          <mxGeometry as="geometry" x="528" y="1148" width="432" height="29" />
+        </mxCell>
+        <mxCell id="map-p4-h3" value="Use case or internal action" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#fae6a8;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=1;connectable=0;">
+          <mxGeometry as="geometry" x="960" y="1148" width="518" height="29" />
+        </mxCell>
+        <mxCell id="map-4.1-c0" value="4.1" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="32" y="1177" width="62" height="41" />
+        </mxCell>
+        <mxCell id="map-4.1-c1" value="Residents → 4.0" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="94" y="1177" width="434" height="41" />
+        </mxCell>
+        <mxCell id="map-4.1-c2" value="Self-Compliance form" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="528" y="1177" width="432" height="41" />
+        </mxCell>
+        <mxCell id="map-4.1-c3" value="Submit self-compliance form" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=1;connectable=0;">
+          <mxGeometry as="geometry" x="960" y="1177" width="518" height="41" />
+        </mxCell>
+        <mxCell id="map-4.2-c0" value="4.2" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#fffcf4;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="32" y="1218" width="62" height="41" />
+        </mxCell>
+        <mxCell id="map-4.2-c1" value="4.0 → Residents" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#fffcf4;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="94" y="1218" width="434" height="41" />
+        </mxCell>
+        <mxCell id="map-4.2-c2" value="Compliance status" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#fffcf4;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="528" y="1218" width="432" height="41" />
+        </mxCell>
+        <mxCell id="map-4.2-c3" value="View compliance status" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#fffcf4;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=1;connectable=0;">
+          <mxGeometry as="geometry" x="960" y="1218" width="518" height="41" />
+        </mxCell>
+        <mxCell id="map-4.3-c0" value="4.3" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="32" y="1259" width="62" height="41" />
+        </mxCell>
+        <mxCell id="map-4.3-c1" value="Waste Collectors → 4.0" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="94" y="1259" width="434" height="41" />
+        </mxCell>
+        <mxCell id="map-4.3-c2" value="Compliance review decision" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="528" y="1259" width="432" height="41" />
+        </mxCell>
+        <mxCell id="map-4.3-c3" value="Submit compliance review decision" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=1;connectable=0;">
+          <mxGeometry as="geometry" x="960" y="1259" width="518" height="41" />
+        </mxCell>
+        <mxCell id="map-4.4-c0" value="4.4" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#fffcf4;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="32" y="1300" width="62" height="41" />
+        </mxCell>
+        <mxCell id="map-4.4-c1" value="4.0 → Waste Collectors" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#fffcf4;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="94" y="1300" width="434" height="41" />
+        </mxCell>
+        <mxCell id="map-4.4-c2" value="Eligible household forms" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#fffcf4;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="528" y="1300" width="432" height="41" />
+        </mxCell>
+        <mxCell id="map-4.4-c3" value="View eligible household forms" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#fffcf4;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=1;connectable=0;">
+          <mxGeometry as="geometry" x="960" y="1300" width="518" height="41" />
+        </mxCell>
+        <mxCell id="map-4.5-c0" value="4.5" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="32" y="1341" width="62" height="41" />
+        </mxCell>
+        <mxCell id="map-4.5-c1" value="Barangay Officials → 4.0" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="94" y="1341" width="434" height="41" />
+        </mxCell>
+        <mxCell id="map-4.5-c2" value="Compliance review decision" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="528" y="1341" width="432" height="41" />
+        </mxCell>
+        <mxCell id="map-4.5-c3" value="Submit compliance review decision" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=1;connectable=0;">
+          <mxGeometry as="geometry" x="960" y="1341" width="518" height="41" />
+        </mxCell>
+        <mxCell id="map-4.6-c0" value="4.6" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#fffcf4;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="32" y="1382" width="62" height="41" />
+        </mxCell>
+        <mxCell id="map-4.6-c1" value="4.0 → Barangay Officials" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#fffcf4;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="94" y="1382" width="434" height="41" />
+        </mxCell>
+        <mxCell id="map-4.6-c2" value="Household compliance records" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#fffcf4;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="528" y="1382" width="432" height="41" />
+        </mxCell>
+        <mxCell id="map-4.6-c3" value="View household compliance records" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#fffcf4;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=1;connectable=0;">
+          <mxGeometry as="geometry" x="960" y="1382" width="518" height="41" />
+        </mxCell>
+        <mxCell id="map-4.7-c0" value="4.7" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="32" y="1423" width="62" height="41" />
+        </mxCell>
+        <mxCell id="map-4.7-c1" value="4.0 → D4" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="94" y="1423" width="434" height="41" />
+        </mxCell>
+        <mxCell id="map-4.7-c2" value="Declarations and review decisions" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="528" y="1423" width="432" height="41" />
+        </mxCell>
+        <mxCell id="map-4.7-c3" value="Save declarations and review decisions" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="960" y="1423" width="518" height="41" />
+        </mxCell>
+        <mxCell id="map-4.8-c0" value="4.8" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#fffcf4;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="32" y="1464" width="62" height="41" />
+        </mxCell>
+        <mxCell id="map-4.8-c1" value="D4 → 4.0" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#fffcf4;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="94" y="1464" width="434" height="41" />
+        </mxCell>
+        <mxCell id="map-4.8-c2" value="Household compliance forms" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#fffcf4;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="528" y="1464" width="432" height="41" />
+        </mxCell>
+        <mxCell id="map-4.8-c3" value="Read household compliance forms" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#fffcf4;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="960" y="1464" width="518" height="41" />
+        </mxCell>
+        <mxCell id="map-p5" value="5.0  Announcements and awareness" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontSize=21;fontStyle=1;connectable=0;">
+          <mxGeometry as="geometry" x="32" y="1523" width="1420" height="26" />
+        </mxCell>
+        <mxCell id="map-p5-h0" value="Flow" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#fae6a8;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=1;connectable=0;">
+          <mxGeometry as="geometry" x="32" y="1553" width="62" height="29" />
+        </mxCell>
+        <mxCell id="map-p5-h1" value="Sender to receiver" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#fae6a8;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=1;connectable=0;">
+          <mxGeometry as="geometry" x="94" y="1553" width="434" height="29" />
+        </mxCell>
+        <mxCell id="map-p5-h2" value="DFD arrow label" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#fae6a8;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=1;connectable=0;">
+          <mxGeometry as="geometry" x="528" y="1553" width="432" height="29" />
+        </mxCell>
+        <mxCell id="map-p5-h3" value="Use case or internal action" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#fae6a8;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=1;connectable=0;">
+          <mxGeometry as="geometry" x="960" y="1553" width="518" height="29" />
+        </mxCell>
+        <mxCell id="map-5.1-c0" value="5.1" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="32" y="1582" width="62" height="41" />
+        </mxCell>
+        <mxCell id="map-5.1-c1" value="5.0 → Residents" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="94" y="1582" width="434" height="41" />
+        </mxCell>
+        <mxCell id="map-5.1-c2" value="Announcements and eco-tips" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="528" y="1582" width="432" height="41" />
+        </mxCell>
+        <mxCell id="map-5.1-c3" value="View announcements and eco-tips" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=1;connectable=0;">
+          <mxGeometry as="geometry" x="960" y="1582" width="518" height="41" />
+        </mxCell>
+        <mxCell id="map-5.2-c0" value="5.2" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#fffcf4;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="32" y="1623" width="62" height="41" />
+        </mxCell>
+        <mxCell id="map-5.2-c1" value="5.0 → Waste Collectors" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#fffcf4;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="94" y="1623" width="434" height="41" />
+        </mxCell>
+        <mxCell id="map-5.2-c2" value="General announcements" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#fffcf4;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="528" y="1623" width="432" height="41" />
+        </mxCell>
+        <mxCell id="map-5.2-c3" value="View general announcements" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#fffcf4;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=1;connectable=0;">
+          <mxGeometry as="geometry" x="960" y="1623" width="518" height="41" />
+        </mxCell>
+        <mxCell id="map-5.3-c0" value="5.3" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="32" y="1664" width="62" height="41" />
+        </mxCell>
+        <mxCell id="map-5.3-c1" value="Barangay Officials → 5.0" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="94" y="1664" width="434" height="41" />
+        </mxCell>
+        <mxCell id="map-5.3-c2" value="Announcement details" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="528" y="1664" width="432" height="41" />
+        </mxCell>
+        <mxCell id="map-5.3-c3" value="Publish announcements" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=1;connectable=0;">
+          <mxGeometry as="geometry" x="960" y="1664" width="518" height="41" />
+        </mxCell>
+        <mxCell id="map-5.4-c0" value="5.4" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#fffcf4;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="32" y="1705" width="62" height="41" />
+        </mxCell>
+        <mxCell id="map-5.4-c1" value="5.0 → Barangay Officials" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#fffcf4;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="94" y="1705" width="434" height="41" />
+        </mxCell>
+        <mxCell id="map-5.4-c2" value="Announcement records" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#fffcf4;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="528" y="1705" width="432" height="41" />
+        </mxCell>
+        <mxCell id="map-5.4-c3" value="View announcement records" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#fffcf4;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=1;connectable=0;">
+          <mxGeometry as="geometry" x="960" y="1705" width="518" height="41" />
+        </mxCell>
+        <mxCell id="map-5.5-c0" value="5.5" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="32" y="1746" width="62" height="41" />
+        </mxCell>
+        <mxCell id="map-5.5-c1" value="5.0 → D5" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="94" y="1746" width="434" height="41" />
+        </mxCell>
+        <mxCell id="map-5.5-c2" value="Announcement details" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="528" y="1746" width="432" height="41" />
+        </mxCell>
+        <mxCell id="map-5.5-c3" value="Save announcement details" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="960" y="1746" width="518" height="41" />
+        </mxCell>
+        <mxCell id="map-5.6-c0" value="5.6" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#fffcf4;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="32" y="1787" width="62" height="41" />
+        </mxCell>
+        <mxCell id="map-5.6-c1" value="D5 → 5.0" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#fffcf4;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="94" y="1787" width="434" height="41" />
+        </mxCell>
+        <mxCell id="map-5.6-c2" value="Published announcements" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#fffcf4;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="528" y="1787" width="432" height="41" />
+        </mxCell>
+        <mxCell id="map-5.6-c3" value="Read published announcements" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#fffcf4;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="960" y="1787" width="518" height="41" />
+        </mxCell>
+        <mxCell id="map-p6" value="6.0  User and zone administration" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontSize=21;fontStyle=1;connectable=0;">
+          <mxGeometry as="geometry" x="32" y="1846" width="1420" height="26" />
+        </mxCell>
+        <mxCell id="map-p6-h0" value="Flow" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#fae6a8;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=1;connectable=0;">
+          <mxGeometry as="geometry" x="32" y="1876" width="62" height="29" />
+        </mxCell>
+        <mxCell id="map-p6-h1" value="Sender to receiver" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#fae6a8;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=1;connectable=0;">
+          <mxGeometry as="geometry" x="94" y="1876" width="434" height="29" />
+        </mxCell>
+        <mxCell id="map-p6-h2" value="DFD arrow label" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#fae6a8;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=1;connectable=0;">
+          <mxGeometry as="geometry" x="528" y="1876" width="432" height="29" />
+        </mxCell>
+        <mxCell id="map-p6-h3" value="Use case or internal action" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#fae6a8;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=1;connectable=0;">
+          <mxGeometry as="geometry" x="960" y="1876" width="518" height="29" />
+        </mxCell>
+        <mxCell id="map-6.1-c0" value="6.1" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="32" y="1905" width="62" height="41" />
+        </mxCell>
+        <mxCell id="map-6.1-c1" value="Administrator → 6.0" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="94" y="1905" width="434" height="41" />
+        </mxCell>
+        <mxCell id="map-6.1-c2" value="Account, permission and zone changes" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="528" y="1905" width="432" height="41" />
+        </mxCell>
+        <mxCell id="map-6.1-c3" value="Manage accounts, permissions and zones" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=1;connectable=0;">
+          <mxGeometry as="geometry" x="960" y="1905" width="518" height="41" />
+        </mxCell>
+        <mxCell id="map-6.2-c0" value="6.2" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#fffcf4;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="32" y="1946" width="62" height="41" />
+        </mxCell>
+        <mxCell id="map-6.2-c1" value="6.0 → Administrator" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#fffcf4;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="94" y="1946" width="434" height="41" />
+        </mxCell>
+        <mxCell id="map-6.2-c2" value="Account, zone and activity records" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#fffcf4;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="528" y="1946" width="432" height="41" />
+        </mxCell>
+        <mxCell id="map-6.2-c3" value="View account, zone and activity records" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#fffcf4;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=1;connectable=0;">
+          <mxGeometry as="geometry" x="960" y="1946" width="518" height="41" />
+        </mxCell>
+        <mxCell id="map-6.3-c0" value="6.3" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="32" y="1987" width="62" height="41" />
+        </mxCell>
+        <mxCell id="map-6.3-c1" value="6.0 → D1" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="94" y="1987" width="434" height="41" />
+        </mxCell>
+        <mxCell id="map-6.3-c2" value="Account and permission updates" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="528" y="1987" width="432" height="41" />
+        </mxCell>
+        <mxCell id="map-6.3-c3" value="Save account and permission updates" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="960" y="1987" width="518" height="41" />
+        </mxCell>
+        <mxCell id="map-6.4-c0" value="6.4" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#fffcf4;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="32" y="2028" width="62" height="41" />
+        </mxCell>
+        <mxCell id="map-6.4-c1" value="D1 → 6.0" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#fffcf4;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="94" y="2028" width="434" height="41" />
+        </mxCell>
+        <mxCell id="map-6.4-c2" value="Account and role details" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#fffcf4;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="528" y="2028" width="432" height="41" />
+        </mxCell>
+        <mxCell id="map-6.4-c3" value="Read account and role details" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#fffcf4;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="960" y="2028" width="518" height="41" />
+        </mxCell>
+        <mxCell id="map-6.5-c0" value="6.5" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="32" y="2069" width="62" height="41" />
+        </mxCell>
+        <mxCell id="map-6.5-c1" value="6.0 → D6" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="94" y="2069" width="434" height="41" />
+        </mxCell>
+        <mxCell id="map-6.5-c2" value="Zone status updates" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="528" y="2069" width="432" height="41" />
+        </mxCell>
+        <mxCell id="map-6.5-c3" value="Save zone status updates" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="960" y="2069" width="518" height="41" />
+        </mxCell>
+        <mxCell id="map-6.6-c0" value="6.6" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#fffcf4;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="32" y="2110" width="62" height="41" />
+        </mxCell>
+        <mxCell id="map-6.6-c1" value="D6 → 6.0" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#fffcf4;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="94" y="2110" width="434" height="41" />
+        </mxCell>
+        <mxCell id="map-6.6-c2" value="Service zone records" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#fffcf4;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="528" y="2110" width="432" height="41" />
+        </mxCell>
+        <mxCell id="map-6.6-c3" value="Read service zone records" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#fffcf4;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="960" y="2110" width="518" height="41" />
+        </mxCell>
+        <mxCell id="map-6.7-c0" value="6.7" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="32" y="2151" width="62" height="41" />
+        </mxCell>
+        <mxCell id="map-6.7-c1" value="6.0 → D7" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="94" y="2151" width="434" height="41" />
+        </mxCell>
+        <mxCell id="map-6.7-c2" value="Administrative activity records" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="528" y="2151" width="432" height="41" />
+        </mxCell>
+        <mxCell id="map-6.7-c3" value="Record administrative activity" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="960" y="2151" width="518" height="41" />
+        </mxCell>
+        <mxCell id="map-6.8-c0" value="6.8" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#fffcf4;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="32" y="2192" width="62" height="41" />
+        </mxCell>
+        <mxCell id="map-6.8-c1" value="D7 → 6.0" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#fffcf4;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="94" y="2192" width="434" height="41" />
+        </mxCell>
+        <mxCell id="map-6.8-c2" value="System activity logs" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#fffcf4;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="528" y="2192" width="432" height="41" />
+        </mxCell>
+        <mxCell id="map-6.8-c3" value="Read system activity logs" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#fffcf4;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="960" y="2192" width="518" height="41" />
+        </mxCell>
+        <mxCell id="map-p7" value="7.0  Analytics and reporting" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontSize=21;fontStyle=1;connectable=0;">
+          <mxGeometry as="geometry" x="32" y="2251" width="1420" height="26" />
+        </mxCell>
+        <mxCell id="map-p7-h0" value="Flow" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#fae6a8;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=1;connectable=0;">
+          <mxGeometry as="geometry" x="32" y="2281" width="62" height="29" />
+        </mxCell>
+        <mxCell id="map-p7-h1" value="Sender to receiver" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#fae6a8;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=1;connectable=0;">
+          <mxGeometry as="geometry" x="94" y="2281" width="434" height="29" />
+        </mxCell>
+        <mxCell id="map-p7-h2" value="DFD arrow label" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#fae6a8;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=1;connectable=0;">
+          <mxGeometry as="geometry" x="528" y="2281" width="432" height="29" />
+        </mxCell>
+        <mxCell id="map-p7-h3" value="Use case or internal action" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#fae6a8;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=1;connectable=0;">
+          <mxGeometry as="geometry" x="960" y="2281" width="518" height="29" />
+        </mxCell>
+        <mxCell id="map-7.1-c0" value="7.1" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="32" y="2310" width="62" height="41" />
+        </mxCell>
+        <mxCell id="map-7.1-c1" value="Barangay Officials → 7.0" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="94" y="2310" width="434" height="41" />
+        </mxCell>
+        <mxCell id="map-7.1-c2" value="Year and zone filters" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="528" y="2310" width="432" height="41" />
+        </mxCell>
+        <mxCell id="map-7.1-c3" value="Filter analytics by year and zone" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=1;connectable=0;">
+          <mxGeometry as="geometry" x="960" y="2310" width="518" height="41" />
+        </mxCell>
+        <mxCell id="map-7.2-c0" value="7.2" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#fffcf4;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="32" y="2351" width="62" height="41" />
+        </mxCell>
+        <mxCell id="map-7.2-c1" value="7.0 → Barangay Officials" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#fffcf4;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="94" y="2351" width="434" height="41" />
+        </mxCell>
+        <mxCell id="map-7.2-c2" value="Analytics and report summaries" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#fffcf4;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="528" y="2351" width="432" height="41" />
+        </mxCell>
+        <mxCell id="map-7.2-c3" value="View analytics and report summaries" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#fffcf4;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=1;connectable=0;">
+          <mxGeometry as="geometry" x="960" y="2351" width="518" height="41" />
+        </mxCell>
+        <mxCell id="map-7.3-c0" value="7.3" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="32" y="2392" width="62" height="41" />
+        </mxCell>
+        <mxCell id="map-7.3-c1" value="D1 → 7.0" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="94" y="2392" width="434" height="41" />
+        </mxCell>
+        <mxCell id="map-7.3-c2" value="Resident account records" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="528" y="2392" width="432" height="41" />
+        </mxCell>
+        <mxCell id="map-7.3-c3" value="Read resident account records" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="960" y="2392" width="518" height="41" />
+        </mxCell>
+        <mxCell id="map-7.4-c0" value="7.4" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#fffcf4;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="32" y="2433" width="62" height="41" />
+        </mxCell>
+        <mxCell id="map-7.4-c1" value="D3 → 7.0" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#fffcf4;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="94" y="2433" width="434" height="41" />
+        </mxCell>
+        <mxCell id="map-7.4-c2" value="Incident report records" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#fffcf4;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="528" y="2433" width="432" height="41" />
+        </mxCell>
+        <mxCell id="map-7.4-c3" value="Read incident report records" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#fffcf4;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="960" y="2433" width="518" height="41" />
+        </mxCell>
+        <mxCell id="map-7.5-c0" value="7.5" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="32" y="2474" width="62" height="41" />
+        </mxCell>
+        <mxCell id="map-7.5-c1" value="D4 → 7.0" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="94" y="2474" width="434" height="41" />
+        </mxCell>
+        <mxCell id="map-7.5-c2" value="Household compliance records" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="528" y="2474" width="432" height="41" />
+        </mxCell>
+        <mxCell id="map-7.5-c3" value="Read household compliance records" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="960" y="2474" width="518" height="41" />
+        </mxCell>
+        <mxCell id="map-p8" value="8.0  AI-assisted CCTV monitoring" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontSize=21;fontStyle=1;connectable=0;">
+          <mxGeometry as="geometry" x="32" y="2533" width="1420" height="26" />
+        </mxCell>
+        <mxCell id="map-p8-h0" value="Flow" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#fae6a8;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=1;connectable=0;">
+          <mxGeometry as="geometry" x="32" y="2563" width="62" height="29" />
+        </mxCell>
+        <mxCell id="map-p8-h1" value="Sender to receiver" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#fae6a8;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=1;connectable=0;">
+          <mxGeometry as="geometry" x="94" y="2563" width="434" height="29" />
+        </mxCell>
+        <mxCell id="map-p8-h2" value="DFD arrow label" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#fae6a8;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=1;connectable=0;">
+          <mxGeometry as="geometry" x="528" y="2563" width="432" height="29" />
+        </mxCell>
+        <mxCell id="map-p8-h3" value="Use case or internal action" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#fae6a8;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=1;connectable=0;">
+          <mxGeometry as="geometry" x="960" y="2563" width="518" height="29" />
+        </mxCell>
+        <mxCell id="map-8.1-c0" value="8.1" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="32" y="2592" width="62" height="41" />
+        </mxCell>
+        <mxCell id="map-8.1-c1" value="Barangay Officials → 8.0" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="94" y="2592" width="434" height="41" />
+        </mxCell>
+        <mxCell id="map-8.1-c2" value="Detection review decision" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="528" y="2592" width="432" height="41" />
+        </mxCell>
+        <mxCell id="map-8.1-c3" value="Submit detection review decision" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=1;connectable=0;">
+          <mxGeometry as="geometry" x="960" y="2592" width="518" height="41" />
+        </mxCell>
+        <mxCell id="map-8.2-c0" value="8.2" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#fffcf4;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="32" y="2633" width="62" height="41" />
+        </mxCell>
+        <mxCell id="map-8.2-c1" value="8.0 → Barangay Officials" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#fffcf4;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="94" y="2633" width="434" height="41" />
+        </mxCell>
+        <mxCell id="map-8.2-c2" value="Potential garbage detections" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#fffcf4;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="528" y="2633" width="432" height="41" />
+        </mxCell>
+        <mxCell id="map-8.2-c3" value="View potential garbage detections" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#fffcf4;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=1;connectable=0;">
+          <mxGeometry as="geometry" x="960" y="2633" width="518" height="41" />
+        </mxCell>
+        <mxCell id="map-8.3-c0" value="8.3" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="32" y="2674" width="62" height="41" />
+        </mxCell>
+        <mxCell id="map-8.3-c1" value="8.0 → D8" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="94" y="2674" width="434" height="41" />
+        </mxCell>
+        <mxCell id="map-8.3-c2" value="Detection snapshots and review status" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="528" y="2674" width="432" height="41" />
+        </mxCell>
+        <mxCell id="map-8.3-c3" value="Save detection snapshots and review status" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="960" y="2674" width="518" height="41" />
+        </mxCell>
+        <mxCell id="map-8.4-c0" value="8.4" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#fffcf4;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="32" y="2715" width="62" height="41" />
+        </mxCell>
+        <mxCell id="map-8.4-c1" value="D8 → 8.0" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#fffcf4;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="94" y="2715" width="434" height="41" />
+        </mxCell>
+        <mxCell id="map-8.4-c2" value="CCTV detection records" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#fffcf4;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="528" y="2715" width="432" height="41" />
+        </mxCell>
+        <mxCell id="map-8.4-c3" value="Read CCTV detection records" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#25251f;html=1;whiteSpace=wrap;rounded=0;strokeColor=#e2dac6;strokeWidth=1;fillColor=#fffcf4;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;fontStyle=0;connectable=0;">
+          <mxGeometry as="geometry" x="960" y="2715" width="518" height="41" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

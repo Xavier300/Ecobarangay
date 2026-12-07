@@ -1,0 +1,67 @@
+.rep-location-section {
+  margin: 16px 0;
+  padding: 14px;
+  background: #f5faf6;
+  border: 1px solid #dce8df;
+  border-radius: 12px;
+  color: #153d27;
+}
+.rep-location-section h4 {
+  margin: 0 0 10px;
+  font-size: 14px;
+}
+.rep-location-map {
+  height: 280px;
+  width: 100%;
+  border: 1px solid #cadbce;
+  border-radius: 10px;
+  background: #eaf2ec;
+  isolation: isolate;
+}
+.rep-location-section p {
+  margin: 8px 0;
+  font-size: 12px;
+  line-height: 1.5;
+}
+.rep-location-section .rep-location-coordinates {
+  font-variant-numeric: tabular-nums;
+  overflow-wrap: anywhere;
+}
+.rep-location-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+  margin-top: 10px;
+}
+.rep-location-section .rep-location-actions a {
+  color: #166534;
+  text-decoration: underline;
+  font-size: 13px;
+  font-weight: 700;
+}
+.rep-location-pin {
+  background: transparent;
+  border: 0;
+}
+.rep-location-pin svg {
+  width: 32px;
+  height: 42px;
+  filter: drop-shadow(0 2px 3px #0005);
+}
+.rep-location-map .leaflet-popup-content {
+  max-width: 220px;
+  overflow-wrap: anywhere;
+  color: #172b20;
+}
+.rep-location-map .leaflet-control-attribution {
+  font-size: 10px;
+}
+@media (max-width: 480px) {
+  .rep-location-section {
+    padding: 10px;
+  }
+  .rep-location-map {
+    height: 240px;
+  }
+}

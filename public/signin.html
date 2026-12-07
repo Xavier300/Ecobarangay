@@ -1,0 +1,3114 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <link rel="icon" href="/favicon.ico?v=2" type="image/x-icon" />
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Official EcoBarangay — Sign In</title>
+    <style>
+      :root {
+        --lime: #a3e635;
+        --lime-2: #bef264;
+        --g900: #0d1f14;
+        --g800: #14351f;
+        --g700: #1f5233;
+        --g600: #2f7a4b;
+        --g500: #3fa668;
+        --g300: #86efac;
+        --g100: #dcfce7;
+        --text: #0d1f14;
+        --text-2: #334155;
+        --text-3: #475569;
+        --text-4: #94a3b8;
+        --line: #e5e7eb;
+        --card: #ffffff;
+        --dark: #0d1f14;
+        --dark-2: #14351f;
+        --auth-forest: #164523;
+        --auth-panel: linear-gradient(
+          150deg,
+          rgba(255, 255, 255, 0.18),
+          rgba(255, 255, 255, 0.085) 45%,
+          rgba(255, 255, 255, 0.11)
+        );
+      }
+      * {
+        box-sizing: border-box;
+      }
+      html,
+      body {
+        margin: 0;
+        padding: 0;
+        height: 100%;
+        font-family:
+          -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        color: var(--text);
+        background: #0a1a10;
+      }
+      a {
+        color: inherit;
+        text-decoration: none;
+      }
+      button {
+        font: inherit;
+        cursor: pointer;
+        border: 0;
+        background: transparent;
+        color: inherit;
+      }
+
+      /* ===== WELCOME SPLASH ===== */
+      #splash {
+        position: relative;
+        isolation: isolate;
+        overflow: hidden;
+        min-height: 100dvh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 30px 20px;
+        background:
+          radial-gradient(circle at 75% 18%, rgba(113, 166, 77, 0.11), transparent 38%),
+          radial-gradient(circle at 17% 78%, rgba(81, 145, 67, 0.1), transparent 43%),
+          linear-gradient(155deg, #183b1c 0%, #214622 52%, #173a1c 100%);
+        color: #fff;
+      }
+      #splash::before,
+      #splash::after {
+        content: "";
+        position: absolute;
+        z-index: -1;
+        pointer-events: none;
+        border-radius: 50%;
+        filter: blur(70px);
+      }
+      #splash::before {
+        width: min(52vw, 600px);
+        height: min(52vw, 600px);
+        top: -23%;
+        right: -8%;
+        background: rgba(156, 202, 109, 0.07);
+      }
+      #splash::after {
+        width: min(58vw, 660px);
+        height: min(58vw, 660px);
+        bottom: -38%;
+        left: -12%;
+        background: rgba(71, 136, 66, 0.11);
+      }
+      .splash-wrap {
+        position: relative;
+        width: min(100%, 510px);
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        padding: 44px 44px 29px;
+        border: 1px solid rgba(255, 255, 255, 0.14);
+        border-radius: 32px;
+        background: linear-gradient(
+          155deg,
+          rgba(255, 255, 255, 0.12),
+          rgba(255, 255, 255, 0.035) 60%
+        );
+        box-shadow:
+          0 24px 80px rgba(0, 12, 8, 0.28),
+          inset 0 1px 0 rgba(255, 255, 255, 0.13);
+        backdrop-filter: blur(18px);
+        -webkit-backdrop-filter: blur(18px);
+      }
+      .splash-wrap::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        border-radius: inherit;
+        pointer-events: none;
+        background: radial-gradient(circle at 50% 0, rgba(224, 255, 214, 0.09), transparent 54%);
+      }
+      .splash-wrap > * {
+        position: relative;
+      }
+      .logo-tile {
+        width: 88px;
+        height: 88px;
+        border-radius: 23px;
+        display: grid;
+        place-items: center;
+        background: linear-gradient(145deg, rgba(255, 255, 255, 0.16), rgba(255, 255, 255, 0.07));
+        border: 1px solid rgba(255, 255, 255, 0.19);
+        box-shadow:
+          0 14px 32px rgba(0, 20, 10, 0.24),
+          inset 0 1px 0 rgba(255, 255, 255, 0.2),
+          inset 0 -10px 22px rgba(190, 242, 100, 0.035);
+        backdrop-filter: blur(12px);
+        -webkit-backdrop-filter: blur(12px);
+        animation: splash-rise 0.55s ease both;
+      }
+      .logo-tile img {
+        display: block;
+        width: 50px;
+        height: 50px;
+        object-fit: contain;
+      }
+      .brand {
+        margin-top: 25px;
+        color: #fff;
+        font-size: clamp(2.25rem, 6vw, 3rem);
+        line-height: 1.12;
+        font-weight: 850;
+        letter-spacing: -0.055em;
+        animation: splash-rise 0.6s 0.08s ease both;
+      }
+      .brand em {
+        font-style: normal;
+        color: #9ee82f;
+      }
+      .tag {
+        margin-top: 14px;
+        max-width: 370px;
+        color: rgba(255, 255, 255, 0.78);
+        font-size: 14px;
+        font-weight: 400;
+        line-height: 1.65;
+        animation: splash-rise 0.6s 0.15s ease both;
+      }
+      .chips {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+        margin-top: 27px;
+        width: min(100%, 390px);
+      }
+      .chip {
+        width: 120px;
+        min-height: 39px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 7px;
+        padding: 7px 10px;
+        border: 1px solid rgba(255, 255, 255, 0.18);
+        border-radius: 999px;
+        background: rgba(255, 255, 255, 0.085);
+        box-shadow:
+          0 5px 15px rgba(0, 16, 8, 0.11),
+          inset 0 1px 0 rgba(255, 255, 255, 0.08);
+        backdrop-filter: blur(10px);
+        -webkit-backdrop-filter: blur(10px);
+        color: rgba(255, 255, 255, 0.9);
+        font-size: 12px;
+        font-weight: 600;
+        white-space: nowrap;
+        animation: splash-rise 0.55s ease both;
+      }
+      .chip:nth-child(1) {
+        animation-delay: 0.2s;
+      }
+      .chip:nth-child(2) {
+        animation-delay: 0.25s;
+      }
+      .chip:nth-child(3) {
+        animation-delay: 0.3s;
+      }
+      .chip:nth-child(4) {
+        animation-delay: 0.35s;
+      }
+      .chip:nth-child(5) {
+        animation-delay: 0.4s;
+      }
+      .chip:hover {
+        background: rgba(255, 255, 255, 0.13);
+        border-color: rgba(255, 255, 255, 0.26);
+      }
+      .chip svg {
+        width: 15px;
+        height: 15px;
+        flex: none;
+        stroke: #c3f58c;
+        stroke-width: 1.8;
+        fill: none;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+      }
+      .splash-actions {
+        width: 100%;
+        margin-top: 33px;
+        display: flex;
+        flex-direction: column;
+        animation: splash-rise 0.6s 0.42s ease both;
+      }
+      #splash .btn-primary {
+        height: 56px;
+        border-radius: 999px;
+        background: #9ee82f;
+        color: #0b291b;
+        font-weight: 800;
+        box-shadow:
+          0 10px 28px rgba(158, 232, 47, 0.24),
+          0 0 34px rgba(158, 232, 47, 0.09);
+        transition:
+          transform 0.2s ease,
+          box-shadow 0.2s ease,
+          background 0.2s ease;
+      }
+      #splash .btn-primary:hover {
+        transform: scale(1.025);
+        background: #9ee82f;
+        box-shadow: 0 13px 34px rgba(158, 232, 47, 0.34);
+      }
+      #splash .btn-primary:active {
+        transform: scale(0.97);
+      }
+      #splash .btn-primary:focus-visible {
+        outline: 3px solid #fff;
+        outline-offset: 4px;
+      }
+      .splash-footer {
+        margin: 27px 0 0;
+        color: rgba(255, 255, 255, 0.48);
+        font-size: 11px;
+        letter-spacing: 0.02em;
+      }
+      @keyframes splash-rise {
+        from {
+          opacity: 0;
+          transform: translateY(10px) scale(0.985);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0) scale(1);
+        }
+      }
+      .btn {
+        height: 56px;
+        border-radius: 16px;
+        font-weight: 800;
+        font-size: 15.5px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        transition:
+          transform 0.08s ease,
+          filter 0.15s ease,
+          background 0.15s ease;
+      }
+      .btn:active {
+        transform: scale(0.985);
+      }
+      .btn-primary {
+        background: var(--lime);
+        color: #0d1f14;
+        box-shadow: 0 10px 30px rgba(163, 230, 53, 0.25);
+      }
+      .btn-primary:hover {
+        filter: brightness(1.03);
+      }
+      .btn-ghost {
+        background: transparent;
+        color: #fff;
+        border: 1px solid rgba(255, 255, 255, 0.18);
+      }
+      .btn-ghost:hover {
+        background: rgba(255, 255, 255, 0.05);
+      }
+
+      /* ===== LOGIN (light) ===== */
+      #login {
+        display: none;
+        min-height: 100dvh;
+        background: #fff;
+      }
+      .login-wrap {
+        width: 100%;
+        max-width: 420px;
+        margin: 0 auto;
+        padding: 22px 22px 40px;
+      }
+      .top-bar {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+      }
+      .icon-btn {
+        width: 38px;
+        height: 38px;
+        border-radius: 10px;
+        border: 1px solid var(--line);
+        background: #fff;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 16px;
+      }
+      .icon-btn:hover {
+        background: #f8fafc;
+      }
+      .skip {
+        color: var(--g600);
+        font-weight: 700;
+        font-size: 14px;
+        padding: 6px 8px;
+      }
+      .hi {
+        margin-top: 22px;
+        font-size: 30px;
+        font-weight: 900;
+        letter-spacing: -0.4px;
+        color: var(--text);
+      }
+      .sub {
+        margin-top: 6px;
+        color: var(--text-3);
+        font-size: 14px;
+      }
+      .label {
+        margin-top: 22px;
+        font-size: 12px;
+        font-weight: 800;
+        letter-spacing: 0.06em;
+        color: var(--text-2);
+        text-transform: uppercase;
+      }
+      .role-toggle {
+        margin-top: 10px;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 8px;
+        background: #f1f5f9;
+        padding: 6px;
+        border-radius: 14px;
+      }
+      .role-opt {
+        height: 46px;
+        border-radius: 10px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        font-weight: 800;
+        font-size: 14px;
+        color: var(--text-3);
+      }
+      .role-opt.on {
+        background: var(--g800);
+        color: #fff;
+        box-shadow: 0 4px 14px rgba(20, 53, 31, 0.25);
+      }
+
+      .field {
+        margin-top: 14px;
+      }
+      .field-head {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+      }
+      .link {
+        color: var(--g600);
+        font-weight: 700;
+        font-size: 13px;
+      }
+      .link:hover {
+        text-decoration: underline;
+      }
+      .input {
+        margin-top: 8px;
+        width: 100%;
+        height: 52px;
+        border-radius: 12px;
+        background: #f1f5f9;
+        border: 1px solid transparent;
+        padding: 0 16px;
+        font-size: 15px;
+        color: var(--text);
+        transition:
+          border-color 0.15s ease,
+          background 0.15s ease;
+      }
+      .input::placeholder {
+        color: #94a3b8;
+      }
+      .input:focus {
+        outline: 0;
+        background: #fff;
+        border-color: var(--g500);
+        box-shadow: 0 0 0 4px rgba(63, 166, 104, 0.15);
+      }
+      .password-wrap {
+        position: relative;
+        margin-top: 8px;
+      }
+      .password-wrap .input {
+        margin-top: 0;
+        padding-right: 78px;
+      }
+      .password-toggle {
+        position: absolute;
+        right: 10px;
+        top: 50%;
+        transform: translateY(-50%);
+        padding: 8px 10px;
+        border-radius: 8px;
+        color: var(--g700);
+        font-size: 13px;
+        font-weight: 800;
+      }
+      .password-toggle:hover,
+      .password-toggle:focus-visible {
+        background: #e9f5eb;
+        outline: 0;
+      }
+
+      .signin {
+        margin-top: 22px;
+        width: 100%;
+        height: 56px;
+        border-radius: 14px;
+        background: var(--g800);
+        color: #fff;
+        font-weight: 800;
+        font-size: 16px;
+        box-shadow: 0 10px 24px rgba(20, 53, 31, 0.25);
+      }
+      .signin:hover {
+        background: var(--g700);
+      }
+
+      .divider {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        margin: 20px 0 16px;
+        color: var(--text-4);
+        font-size: 12px;
+      }
+      .divider::before,
+      .divider::after {
+        content: "";
+        flex: 1;
+        height: 1px;
+        background: var(--line);
+      }
+
+      .google {
+        width: 100%;
+        height: 54px;
+        border-radius: 14px;
+        background: #fff;
+        border: 1px solid var(--line);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+        font-weight: 800;
+        color: var(--text);
+      }
+      .google:hover {
+        background: #f8fafc;
+      }
+      .g-ico {
+        width: 20px;
+        height: 20px;
+      }
+
+      .foot {
+        text-align: center;
+        margin-top: 16px;
+        font-size: 13.5px;
+        color: var(--text-3);
+      }
+      .foot a {
+        color: var(--g700);
+        font-weight: 800;
+      }
+      .foot a:hover {
+        text-decoration: underline;
+      }
+
+      .err {
+        display: none;
+        margin-top: 10px;
+        padding: 10px 12px;
+        border-radius: 10px;
+        background: #fee2e2;
+        color: #b91c1c;
+        font-size: 13px;
+        font-weight: 700;
+      }
+      .err.show {
+        display: block;
+      }
+
+      /* Forest glass authentication surfaces. */
+      #login {
+        position: relative;
+        isolation: isolate;
+        overflow-x: hidden;
+        padding: 20px 18px 36px;
+        color: #fff;
+        background: var(--auth-forest);
+      }
+      #login::before,
+      #login::after {
+        content: "";
+        position: absolute;
+        z-index: -1;
+        pointer-events: none;
+        border-radius: 50%;
+        filter: blur(76px);
+      }
+      #login::before {
+        width: min(46vw, 540px);
+        height: min(46vw, 540px);
+        top: -24%;
+        right: -8%;
+        background: transparent;
+      }
+      #login::after {
+        width: min(50vw, 600px);
+        height: min(50vw, 600px);
+        bottom: -33%;
+        left: -12%;
+        background: transparent;
+      }
+      #login .login-wrap {
+        position: relative;
+        width: min(100%, 470px);
+        max-width: 470px;
+        margin: clamp(18px, calc((100dvh - 690px) / 2), 94px) auto 0;
+        padding: 31px 34px 30px;
+        border: 1px solid rgba(255, 255, 255, 0.19);
+        border-radius: 29px;
+        background: var(--auth-panel);
+        box-shadow:
+          0 28px 75px rgba(0, 17, 11, 0.34),
+          0 0 0 1px rgba(226, 255, 233, 0.035),
+          inset 0 1px 0 rgba(255, 255, 255, 0.23);
+        backdrop-filter: blur(22px);
+        -webkit-backdrop-filter: blur(22px);
+        animation: login-enter 0.48s ease both;
+      }
+      #login .login-wrap::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        border-radius: inherit;
+        pointer-events: none;
+        background: radial-gradient(circle at 10% 2%, rgba(255, 255, 255, 0.12), transparent 34%);
+      }
+      #login .login-wrap > * {
+        position: relative;
+      }
+      #login .top-bar {
+        justify-content: flex-start;
+      }
+      #login .icon-btn {
+        width: 42px;
+        height: 42px;
+        border-radius: 13px;
+        background: rgba(255, 255, 255, 0.1);
+        border-color: rgba(255, 255, 255, 0.22);
+        color: #fff;
+        box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.15);
+        backdrop-filter: blur(9px);
+      }
+      #login .icon-btn:hover {
+        background: rgba(255, 255, 255, 0.18);
+      }
+      #login .hi {
+        margin-top: 27px;
+        color: #fff;
+        font-size: clamp(2rem, 5vw, 2.35rem);
+        letter-spacing: -0.045em;
+        line-height: 1.15;
+        text-shadow: 0 2px 14px rgba(255, 255, 255, 0.07);
+      }
+      #login .sub {
+        margin-top: 8px;
+        color: rgba(255, 255, 255, 0.76);
+        font-size: 14px;
+        line-height: 1.5;
+      }
+      #login .field {
+        margin-top: 19px;
+      }
+      #login .label {
+        display: block;
+        margin-top: 0;
+        color: rgba(255, 255, 255, 0.91);
+        font-size: 11px;
+        letter-spacing: 0.095em;
+      }
+      #login .link {
+        color: #dcf6c4;
+        font-size: 12px;
+      }
+      #login .link:hover {
+        color: #fff;
+      }
+      #login .input {
+        height: 53px;
+        margin-top: 9px;
+        border: 1px solid rgba(255, 255, 255, 0.19);
+        border-radius: 13px;
+        background: rgba(255, 255, 255, 0.1);
+        box-shadow:
+          inset 0 1px 2px rgba(255, 255, 255, 0.09),
+          0 6px 20px rgba(0, 21, 11, 0.06);
+        backdrop-filter: blur(8px);
+        color: #fff;
+        transition:
+          border-color 0.2s,
+          background 0.2s,
+          box-shadow 0.2s;
+      }
+      #login .input::placeholder {
+        color: rgba(255, 255, 255, 0.55);
+      }
+      #login .input:focus {
+        background: rgba(255, 255, 255, 0.16);
+        border-color: #b9ed8e;
+        box-shadow:
+          0 0 0 3px rgba(169, 238, 112, 0.22),
+          inset 0 1px 0 rgba(255, 255, 255, 0.13);
+        outline: 0;
+      }
+      #login .password-wrap {
+        margin-top: 9px;
+      }
+      #login .password-wrap .input {
+        margin-top: 0;
+      }
+      #login .password-toggle {
+        color: #e6facf;
+        border-radius: 8px;
+      }
+      #login .password-toggle:hover,
+      #login .password-toggle:focus-visible {
+        background: rgba(255, 255, 255, 0.14);
+        outline: 2px solid #c9f4aa;
+        outline-offset: 1px;
+      }
+      #login .signin {
+        margin-top: 23px;
+        height: 54px;
+        border-radius: 13px;
+        background: linear-gradient(135deg, #b9ed7b, #9ee82f);
+        color: #14301a;
+        box-shadow:
+          0 11px 25px rgba(120, 205, 62, 0.25),
+          inset 0 1px 0 rgba(255, 255, 255, 0.43);
+        transition:
+          transform 0.2s,
+          box-shadow 0.2s,
+          filter 0.2s;
+      }
+      #login .signin:hover:not(:disabled) {
+        transform: scale(1.01);
+        filter: brightness(1.03);
+        box-shadow: 0 14px 29px rgba(120, 205, 62, 0.32);
+      }
+      #login .signin:active:not(:disabled) {
+        transform: scale(0.99);
+      }
+      #login .signin:disabled {
+        opacity: 0.72;
+        cursor: wait;
+        transform: none;
+      }
+      #login .signin-spinner {
+        display: none;
+        width: 17px;
+        height: 17px;
+        margin-right: 9px;
+        border: 2px solid rgba(20, 48, 26, 0.25);
+        border-top-color: #14301a;
+        border-radius: 50%;
+        vertical-align: -3px;
+        animation: login-spin 0.7s linear infinite;
+      }
+      #login .signin.is-loading .signin-spinner {
+        display: inline-block;
+      }
+      #login .divider {
+        margin: 20px 0 16px;
+        color: rgba(255, 255, 255, 0.67);
+      }
+      #login .divider::before,
+      #login .divider::after {
+        background: rgba(255, 255, 255, 0.2);
+      }
+      #login .google {
+        height: 53px;
+        border-radius: 13px;
+        border-color: rgba(255, 255, 255, 0.75);
+        background: rgba(255, 255, 255, 0.92);
+        color: #203629;
+        box-shadow: 0 8px 20px rgba(0, 22, 12, 0.11);
+        transition:
+          transform 0.2s,
+          background 0.2s,
+          box-shadow 0.2s;
+      }
+      #login .google:hover {
+        transform: translateY(-1px);
+        background: #fff;
+        box-shadow: 0 11px 25px rgba(0, 22, 12, 0.18);
+      }
+      #login .foot {
+        margin-top: 22px;
+        padding: 12px;
+        border: 1px solid rgba(255, 255, 255, 0.15);
+        border-radius: 999px;
+        background: rgba(255, 255, 255, 0.065);
+        color: rgba(255, 255, 255, 0.78);
+        font-size: 12.5px;
+      }
+      #login .foot a {
+        color: #c3f28e;
+      }
+      #login .foot a:hover {
+        color: #fff;
+      }
+      #login .err {
+        border: 1px solid rgba(255, 180, 184, 0.28);
+        background: rgba(127, 29, 29, 0.28);
+        color: #ffe4e6;
+        line-height: 1.45;
+      }
+      #login :is(button, a):focus-visible {
+        outline: 3px solid #c7f599;
+        outline-offset: 3px;
+      }
+      @keyframes login-enter {
+        from {
+          opacity: 0;
+          transform: translateY(10px) scale(0.99);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0) scale(1);
+        }
+      }
+      @keyframes login-spin {
+        to {
+          transform: rotate(360deg);
+        }
+      }
+      @media (max-width: 600px) {
+        #login {
+          padding: 14px 14px 26px;
+        }
+        #login .login-wrap {
+          margin: 16px auto 0;
+          padding: 24px 22px;
+          border-radius: 24px;
+        }
+        #login .hi {
+          margin-top: 23px;
+        }
+        #login .foot {
+          line-height: 1.55;
+        }
+      }
+      @media (max-height: 660px) {
+        #login .login-wrap {
+          margin-top: 0;
+          padding-top: 21px;
+          padding-bottom: 22px;
+        }
+        #login .hi {
+          margin-top: 19px;
+        }
+        #login .field {
+          margin-top: 14px;
+        }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        #login .login-wrap,
+        #login .signin-spinner {
+          animation: none;
+        }
+        #login .signin,
+        #login .google,
+        #login .input {
+          transition: none;
+        }
+      }
+
+      #terms {
+        display: none;
+        min-height: 100dvh;
+        padding: clamp(14px, 3vw, 32px) 14px 30px;
+        color: #fff;
+        background:
+          radial-gradient(circle at 85% 8%, rgba(158, 232, 47, 0.09), transparent 38%),
+          var(--auth-forest);
+      }
+      .terms-wrap {
+        position: relative;
+        isolation: isolate;
+        overflow: hidden;
+        width: 100%;
+        max-width: 620px;
+        margin: 0 auto;
+        padding: clamp(22px, 4vw, 34px);
+        border: 1px solid rgba(255, 255, 255, 0.19);
+        border-radius: 26px;
+        background: var(--auth-panel);
+        box-shadow:
+          0 28px 75px rgba(0, 17, 11, 0.34),
+          inset 0 1px 0 rgba(255, 255, 255, 0.23);
+        backdrop-filter: blur(22px);
+        -webkit-backdrop-filter: blur(22px);
+      }
+      .terms-wrap::before {
+        content: "";
+        position: absolute;
+        z-index: -1;
+        top: -130px;
+        left: -20px;
+        width: 300px;
+        height: 190px;
+        border-radius: 170px;
+        background: rgba(255, 255, 255, 0.12);
+        pointer-events: none;
+      }
+      .terms-wrap .icon-btn {
+        width: 42px;
+        height: 42px;
+        border-radius: 12px;
+        border: 1px solid rgba(255, 255, 255, 0.22);
+        background: rgba(255, 255, 255, 0.065);
+        color: #c3f58c;
+      }
+      .terms-wrap h1 {
+        font-size: clamp(27px, 4vw, 32px);
+        font-weight: 900;
+        line-height: 1.2;
+        margin: 25px 0 8px;
+      }
+      .terms-wrap h2 {
+        font-size: 15px;
+        color: #c3f58c;
+        margin: 20px 0 7px;
+      }
+      .terms-wrap p,
+      .terms-wrap li {
+        font-size: 14px;
+        line-height: 1.55;
+        color: rgba(255, 255, 255, 0.85);
+      }
+      .terms-wrap ul {
+        padding-left: 20px;
+        margin: 8px 0;
+      }
+      .terms-wrap a {
+        color: #c3f58c;
+        text-decoration: underline;
+      }
+      .terms-wrap .terms-subtitle {
+        font-size: 13px;
+        color: rgba(255, 255, 255, 0.76);
+        margin-top: 0;
+      }
+      .terms-wrap .terms-links {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 6px;
+        align-items: center;
+        margin-top: 20px;
+        font-size: 13px;
+        font-weight: 700;
+      }
+      .terms-wrap .terms-next {
+        font-size: 12px;
+        color: rgba(255, 255, 255, 0.76);
+        text-align: center;
+        margin: 10px 0 0;
+      }
+      .terms-agree {
+        display: flex;
+        align-items: flex-start;
+        gap: 10px;
+        margin: 24px 0 0;
+        padding: 14px;
+        border: 1px solid var(--line);
+        border-radius: 12px;
+        font-size: 14px;
+        line-height: 1.5;
+      }
+      .terms-agree input {
+        width: 19px;
+        height: 19px;
+        flex-shrink: 0;
+        accent-color: var(--g700);
+        margin: 1px 0 0;
+      }
+      :is(#terms, #invited-setup) .terms-agree {
+        border-color: rgba(255, 255, 255, 0.19);
+        background: rgba(255, 255, 255, 0.065);
+        color: rgba(255, 255, 255, 0.85);
+      }
+      :is(#terms, #invited-setup) .terms-agree input {
+        accent-color: #9ee82f;
+      }
+      #terms .terms-continue {
+        width: 100%;
+        min-height: 56px;
+        margin-top: 20px;
+        border: 1px solid rgba(255, 255, 255, 0.35);
+        border-radius: 14px;
+        color: #14301a;
+        font-weight: 900;
+        background: linear-gradient(135deg, #b9ed7b, #9ee82f);
+        box-shadow:
+          0 8px 24px rgba(158, 232, 47, 0.18),
+          inset 0 1px 0 rgba(255, 255, 255, 0.55);
+      }
+      #terms .terms-continue:hover:not(:disabled) {
+        filter: brightness(1.06);
+      }
+      #terms :is(button, a, input):focus-visible {
+        outline: 3px solid #c3f58c;
+        outline-offset: 4px;
+      }
+      #terms .terms-continue:disabled {
+        opacity: 0.5;
+        cursor: not-allowed;
+        box-shadow: none;
+      }
+      #complete-profile {
+        display: none;
+        min-height: 100dvh;
+        background: #fff;
+      }
+      #disabled-account {
+        display: none;
+        min-height: 100dvh;
+        background: #fff;
+      }
+      #forgot-password,
+      #reset-password {
+        display: none;
+        position: relative;
+        isolation: isolate;
+        overflow: hidden;
+        min-height: 100dvh;
+        padding: 20px 18px 36px;
+        color: #fff;
+        background: var(--auth-forest);
+      }
+      #forgot-password::before,
+      #forgot-password::after,
+      #reset-password::before,
+      #reset-password::after {
+        content: "";
+        position: absolute;
+        z-index: -1;
+        pointer-events: none;
+        border-radius: 50%;
+        filter: blur(76px);
+      }
+      #forgot-password::before,
+      #reset-password::before {
+        width: min(46vw, 540px);
+        height: min(46vw, 540px);
+        top: -24%;
+        right: -8%;
+        background: transparent;
+      }
+      #forgot-password::after,
+      #reset-password::after {
+        width: min(50vw, 600px);
+        height: min(50vw, 600px);
+        bottom: -33%;
+        left: -12%;
+        background: transparent;
+      }
+      #forgot-password .login-wrap,
+      #reset-password .login-wrap {
+        position: relative;
+        width: min(100%, 470px);
+        max-width: 470px;
+        margin: clamp(18px, calc((100dvh - 570px) / 2), 110px) auto 0;
+        padding: 31px 34px 30px;
+        border: 1px solid rgba(255, 255, 255, 0.19);
+        border-radius: 29px;
+        background: var(--auth-panel);
+        box-shadow:
+          0 28px 75px rgba(0, 17, 11, 0.34),
+          0 0 0 1px rgba(226, 255, 233, 0.035),
+          inset 0 1px 0 rgba(255, 255, 255, 0.23);
+        backdrop-filter: blur(22px);
+        -webkit-backdrop-filter: blur(22px);
+        animation: login-enter 0.48s ease both;
+      }
+      #forgot-password .login-wrap::before,
+      #reset-password .login-wrap::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        border-radius: inherit;
+        pointer-events: none;
+        background: radial-gradient(circle at 10% 2%, rgba(255, 255, 255, 0.12), transparent 34%);
+      }
+      #forgot-password .login-wrap > *,
+      #reset-password .login-wrap > * {
+        position: relative;
+      }
+      #forgot-password .icon-btn,
+      #reset-password .icon-btn {
+        width: 42px;
+        height: 42px;
+        border-radius: 13px;
+        background: rgba(255, 255, 255, 0.1);
+        border-color: rgba(255, 255, 255, 0.22);
+        color: #fff;
+        box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.15);
+        backdrop-filter: blur(9px);
+      }
+      #forgot-password .icon-btn:hover,
+      #reset-password .icon-btn:hover {
+        background: rgba(255, 255, 255, 0.18);
+      }
+      #forgot-password .hi,
+      #reset-password .hi {
+        margin-top: 27px;
+        color: #fff;
+        font-size: clamp(2rem, 5vw, 2.35rem);
+        letter-spacing: -0.045em;
+        line-height: 1.15;
+        text-shadow: 0 2px 14px rgba(255, 255, 255, 0.07);
+      }
+      #forgot-password .sub,
+      #reset-password .sub {
+        margin-top: 8px;
+        color: rgba(255, 255, 255, 0.76);
+        font-size: 14px;
+        line-height: 1.5;
+      }
+      #forgot-password .field,
+      #reset-password .field {
+        margin-top: 19px;
+      }
+      #forgot-password .label,
+      #reset-password .label {
+        display: block;
+        margin-top: 0;
+        color: rgba(255, 255, 255, 0.91);
+        font-size: 11px;
+        letter-spacing: 0.095em;
+      }
+      #forgot-password .input,
+      #reset-password .input {
+        height: 53px;
+        margin-top: 9px;
+        border: 1px solid rgba(255, 255, 255, 0.19);
+        border-radius: 13px;
+        background: rgba(255, 255, 255, 0.1);
+        box-shadow:
+          inset 0 1px 2px rgba(255, 255, 255, 0.09),
+          0 6px 20px rgba(0, 21, 11, 0.06);
+        backdrop-filter: blur(8px);
+        color: #fff;
+        transition:
+          border-color 0.2s,
+          background 0.2s,
+          box-shadow 0.2s;
+      }
+      #forgot-password .input::placeholder,
+      #reset-password .input::placeholder {
+        color: rgba(255, 255, 255, 0.55);
+      }
+      #forgot-password .input:focus,
+      #reset-password .input:focus {
+        background: rgba(255, 255, 255, 0.16);
+        border-color: #b9ed8e;
+        box-shadow:
+          0 0 0 3px rgba(169, 238, 112, 0.22),
+          inset 0 1px 0 rgba(255, 255, 255, 0.13);
+        outline: 0;
+      }
+      #forgot-password .password-wrap,
+      #reset-password .password-wrap {
+        margin-top: 9px;
+      }
+      #forgot-password .password-wrap .input,
+      #reset-password .password-wrap .input {
+        margin-top: 0;
+      }
+      #forgot-password .password-toggle,
+      #reset-password .password-toggle {
+        color: #e6facf;
+        border-radius: 8px;
+      }
+      #forgot-password .password-toggle:hover,
+      #forgot-password .password-toggle:focus-visible,
+      #reset-password .password-toggle:hover,
+      #reset-password .password-toggle:focus-visible {
+        background: rgba(255, 255, 255, 0.14);
+        outline: 2px solid #c9f4aa;
+        outline-offset: 1px;
+      }
+      #forgot-password .signin,
+      #reset-password .signin {
+        margin-top: 23px;
+        height: 54px;
+        border-radius: 13px;
+        background: linear-gradient(135deg, #b9ed7b, #9ee82f);
+        color: #14301a;
+        box-shadow:
+          0 11px 25px rgba(120, 205, 62, 0.25),
+          inset 0 1px 0 rgba(255, 255, 255, 0.43);
+        transition:
+          transform 0.2s,
+          box-shadow 0.2s,
+          filter 0.2s;
+      }
+      #forgot-password .signin:hover:not(:disabled),
+      #reset-password .signin:hover:not(:disabled) {
+        transform: scale(1.01);
+        filter: brightness(1.03);
+      }
+      #forgot-password .signin:active:not(:disabled),
+      #reset-password .signin:active:not(:disabled) {
+        transform: scale(0.99);
+      }
+      #forgot-password .err,
+      #reset-password .err {
+        border: 1px solid rgba(255, 180, 184, 0.28);
+        background: rgba(127, 29, 29, 0.28);
+        color: #ffe4e6;
+        line-height: 1.45;
+      }
+      #forgot-password .foot,
+      #reset-password .foot {
+        margin-top: 22px;
+        padding: 12px;
+        border: 1px solid rgba(255, 255, 255, 0.15);
+        border-radius: 999px;
+        background: rgba(255, 255, 255, 0.065);
+        color: rgba(255, 255, 255, 0.78);
+      }
+      #forgot-password .link,
+      #reset-password .link {
+        color: #dcf6c4;
+        font-size: 12px;
+      }
+      #forgot-password .link:hover,
+      #reset-password .link:hover {
+        color: #fff;
+      }
+      #forgot-password :is(button, a):focus-visible,
+      #reset-password :is(button, a):focus-visible {
+        outline: 3px solid #c7f599;
+        outline-offset: 3px;
+      }
+      #register {
+        position: relative;
+        isolation: isolate;
+        overflow-x: hidden;
+        min-height: 100dvh;
+        padding: 20px 18px 36px;
+        color: #fff;
+        background: var(--auth-forest);
+      }
+      #register .login-wrap {
+        position: relative;
+        width: min(100%, 520px);
+        max-width: 520px;
+        margin: 18px auto 0;
+        padding: 31px 34px 30px;
+        border: 1px solid rgba(255, 255, 255, 0.19);
+        border-radius: 29px;
+        background: var(--auth-panel);
+        box-shadow:
+          0 28px 75px rgba(0, 17, 11, 0.34),
+          0 0 0 1px rgba(226, 255, 233, 0.035),
+          inset 0 1px 0 rgba(255, 255, 255, 0.23);
+        backdrop-filter: blur(22px);
+        -webkit-backdrop-filter: blur(22px);
+        animation: login-enter 0.48s ease both;
+      }
+      #register .login-wrap::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        border-radius: inherit;
+        pointer-events: none;
+        background: radial-gradient(circle at 10% 2%, rgba(255, 255, 255, 0.12), transparent 34%);
+      }
+      #register .login-wrap > * {
+        position: relative;
+      }
+      #register .top-bar {
+        justify-content: flex-start;
+      }
+      #register .icon-btn {
+        width: 42px;
+        height: 42px;
+        border-radius: 13px;
+        background: rgba(255, 255, 255, 0.1);
+        border-color: rgba(255, 255, 255, 0.22);
+        color: #fff;
+        box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.15);
+        backdrop-filter: blur(9px);
+      }
+      #register .icon-btn:hover {
+        background: rgba(255, 255, 255, 0.18);
+      }
+      #register .hi {
+        margin-top: 27px;
+        color: #fff;
+        font-size: clamp(2rem, 5vw, 2.35rem);
+        letter-spacing: -0.045em;
+        line-height: 1.15;
+        text-shadow: 0 2px 14px rgba(255, 255, 255, 0.07);
+      }
+      #register .sub {
+        margin-top: 8px;
+        color: rgba(255, 255, 255, 0.76);
+        font-size: 14px;
+        line-height: 1.55;
+      }
+      #register .field {
+        margin-top: 19px;
+      }
+      #register .label {
+        display: block;
+        margin-top: 0 !important;
+        color: rgba(255, 255, 255, 0.91);
+        font-size: 11px;
+        letter-spacing: 0.095em;
+      }
+      #register .input {
+        height: 53px;
+        margin-top: 9px;
+        border: 1px solid rgba(255, 255, 255, 0.19);
+        border-radius: 13px;
+        background: rgba(255, 255, 255, 0.1);
+        box-shadow:
+          inset 0 1px 2px rgba(255, 255, 255, 0.09),
+          0 6px 20px rgba(0, 21, 11, 0.06);
+        backdrop-filter: blur(8px);
+        color: #fff;
+        transition:
+          border-color 0.2s,
+          background 0.2s,
+          box-shadow 0.2s;
+      }
+      #register select.input {
+        color-scheme: dark;
+      }
+      #register select.input option {
+        background: #164523;
+        color: #fff;
+      }
+      #register .input::placeholder {
+        color: rgba(255, 255, 255, 0.55);
+      }
+      #register .input:focus {
+        background: rgba(255, 255, 255, 0.16);
+        border-color: #b9ed8e;
+        box-shadow:
+          0 0 0 3px rgba(169, 238, 112, 0.22),
+          inset 0 1px 0 rgba(255, 255, 255, 0.13);
+        outline: 0;
+      }
+      #register .password-wrap {
+        margin-top: 9px;
+      }
+      #register .password-wrap .input {
+        margin-top: 0;
+      }
+      #register .password-toggle {
+        color: #e6facf;
+        border-radius: 8px;
+      }
+      #register .password-toggle:hover,
+      #register .password-toggle:focus-visible {
+        background: rgba(255, 255, 255, 0.14);
+        outline: 2px solid #c9f4aa;
+        outline-offset: 1px;
+      }
+      #register .signin {
+        margin-top: 23px;
+        height: 54px;
+        border-radius: 13px;
+        background: linear-gradient(135deg, #b9ed7b, #9ee82f);
+        color: #14301a;
+        box-shadow:
+          0 11px 25px rgba(120, 205, 62, 0.25),
+          inset 0 1px 0 rgba(255, 255, 255, 0.43);
+        transition:
+          transform 0.2s,
+          box-shadow 0.2s,
+          filter 0.2s;
+      }
+      #register .signin:hover:not(:disabled) {
+        transform: scale(1.01);
+        filter: brightness(1.03);
+      }
+      #register .signin:active:not(:disabled) {
+        transform: scale(0.99);
+      }
+      #register .err {
+        border: 1px solid rgba(255, 180, 184, 0.28);
+        background: rgba(127, 29, 29, 0.28);
+        color: #ffe4e6;
+        line-height: 1.45;
+      }
+      #register .foot {
+        margin-top: 22px;
+        padding: 12px;
+        border: 1px solid rgba(255, 255, 255, 0.15);
+        border-radius: 999px;
+        background: rgba(255, 255, 255, 0.065);
+        color: rgba(255, 255, 255, 0.78);
+      }
+      #register .foot a {
+        color: #c3f28e;
+      }
+      #register .foot a:hover {
+        color: #fff;
+      }
+      #register :is(button, a, input, select):focus-visible {
+        outline: 3px solid #c7f599;
+        outline-offset: 3px;
+      }
+      .signin:disabled {
+        opacity: 0.6;
+        cursor: wait;
+      }
+
+      #invited-setup .hi {
+        margin-top: 0;
+        font-size: clamp(26px, 4vw, 32px);
+      }
+      #invited-setup .input:disabled {
+        opacity: 1;
+        color: rgba(255, 255, 255, 0.76);
+        -webkit-text-fill-color: rgba(255, 255, 255, 0.76);
+        border-style: dashed;
+        background: rgba(0, 20, 10, 0.12);
+      }
+      #invited-setup .terms-next {
+        font-size: 12px;
+        line-height: 1.55;
+        color: rgba(255, 255, 255, 0.76);
+      }
+      #invited-setup .terms-links {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        font-size: 13px;
+        font-weight: 700;
+      }
+      #invited-setup .terms-links a {
+        color: #c3f58c;
+        text-decoration: underline;
+      }
+      /* Shared mobile-inspired web authentication layout. */
+      :is(#login, #forgot-password, #reset-password, #register, #invited-setup) {
+        position: relative;
+        isolation: isolate;
+        overflow-x: hidden;
+        min-height: 100dvh;
+        padding: clamp(14px, 3vw, 32px) 18px 38px;
+        color: #fff;
+        background: var(--auth-forest);
+      }
+      :is(#login, #forgot-password, #reset-password, #register, #invited-setup) .login-wrap {
+        position: relative;
+        width: min(100%, 500px);
+        max-width: 500px;
+        margin: clamp(16px, calc((100dvh - 760px) / 2), 82px) auto 0;
+        padding: 31px 34px 30px;
+        overflow: hidden;
+        border: 1px solid rgba(255, 255, 255, 0.19);
+        border-radius: 29px;
+        background: var(--auth-panel);
+        box-shadow:
+          0 28px 75px rgba(0, 17, 11, 0.34),
+          0 0 0 1px rgba(226, 255, 233, 0.035),
+          inset 0 1px 0 rgba(255, 255, 255, 0.23);
+        backdrop-filter: blur(22px);
+        -webkit-backdrop-filter: blur(22px);
+      }
+      :is(#login, #forgot-password, #reset-password, #register, #invited-setup) .login-wrap::before {
+        content: "";
+        position: absolute;
+        z-index: 0;
+        left: -5%;
+        top: -145px;
+        width: 76%;
+        height: 235px;
+        border-radius: 0 0 55% 55%;
+        pointer-events: none;
+        background: rgba(255, 255, 255, 0.105);
+      }
+      :is(#login, #forgot-password, #reset-password, #register, #invited-setup) .login-wrap::after {
+        content: "";
+        position: absolute;
+        z-index: 0;
+        top: 0;
+        right: 22px;
+        left: 22px;
+        height: 1px;
+        pointer-events: none;
+        background: rgba(255, 255, 255, 0.24);
+      }
+      :is(#login, #forgot-password, #reset-password, #register, #invited-setup) .login-wrap > * {
+        position: relative;
+        z-index: 1;
+      }
+      :is(#login, #forgot-password, #reset-password, #register, #invited-setup) .top-bar {
+        justify-content: flex-start;
+      }
+      :is(#login, #forgot-password, #reset-password, #register, #invited-setup) .icon-btn {
+        width: 42px;
+        height: 42px;
+        border-radius: 13px;
+        background: rgba(255, 255, 255, 0.1);
+        border-color: rgba(255, 255, 255, 0.22);
+        color: #fff;
+        font-size: 20px;
+        box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.15);
+        backdrop-filter: blur(9px);
+      }
+      :is(#login, #forgot-password, #reset-password, #register, #invited-setup) .icon-btn:hover {
+        background: rgba(255, 255, 255, 0.18);
+      }
+      .auth-brand-row {
+        display: flex;
+        align-items: center;
+        gap: 11px;
+        margin-top: 22px;
+      }
+      .auth-brand-tile {
+        width: 48px;
+        height: 48px;
+        display: grid;
+        place-items: center;
+        flex: 0 0 48px;
+        border: 1px solid rgba(255, 255, 255, 0.19);
+        border-radius: 14px;
+        background: linear-gradient(145deg, rgba(255, 255, 255, 0.18), rgba(255, 255, 255, 0.075));
+        box-shadow:
+          0 12px 28px rgba(0, 20, 10, 0.18),
+          inset 0 1px 0 rgba(255, 255, 255, 0.17);
+      }
+      .auth-brand-tile img {
+        display: block;
+        width: 37px;
+        height: 37px;
+        object-fit: contain;
+      }
+      .auth-brand-name {
+        color: #fff;
+        font-size: 22px;
+        font-weight: 900;
+        letter-spacing: -0.035em;
+      }
+      .auth-brand-name span {
+        color: #9ee82f;
+      }
+      :is(#login, #forgot-password, #reset-password, #register, #invited-setup) .hi {
+        margin-top: 24px;
+        color: #fff;
+        font-size: clamp(2rem, 5vw, 2.45rem);
+        font-weight: 900;
+        letter-spacing: -0.045em;
+        line-height: 1.12;
+        text-shadow: 0 2px 14px rgba(255, 255, 255, 0.07);
+      }
+      :is(#login, #forgot-password, #reset-password, #register, #invited-setup) .sub {
+        max-width: 44ch;
+        margin-top: 8px;
+        color: rgba(255, 255, 255, 0.76);
+        font-size: 14px;
+        line-height: 1.58;
+      }
+      :is(#login, #forgot-password, #reset-password, #register, #invited-setup) .field {
+        margin-top: 20px;
+      }
+      :is(#login, #forgot-password, #reset-password, #register, #invited-setup) .label {
+        display: block;
+        margin-top: 0 !important;
+        color: rgba(255, 255, 255, 0.92);
+        font-size: 11px;
+        font-weight: 900;
+        letter-spacing: 0.105em;
+        text-transform: uppercase;
+      }
+      :is(#login, #forgot-password, #reset-password, #register, #invited-setup) .input {
+        width: 100%;
+        height: 53px;
+        margin-top: 9px;
+        padding: 0 16px;
+        border: 1px solid rgba(255, 255, 255, 0.19);
+        border-radius: 13px;
+        background: rgba(255, 255, 255, 0.1);
+        color: #fff;
+        font-size: 15px;
+        box-shadow:
+          inset 0 1px 2px rgba(255, 255, 255, 0.09),
+          0 6px 20px rgba(0, 21, 11, 0.06);
+        backdrop-filter: blur(8px);
+        transition:
+          border-color 0.2s,
+          background 0.2s,
+          box-shadow 0.2s;
+      }
+      :is(#login, #forgot-password, #reset-password, #register, #invited-setup) .input::placeholder {
+        color: rgba(255, 255, 255, 0.55);
+      }
+      :is(#login, #forgot-password, #reset-password, #register, #invited-setup) .input:focus {
+        outline: 0;
+        background: rgba(255, 255, 255, 0.16);
+        border-color: #b9ed8e;
+        box-shadow:
+          0 0 0 3px rgba(169, 238, 112, 0.22),
+          inset 0 1px 0 rgba(255, 255, 255, 0.13);
+      }
+      :is(#login, #forgot-password, #reset-password, #register, #invited-setup) .password-wrap {
+        margin-top: 9px;
+      }
+      :is(#login, #forgot-password, #reset-password, #register, #invited-setup) .password-wrap .input {
+        margin-top: 0;
+      }
+      :is(#login, #forgot-password, #reset-password, #register, #invited-setup) .password-toggle {
+        color: #e6facf;
+        border-radius: 8px;
+        font-weight: 900;
+      }
+      :is(#login, #forgot-password, #reset-password, #register, #invited-setup) .password-toggle:hover,
+      :is(#login, #forgot-password, #reset-password, #register, #invited-setup) .password-toggle:focus-visible {
+        background: rgba(255, 255, 255, 0.14);
+        outline: 2px solid #c9f4aa;
+        outline-offset: 1px;
+      }
+      :is(#login, #forgot-password, #reset-password, #register, #invited-setup) .signin {
+        margin-top: 23px;
+        height: 54px;
+        border-radius: 13px;
+        background: linear-gradient(135deg, #b9ed7b, #9ee82f);
+        color: #14301a;
+        font-weight: 900;
+        box-shadow:
+          0 11px 25px rgba(120, 205, 62, 0.25),
+          inset 0 1px 0 rgba(255, 255, 255, 0.43);
+        transition:
+          transform 0.2s,
+          box-shadow 0.2s,
+          filter 0.2s;
+      }
+      :is(#login, #forgot-password, #reset-password, #register, #invited-setup) .signin:hover:not(:disabled) {
+        transform: scale(1.01);
+        filter: brightness(1.03);
+        background: linear-gradient(135deg, #b9ed7b, #9ee82f);
+      }
+      :is(#login, #forgot-password, #reset-password, #register, #invited-setup) .signin:active:not(:disabled) {
+        transform: scale(0.99);
+      }
+      :is(#login, #forgot-password, #reset-password, #register, #invited-setup) .err {
+        border: 1px solid rgba(255, 180, 184, 0.28);
+        background: rgba(127, 29, 29, 0.28);
+        color: #ffe4e6;
+        line-height: 1.45;
+      }
+      :is(#login, #forgot-password, #reset-password, #register, #invited-setup) .foot {
+        margin-top: 22px;
+        padding: 12px;
+        border: 1px solid rgba(255, 255, 255, 0.15);
+        border-radius: 999px;
+        background: rgba(255, 255, 255, 0.065);
+        color: rgba(255, 255, 255, 0.78);
+      }
+      :is(#login, #forgot-password, #reset-password, #register, #invited-setup) .foot a,
+      :is(#login, #forgot-password, #reset-password, #register, #invited-setup) .link {
+        color: #c3f28e;
+        font-weight: 900;
+      }
+      #login .forgot-row {
+        display: flex;
+        justify-content: flex-end;
+        margin-top: 5px;
+      }
+      #login .forgot-row .link {
+        padding: 6px 0 2px;
+        font-size: 12px;
+      }
+      #login .divider {
+        color: rgba(255, 255, 255, 0.67);
+      }
+      #login .divider::before,
+      #login .divider::after {
+        background: rgba(255, 255, 255, 0.2);
+      }
+      #login .google {
+        border-color: rgba(255, 255, 255, 0.75);
+        background: rgba(255, 255, 255, 0.94);
+        color: #203629;
+      }
+      #login .auth-legal {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 8px 20px;
+        margin-top: 23px;
+      }
+      #login .auth-legal a {
+        color: rgba(230, 250, 207, 0.86);
+        font-size: 11.5px;
+        font-weight: 800;
+        text-decoration: underline;
+      }
+      #register .sub {
+        max-width: 46ch;
+      }
+      #register #r_zone {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        margin: -1px;
+        padding: 0;
+        overflow: hidden;
+        clip: rect(0 0 0 0);
+        white-space: nowrap;
+        border: 0;
+      }
+      .zone-choices {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 9px;
+        margin-top: 10px;
+      }
+      .zone-choice {
+        min-height: 43px;
+        padding: 9px 10px;
+        border: 1px solid rgba(255, 255, 255, 0.2);
+        border-radius: 999px;
+        background: rgba(255, 255, 255, 0.08);
+        color: rgba(255, 255, 255, 0.78);
+        font-weight: 800;
+      }
+      .zone-choice:hover {
+        background: rgba(255, 255, 255, 0.14);
+        color: #fff;
+      }
+      .zone-choice[aria-pressed="true"] {
+        border-color: #b9ed7b;
+        background: rgba(185, 237, 123, 0.22);
+        color: #f5ffe9;
+      }
+      .zone-choice:focus-visible {
+        outline: 3px solid #c7f599;
+        outline-offset: 3px;
+      }
+
+      @media (max-width: 600px) {
+        :is(#login, #forgot-password, #reset-password, #register, #invited-setup) {
+          padding: 14px 14px 26px;
+        }
+        :is(#login, #forgot-password, #reset-password, #register, #invited-setup) .login-wrap {
+          margin: 16px auto 0;
+          padding: 24px 22px;
+          border-radius: 24px;
+        }
+        :is(#login, #forgot-password, #reset-password, #register, #invited-setup) .hi {
+          margin-top: 23px;
+        }
+      }
+      @media (max-width: 380px) {
+        .zone-choices {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+      }
+      @media (max-height: 660px) {
+        :is(#login, #forgot-password, #reset-password) .login-wrap {
+          margin-top: 0;
+          padding-top: 21px;
+          padding-bottom: 22px;
+        }
+        :is(#login, #forgot-password, #reset-password) .hi {
+          margin-top: 19px;
+        }
+        :is(#login, #forgot-password, #reset-password) .field {
+          margin-top: 14px;
+        }
+      }
+
+      @media (min-width: 600px) {
+        .login-wrap {
+          max-width: 460px;
+        }
+      }
+      @media (max-width: 600px) {
+        #forgot-password,
+        #reset-password {
+          padding: 14px 14px 26px;
+        }
+        #forgot-password .login-wrap,
+        #reset-password .login-wrap {
+          margin: 16px auto 0;
+          padding: 24px 22px;
+          border-radius: 24px;
+        }
+        #forgot-password .hi,
+        #reset-password .hi {
+          margin-top: 23px;
+        }
+        #register {
+          padding: 14px 14px 26px;
+        }
+        #register .login-wrap {
+          margin: 16px auto 0;
+          padding: 24px 22px;
+          border-radius: 24px;
+        }
+        #register .hi {
+          margin-top: 23px;
+        }
+      }
+      @media (max-height: 660px) {
+        #forgot-password .login-wrap,
+        #reset-password .login-wrap {
+          margin-top: 0;
+          padding-top: 21px;
+          padding-bottom: 22px;
+        }
+        #forgot-password .hi,
+        #reset-password .hi {
+          margin-top: 19px;
+        }
+        #forgot-password .field,
+        #reset-password .field {
+          margin-top: 14px;
+        }
+      }
+      @media (max-width: 540px) {
+        #splash {
+          padding: 16px;
+        }
+        .splash-wrap {
+          padding: 35px 20px 24px;
+          border-radius: 26px;
+        }
+        .logo-tile {
+          width: 78px;
+          height: 78px;
+          border-radius: 20px;
+        }
+        .logo-tile img {
+          width: 44px;
+          height: 44px;
+        }
+        .brand {
+          margin-top: 22px;
+        }
+        .chips {
+          margin-top: 23px;
+          gap: 8px;
+          width: min(100%, 310px);
+        }
+        .chip {
+          width: auto;
+          min-width: 112px;
+          padding: 7px 11px;
+        }
+        .splash-actions {
+          margin-top: 28px;
+        }
+        .splash-footer {
+          margin-top: 23px;
+        }
+      }
+      @media (max-height: 660px) {
+        #splash {
+          align-items: flex-start;
+        }
+        .splash-wrap {
+          margin: auto 0;
+          padding-top: 25px;
+          padding-bottom: 20px;
+        }
+        .brand {
+          margin-top: 17px;
+        }
+        .tag {
+          margin-top: 8px;
+        }
+        .chips {
+          margin-top: 17px;
+        }
+        .splash-actions {
+          margin-top: 20px;
+        }
+        .splash-footer {
+          margin-top: 15px;
+        }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .logo-tile,
+        .brand,
+        .tag,
+        .chip,
+        .splash-actions {
+          animation: none !important;
+        }
+        #splash .btn-primary {
+          transition: none;
+        }
+      }
+    </style>
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.110.8/dist/umd/supabase.js"></script>
+    <script src="./db.js"></script>
+  </head>
+  <body>
+    <!-- ============ SPLASH ============ -->
+    <section id="splash">
+      <div class="splash-wrap">
+        <div class="logo-tile"><img src="/favicon.ico" alt="EcoBarangay logo" /></div>
+        <div class="brand">Eco<em>Barangay</em></div>
+        <div class="tag">
+          Your community's smart platform for waste collection monitoring and illegal dumping
+          reporting.
+        </div>
+
+        <div class="chips" aria-label="EcoBarangay features">
+          <div class="chip">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <rect x="3" y="5" width="18" height="16" rx="2" />
+              <path d="M7 3v4M17 3v4M3 10h18" /></svg
+            >Schedules
+          </div>
+          <div class="chip">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12 3 2 20h20L12 3Z" />
+              <path d="M12 9v4m0 4h.01" /></svg
+            >Reports
+          </div>
+          <div class="chip">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <rect x="2" y="6" width="15" height="12" rx="2" />
+              <path d="m17 10 5-3v10l-5-3" /></svg
+            >CCTV
+          </div>
+          <div class="chip">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <rect x="5" y="4" width="14" height="18" rx="2" />
+              <path d="M9 4.5V3h6v1.5M9 13l2 2 4-4" /></svg
+            >Compliance
+          </div>
+          <div class="chip">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M20 4c-9 0-15 3-15 11a5 5 0 0 0 5 5c8 0 11-6 10-16Z" />
+              <path d="M4 21c3-5 7-8 12-11" /></svg
+            >Awareness
+          </div>
+        </div>
+
+        <div class="splash-actions">
+          <button class="btn btn-primary" onclick="showTerms()">Get Started →</button>
+        </div>
+        <p class="splash-footer">Powered by EcoBarangay</p>
+      </div>
+    </section>
+
+    <!-- ============ RESIDENT TERMS ============ -->
+    <section id="terms" aria-labelledby="terms-title">
+      <div class="terms-wrap">
+        <button class="icon-btn" type="button" onclick="showSplash()" aria-label="Back">←</button>
+        <h1 id="terms-title">Before You Continue</h1>
+        <p class="terms-subtitle">
+          Please review the Terms of Use and Privacy Policy for EcoBarangay.
+        </p>
+        <p>
+          EcoBarangay is intended for waste collection monitoring and illegal-dumping reporting
+          within <strong>Barangay Calatagan Proper</strong>. Please review these Community &amp;
+          Reporting Rules before continuing.
+        </p>
+
+        <h2>Community &amp; Reporting Rules</h2>
+        <p>
+          Report suspected illegal dumping only in appropriate public areas, such as streets,
+          waterways, public open lots, and communal areas. Do not report activity inside homes or
+          private spaces.
+        </p>
+
+        <h2>Photos, Videos &amp; Location</h2>
+        <p>
+          Do not submit unnecessary personal information or photos of people unrelated to an
+          incident. Uploaded photos, videos, descriptions, and location information may be reviewed
+          by authorized barangay personnel to handle and validate reports.
+        </p>
+
+        <h2>CCTV Monitoring</h2>
+        <p>
+          EcoBarangay may display or use CCTV information from designated public monitoring areas
+          for authorized waste-management and illegal-dumping monitoring purposes. Your
+          acknowledgment here does not authorize or control CCTV operation.
+        </p>
+
+        <h2>Responsible Use &amp; Privacy</h2>
+        <p>
+          Provide accurate account information. Do not submit false, misleading, offensive, or
+          intentionally inaccurate reports. Misuse may lead to account restrictions. Account and
+          report information is handled under the EcoBarangay Privacy Policy and applicable
+          Philippine data-protection requirements.
+        </p>
+
+        <nav class="terms-links" aria-label="Legal notices">
+          <a href="/terms-of-use.html" target="_blank" rel="noopener noreferrer">Terms of Use</a
+          ><span>·</span
+          ><a href="/privacy-policy.html" target="_blank" rel="noopener noreferrer"
+            >Privacy Policy</a
+          ><span>·</span
+          ><a href="/cctv-data-notice.html" target="_blank" rel="noopener noreferrer"
+            >CCTV &amp; Data Notice</a
+          >
+        </nav>
+
+        <label class="terms-agree"
+          ><input id="terms-check" type="checkbox" onchange="updateTermsButton()" /><span
+            >I have read and agree to the
+            <a href="/terms-of-use.html" target="_blank" rel="noopener noreferrer">Terms of Use</a>
+            and acknowledge the
+            <a href="/privacy-policy.html" target="_blank" rel="noopener noreferrer"
+              >Privacy Policy</a
+            >
+            and
+            <a href="/cctv-data-notice.html" target="_blank" rel="noopener noreferrer"
+              >CCTV/Data Notice</a
+            >.</span
+          ></label
+        >
+        <button
+          id="terms-continue"
+          class="signin terms-continue"
+          type="button"
+          onclick="acceptTerms()"
+          disabled
+        >
+          Agree and Continue
+        </button>
+        <p class="terms-next" id="terms-next-step">
+          You’ll sign in to your EcoBarangay account on the next screen.
+        </p>
+        <p class="terms-next">
+          By continuing, you confirm that the information you provide will be accurate and that you
+          will use EcoBarangay responsibly.
+        </p>
+      </div>
+    </section>
+
+    <!-- ============ DISABLED ACCOUNT ============ -->
+    <section id="disabled-account" aria-labelledby="disabled-title">
+      <div class="login-wrap">
+        <h1 class="hi" id="disabled-title">Account disabled</h1>
+        <p class="sub">
+          An administrator has disabled this account. Contact your barangay administrator if you
+          need access restored.
+        </p>
+        <button class="signin" type="button" onclick="window.EB.signOut()">Sign out</button>
+      </div>
+    </section>
+
+    <!-- ============ COMPLETE RESIDENT PROFILE ============ -->
+    <section id="complete-profile" aria-labelledby="complete-title">
+      <div class="login-wrap">
+        <h1 class="hi" id="complete-title">Complete your resident profile</h1>
+        <p class="sub">
+          Google sign-in can create an account without the details needed for collection schedules.
+          Please finish these fields before continuing.
+        </p>
+        <form id="completeForm" onsubmit="handleCompleteProfile(event)" novalidate>
+          <div class="field">
+            <div class="label" style="margin-top: 0">Full Name</div>
+            <input class="input" id="c_name" type="text" autocomplete="name" required />
+          </div>
+          <div class="field">
+            <div class="label">Email Address</div>
+            <input class="input" id="c_email" type="email" disabled />
+          </div>
+          <div class="field">
+            <div class="label">Phone Number</div>
+            <input
+              class="input"
+              id="c_phone"
+              type="tel"
+              inputmode="numeric"
+              autocomplete="tel"
+              pattern="[0-9]{11}"
+              maxlength="11"
+              oninput="limitPhoneInput(this)"
+              placeholder="09170000000"
+              required
+            />
+          </div>
+          <div class="field">
+            <div class="label">Zone</div>
+            <select class="input" id="c_zone" required></select>
+          </div>
+          <div class="err" id="c_err" role="alert"></div>
+          <button class="signin" id="c_submit" type="submit">Save and Continue</button>
+        </form>
+        <div class="foot">
+          <button class="link" type="button" onclick="window.EB.signOut()">Sign out</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ INVITED OFFICIAL / COLLECTOR SETUP ============ -->
+    <section
+      id="invited-setup"
+      aria-labelledby="invited-setup-title"
+      style="display: none"
+    >
+      <div class="login-wrap">
+        <h1 class="hi" id="invited-setup-title">Set up your EcoBarangay account</h1>
+        <p class="sub">
+          Confirm your details, create a password, and review the terms before continuing.
+        </p>
+        <form id="invited-setup-form" onsubmit="handleInvitedSetup(event)" novalidate>
+          <div class="field">
+            <div class="label">Full name</div>
+            <input
+              class="input"
+              id="invited-name"
+              type="text"
+              autocomplete="name"
+              maxlength="120"
+              required
+            />
+          </div>
+          <div class="field">
+            <div class="label">Email address</div>
+            <input class="input" id="invited-email" type="email" disabled />
+          </div>
+          <div class="field">
+            <div class="label">Phone number</div>
+            <input
+              class="input"
+              id="invited-phone"
+              maxlength="11"
+              pattern="[0-9]{11}"
+              type="tel"
+              inputmode="numeric"
+              autocomplete="tel"
+              oninput="limitPhoneInput(this)"
+              required
+            />
+          </div>
+          <div class="field">
+            <div class="label">Assigned position</div>
+            <input class="input" id="invited-position" type="text" disabled />
+            <p class="terms-next" style="text-align: left">
+              Only an Admin can change your role or official position.
+            </p>
+          </div>
+          <div class="field">
+            <div class="label">Create password (at least 8 characters)</div>
+            <div class="password-wrap">
+              <input
+                class="input"
+                id="invited-password"
+                type="password"
+                autocomplete="new-password"
+                minlength="8"
+                required
+              />
+              <button
+                class="password-toggle"
+                type="button"
+                aria-controls="invited-password"
+                aria-label="Show setup password"
+                aria-pressed="false"
+                onclick="togglePassword('invited-password', this)"
+              >
+                Show
+              </button>
+            </div>
+          </div>
+          <div class="field">
+            <div class="label">Confirm password</div>
+            <div class="password-wrap">
+              <input
+                class="input"
+                id="invited-password-confirm"
+                type="password"
+                autocomplete="new-password"
+                minlength="8"
+                required
+              />
+              <button
+                class="password-toggle"
+                type="button"
+                aria-controls="invited-password-confirm"
+                aria-label="Show setup confirmation password"
+                aria-pressed="false"
+                onclick="togglePassword('invited-password-confirm', this)"
+              >
+                Show
+              </button>
+            </div>
+          </div>
+          <p style="margin-top: 18px; font-size: 13px; line-height: 1.5">
+            EcoBarangay is for authorized waste-management work in Barangay Calatagan Proper. Handle
+            resident and report information responsibly and use CCTV information only for authorized
+            purposes.
+          </p>
+          <nav class="terms-links" aria-label="Legal notices">
+            <a href="/terms-of-use.html" target="_blank" rel="noopener noreferrer">Terms of Use</a
+            ><span>·</span
+            ><a href="/privacy-policy.html" target="_blank" rel="noopener noreferrer"
+              >Privacy Policy</a
+            ><span>·</span
+            ><a href="/cctv-data-notice.html" target="_blank" rel="noopener noreferrer"
+              >CCTV &amp; Data Notice</a
+            >
+          </nav>
+          <label class="terms-agree"
+            ><input id="invited-terms-check" type="checkbox" /><span
+              >I have read and agree to the Terms of Use and acknowledge the Privacy Policy and
+              CCTV/Data Notice.</span
+            ></label
+          >
+          <div class="err" id="invited-error" role="alert"></div>
+          <button class="signin" id="invited-submit" type="submit">Save and Continue</button>
+        </form>
+        <div class="foot">
+          <button class="link" type="button" onclick="window.EB.signOut()">Sign out</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="invited-mobile-ready" style="display: none; min-height: 100dvh; background: #fff">
+      <div class="login-wrap">
+        <h1 class="hi">Continue in the mobile app</h1>
+        <p class="sub">
+          Resident and Collector accounts use the EcoBarangay mobile app. Sign in there with your
+          account. This website is for Admins and Barangay Officials.
+        </p>
+        <button class="signin" type="button" onclick="window.EB.signOut()">
+          Sign out of browser
+        </button>
+      </div>
+    </section>
+
+    <!-- ============ LOGIN ============ -->
+    <section id="login">
+      <div class="login-wrap">
+        <div class="top-bar">
+          <button class="icon-btn" id="login-back" onclick="showSplash()" aria-label="Back">
+            ←
+          </button>
+        </div>
+
+        <div class="auth-brand-row" aria-label="EcoBarangay">
+          <span class="auth-brand-tile"><img src="/favicon.ico" alt="" /></span>
+          <span class="auth-brand-name">Eco<span>Barangay</span></span>
+        </div>
+
+        <h1 class="hi" id="login-title">Welcome back</h1>
+        <div class="sub" id="login-subtitle">Sign in to your EcoBarangay account.</div>
+
+        <form id="loginForm" onsubmit="handleSignIn(event)" novalidate>
+          <div class="field">
+            <label class="label" for="email">Email Address</label>
+            <input
+              class="input"
+              id="email"
+              type="email"
+              placeholder="name@example.com"
+              autocomplete="email"
+              required
+            />
+          </div>
+
+          <div class="field">
+            <label class="label" for="password">Password</label>
+            <div class="password-wrap">
+              <input
+                class="input"
+                id="password"
+                type="password"
+                placeholder="Enter your password"
+                autocomplete="current-password"
+                required
+              /><button
+                class="password-toggle"
+                type="button"
+                aria-controls="password"
+                aria-label="Show sign-in password"
+                aria-pressed="false"
+                onclick="togglePassword('password', this)"
+              >
+                Show
+              </button>
+            </div>
+            <div class="forgot-row">
+              <button class="link" type="button" onclick="showForgotPassword()">
+                Forgot password?
+              </button>
+            </div>
+          </div>
+
+          <div class="err" id="err" role="alert" aria-live="assertive">
+            Please enter a valid email and password.
+          </div>
+
+          <button class="signin" id="login-submit" type="submit" aria-busy="false">
+            <span class="signin-spinner" aria-hidden="true"></span
+            ><span class="signin-label" aria-live="polite">Sign In</span>
+          </button>
+        </form>
+
+        <div class="divider">or</div>
+
+        <button class="google" onclick="handleGoogle()">
+          <svg
+            class="g-ico"
+            viewBox="0 0 48 48"
+            xmlns="http://www.w3.org/2000/svg"
+            aria-hidden="true"
+          >
+            <path
+              fill="#FFC107"
+              d="M43.6 20.5H42V20H24v8h11.3C33.9 32.4 29.4 35.5 24 35.5c-6.4 0-11.5-5.2-11.5-11.5S17.6 12.5 24 12.5c2.9 0 5.6 1.1 7.6 2.9l5.7-5.7C33.6 6.3 29.1 4.5 24 4.5 13.2 4.5 4.5 13.2 4.5 24S13.2 43.5 24 43.5 43.5 34.8 43.5 24c0-1.2-.1-2.4-.3-3.5z"
+            />
+            <path
+              fill="#FF3D00"
+              d="M6.3 14.7l6.6 4.8C14.7 16 19 12.5 24 12.5c2.9 0 5.6 1.1 7.6 2.9l5.7-5.7C33.6 6.3 29.1 4.5 24 4.5 16.3 4.5 9.7 8.9 6.3 14.7z"
+            />
+            <path
+              fill="#4CAF50"
+              d="M24 43.5c5 0 9.5-1.7 13-4.6l-6-5.1c-2 1.4-4.4 2.2-7 2.2-5.4 0-10-3.4-11.6-8.2l-6.6 5.1C9.6 39.1 16.2 43.5 24 43.5z"
+            />
+            <path
+              fill="#1976D2"
+              d="M43.6 20.5H42V20H24v8h11.3c-.8 2.3-2.3 4.2-4.3 5.6l6 5.1c-.4.4 6.5-4.7 6.5-14.7 0-1.2-.1-2.4-.4-3.5z"
+            />
+          </svg>
+          Continue with Google
+        </button>
+
+        <div class="foot" id="resident-register">
+          Resident without an account?
+          <a
+            href="#"
+            onclick="
+              event.preventDefault();
+              showRegister();
+            "
+            >Register</a
+          >
+        </div>
+        <nav class="auth-legal" aria-label="Legal notices">
+          <a href="/terms-of-use.html" target="_blank" rel="noopener noreferrer">Terms of Use</a
+          ><a href="/privacy-policy.html" target="_blank" rel="noopener noreferrer"
+            >Privacy Policy</a
+          ><a href="/cctv-data-notice.html" target="_blank" rel="noopener noreferrer"
+            >CCTV &amp; Data Notice</a
+          >
+        </nav>
+      </div>
+    </section>
+
+    <!-- ============ REQUEST PASSWORD RESET ============ -->
+    <section id="forgot-password" aria-labelledby="forgot-title">
+      <div class="login-wrap">
+        <button class="icon-btn" type="button" onclick="showLogin()" aria-label="Back to sign in">
+          ←
+        </button>
+        <div class="auth-brand-row" aria-label="EcoBarangay">
+          <span class="auth-brand-tile"><img src="/favicon.ico" alt="" /></span>
+          <span class="auth-brand-name">Eco<span>Barangay</span></span>
+        </div>
+        <h1 class="hi" id="forgot-title">Reset your password</h1>
+        <p class="sub">
+          Enter your account email and we’ll send you a secure link to choose a new password.
+        </p>
+        <form id="forgotForm" onsubmit="handleForgotPassword(event)" novalidate>
+          <div class="field">
+            <label class="label" for="forgot-email">Email Address</label
+            ><input class="input" id="forgot-email" type="email" autocomplete="email" required />
+          </div>
+          <div class="err" id="forgot-status" role="status" aria-live="polite"></div>
+          <button class="signin" id="forgot-submit" type="submit">Send reset link</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- ============ SET NEW PASSWORD ============ -->
+    <section id="reset-password" aria-labelledby="reset-title">
+      <div class="login-wrap">
+        <div class="auth-brand-row" aria-label="EcoBarangay">
+          <span class="auth-brand-tile"><img src="/favicon.ico" alt="" /></span>
+          <span class="auth-brand-name">Eco<span>Barangay</span></span>
+        </div>
+        <h1 class="hi" id="reset-title">Choose a new password</h1>
+        <p class="sub">Your reset link lets you update the password for this account.</p>
+        <form id="resetForm" onsubmit="handleResetPassword(event)" novalidate>
+          <div class="field">
+            <label class="label" for="new-password">New Password</label>
+            <div class="password-wrap">
+              <input
+                class="input"
+                id="new-password"
+                type="password"
+                autocomplete="new-password"
+                minlength="6"
+                required
+              /><button
+                class="password-toggle"
+                type="button"
+                aria-controls="new-password"
+                aria-label="Show new password"
+                aria-pressed="false"
+                onclick="togglePassword('new-password', this)"
+              >
+                Show
+              </button>
+            </div>
+          </div>
+          <div class="field">
+            <label class="label" for="confirm-new-password">Confirm New Password</label>
+            <div class="password-wrap">
+              <input
+                class="input"
+                id="confirm-new-password"
+                type="password"
+                autocomplete="new-password"
+                minlength="6"
+                required
+              /><button
+                class="password-toggle"
+                type="button"
+                aria-controls="confirm-new-password"
+                aria-label="Show confirmation password"
+                aria-pressed="false"
+                onclick="togglePassword('confirm-new-password', this)"
+              >
+                Show
+              </button>
+            </div>
+          </div>
+          <div class="err" id="reset-status" role="status" aria-live="polite"></div>
+          <button class="signin" id="reset-submit" type="submit">Save new password</button>
+        </form>
+        <div class="foot">
+          <button class="link" type="button" onclick="cancelPasswordReset()">
+            Back to sign in
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ REGISTER ============ -->
+    <section id="register" style="display: none">
+      <div class="login-wrap">
+        <div class="top-bar">
+          <button class="icon-btn" onclick="showLogin()" aria-label="Back">←</button>
+        </div>
+
+        <h1 class="hi">
+          Create account <span aria-hidden="true" style="font-weight: 400">🌱</span>
+        </h1>
+        <div class="sub">
+          Join EcoBarangay to stay updated on waste collection schedules, learn how to segregate
+          household waste, and report illegal dumping in public areas.
+        </div>
+
+        <form id="registerForm" onsubmit="handleRegister(event)" novalidate>
+          <div class="field">
+            <div class="label" style="margin-top: 0">Full Name</div>
+            <input
+              class="input"
+              id="r_name"
+              type="text"
+              placeholder="Juan Dela Cruz"
+              autocomplete="name"
+              required
+            />
+          </div>
+
+          <div class="field">
+            <div class="label" style="margin-top: 0">Email Address</div>
+            <input
+              class="input"
+              id="r_email"
+              type="email"
+              placeholder="juan@calatagan.com"
+              autocomplete="email"
+              required
+            />
+          </div>
+
+          <div class="field">
+            <div class="label" style="margin-top: 0">Phone Number</div>
+            <input
+              class="input"
+              id="r_phone"
+              type="tel"
+              inputmode="numeric"
+              pattern="[0-9]{11}"
+              maxlength="11"
+              oninput="limitPhoneInput(this)"
+              placeholder="09170000000"
+              autocomplete="tel"
+              required
+            />
+          </div>
+
+          <div class="field" id="r_zone_wrap">
+            <div class="label" style="margin-top: 0"><span id="r_zone_label">Zone</span></div>
+            <select class="input" id="r_zone" required></select>
+            <div
+              class="zone-choices"
+              id="r_zone_choices"
+              role="group"
+              aria-labelledby="r_zone_label"
+            ></div>
+          </div>
+
+          <div class="field">
+            <div class="label" style="margin-top: 0">Password</div>
+            <div class="password-wrap">
+              <input
+                class="input"
+                id="r_password"
+                type="password"
+                placeholder="At least 6 characters"
+                autocomplete="new-password"
+                required
+              /><button
+                class="password-toggle"
+                type="button"
+                aria-controls="r_password"
+                aria-label="Show registration password"
+                aria-pressed="false"
+                onclick="togglePassword('r_password', this)"
+              >
+                Show
+              </button>
+            </div>
+          </div>
+
+          <div class="field">
+            <div class="label" style="margin-top: 0">Confirm Password</div>
+            <div class="password-wrap">
+              <input
+                class="input"
+                id="r_password2"
+                type="password"
+                placeholder="Re-enter password"
+                autocomplete="new-password"
+                required
+              /><button
+                class="password-toggle"
+                type="button"
+                aria-controls="r_password2"
+                aria-label="Show confirmation password"
+                aria-pressed="false"
+                onclick="togglePassword('r_password2', this)"
+              >
+                Show
+              </button>
+            </div>
+          </div>
+
+          <div class="err" id="r_err">Please complete all fields correctly.</div>
+
+          <button class="signin" type="submit">Create Account</button>
+        </form>
+
+        <div class="foot">
+          Already have an account?
+          <a
+            href="#"
+            onclick="
+              event.preventDefault();
+              showLogin();
+            "
+            >Sign In</a
+          >
+        </div>
+      </div>
+    </section>
+
+    <script>
+      const TERMS_STORAGE_KEY = "ecobarangay_resident_terms_v1";
+      function limitPhoneInput(input) {
+        input.value = input.value.replace(/\D/g, "").slice(0, 11);
+      }
+      function togglePassword(id, button) {
+        const input = document.getElementById(id);
+        const showing = input.type === "password";
+        input.type = showing ? "text" : "password";
+        button.textContent = showing ? "Hide" : "Show";
+        button.setAttribute("aria-pressed", String(showing));
+        const label = {
+          password: "sign-in",
+          r_password: "registration",
+          r_password2: "confirmation",
+          "new-password": "new",
+          "confirm-new-password": "confirmation",
+          "invited-password": "setup",
+          "invited-password-confirm": "setup confirmation",
+        }[id];
+        button.setAttribute("aria-label", `${showing ? "Hide" : "Show"} ${label} password`);
+      }
+      const portalMode = new URLSearchParams(location.search).get("portal");
+      let officialLogin = portalMode === "official" || portalMode === "admin";
+      function showAuthSection(id) {
+        [
+          "splash",
+          "terms",
+          "login",
+          "register",
+          "complete-profile",
+          "invited-setup",
+          "invited-mobile-ready",
+          "disabled-account",
+          "forgot-password",
+          "reset-password",
+        ].forEach((section) => {
+          document.getElementById(section).style.display = section === id ? "block" : "none";
+        });
+        window.scrollTo(0, 0);
+      }
+      function showForgotPassword(message = "") {
+        document.getElementById("forgot-email").value = document
+          .getElementById("email")
+          .value.trim();
+        setPasswordStatus("forgot-status", message, false);
+        showAuthSection("forgot-password");
+      }
+      function showResetPassword() {
+        showAuthSection("reset-password");
+        setPasswordStatus("reset-status", "", false);
+        window.EB.supabase.auth.getSession().then(({ data }) => {
+          if (!data.session)
+            setPasswordStatus(
+              "reset-status",
+              "This reset link is invalid or expired. Request a new link.",
+              false,
+            );
+        });
+      }
+      function setPasswordStatus(id, message, success) {
+        const status = document.getElementById(id);
+        status.textContent = message;
+        status.classList.toggle("show", !!message);
+        status.style.background = success ? "#dcfce7" : "#fee2e2";
+        status.style.color = success ? "#166534" : "#b91c1c";
+      }
+      async function handleForgotPassword(event) {
+        event.preventDefault();
+        const email = document.getElementById("forgot-email").value.trim();
+        if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+          setPasswordStatus("forgot-status", "Enter a valid email address.", false);
+          return;
+        }
+        const button = document.getElementById("forgot-submit");
+        button.disabled = true;
+        button.textContent = "Sending...";
+        setPasswordStatus("forgot-status", "", false);
+        try {
+          await waitForEB();
+          const { error } = await window.EB.supabase.auth.resetPasswordForEmail(email, {
+            redirectTo: location.origin + "/signin.html",
+          });
+          if (error) throw error;
+          setPasswordStatus(
+            "forgot-status",
+            "If an account uses this email, a reset link has been sent. Check your inbox and spam folder.",
+            true,
+          );
+        } catch (error) {
+          setPasswordStatus(
+            "forgot-status",
+            error.message || "Could not send the reset link. Try again.",
+            false,
+          );
+        } finally {
+          button.disabled = false;
+          button.textContent = "Send reset link";
+        }
+      }
+      async function handleResetPassword(event) {
+        event.preventDefault();
+        const password = document.getElementById("new-password").value;
+        const confirmation = document.getElementById("confirm-new-password").value;
+        if (password.length < 6 || password !== confirmation) {
+          setPasswordStatus(
+            "reset-status",
+            password !== confirmation ? "Passwords do not match." : "Use at least 6 characters.",
+            false,
+          );
+          return;
+        }
+        const button = document.getElementById("reset-submit");
+        button.disabled = true;
+        button.textContent = "Saving...";
+        try {
+          await waitForEB();
+          const { data } = await window.EB.supabase.auth.getSession();
+          if (!window.EB.state.passwordRecovery || !data.session)
+            throw new Error("This reset link is invalid or expired. Request a new link.");
+          const { error } = await window.EB.supabase.auth.updateUser({ password });
+          if (error) throw error;
+          window.EB.state.passwordRecovery = false;
+          history.replaceState(null, "", location.pathname + location.search);
+          const { error: signOutError } = await window.EB.supabase.auth.signOut({ scope: "local" });
+          if (signOutError) throw signOutError;
+          await window.EB.loadSession();
+          document.getElementById("new-password").value = "";
+          document.getElementById("confirm-new-password").value = "";
+          showLogin();
+          const status = document.getElementById("err");
+          status.textContent = "Password updated. Sign in with your new password.";
+          status.style.background = "#dcfce7";
+          status.style.color = "#166534";
+          status.classList.add("show");
+        } catch (error) {
+          setPasswordStatus(
+            "reset-status",
+            error.message || "Could not update your password. Try again.",
+            false,
+          );
+        } finally {
+          button.disabled = false;
+          button.textContent = "Save new password";
+        }
+      }
+      function cancelPasswordReset() {
+        window.EB.state.passwordRecovery = false;
+        history.replaceState(null, "", location.pathname + location.search);
+        window.EB.signOut();
+      }
+      function updateLoginMode() {
+        document.getElementById("login-title").textContent =
+          portalMode === "admin"
+            ? "Admin sign in"
+            : officialLogin
+              ? "Official sign in"
+              : "Welcome back";
+        document.getElementById("login-subtitle").textContent =
+          portalMode === "admin"
+            ? "Sign in with your administrator account."
+            : officialLogin
+              ? "Sign in with the official account provided by your administrator."
+              : "Sign in to your EcoBarangay account.";
+        document.getElementById("resident-register").style.display = officialLogin ? "none" : "";
+        document.getElementById("login-back").style.display = officialLogin ? "none" : "";
+      }
+      function showLogin() {
+        updateLoginMode();
+        document.getElementById("forgot-password").style.display = "none";
+        document.getElementById("reset-password").style.display = "none";
+        document.getElementById("splash").style.display = "none";
+        document.getElementById("terms").style.display = "none";
+        document.getElementById("register").style.display = "none";
+        document.getElementById("complete-profile").style.display = "none";
+        document.getElementById("disabled-account").style.display = "none";
+        document.getElementById("login").style.display = "block";
+        window.scrollTo(0, 0);
+      }
+      function showSplash() {
+        document.getElementById("forgot-password").style.display = "none";
+        document.getElementById("reset-password").style.display = "none";
+        document.getElementById("login").style.display = "none";
+        document.getElementById("register").style.display = "none";
+        document.getElementById("terms").style.display = "none";
+        document.getElementById("complete-profile").style.display = "none";
+        document.getElementById("disabled-account").style.display = "none";
+        document.getElementById("splash").style.display = "flex";
+      }
+      function showTerms(force = false) {
+        if (officialLogin && !force) {
+          showLogin();
+          return;
+        }
+        try {
+          if (localStorage.getItem(TERMS_STORAGE_KEY) === "accepted") {
+            if (window.EB?.state?.session) routeByDbRole(window.EB.state.role);
+            else showLogin();
+            return;
+          }
+        } catch (_) {}
+        document.getElementById("splash").style.display = "none";
+        document.getElementById("login").style.display = "none";
+        document.getElementById("register").style.display = "none";
+        document.getElementById("complete-profile").style.display = "none";
+        document.getElementById("disabled-account").style.display = "none";
+        document.getElementById("terms").style.display = "block";
+        document.getElementById("terms-next-step").textContent = window.EB?.state?.session
+          ? "You’ll return to EcoBarangay after continuing."
+          : "You’ll sign in to your EcoBarangay account on the next screen.";
+        window.scrollTo(0, 0);
+      }
+      function updateTermsButton() {
+        document.getElementById("terms-continue").disabled =
+          !document.getElementById("terms-check").checked;
+      }
+      function acceptTerms() {
+        if (!document.getElementById("terms-check").checked) return;
+        try {
+          localStorage.setItem(TERMS_STORAGE_KEY, "accepted");
+        } catch (_) {}
+        if (window.EB?.state?.session) routeByDbRole(window.EB.state.role);
+        else showLogin();
+      }
+      function showRegister() {
+        if (officialLogin) return;
+        document.getElementById("splash").style.display = "none";
+        document.getElementById("terms").style.display = "none";
+        document.getElementById("login").style.display = "none";
+        document.getElementById("complete-profile").style.display = "none";
+        document.getElementById("disabled-account").style.display = "none";
+        document.getElementById("register").style.display = "block";
+        window.scrollTo(0, 0);
+      }
+      if (officialLogin) showLogin();
+      const STANDARD_SIGNUP_ZONES = ["Zone 1", "Zone 2", "Zone 3", "Zone 4", "Zone 5", "Zone 6"];
+      let signupAreas = STANDARD_SIGNUP_ZONES.map((zone) => ({ zone }));
+      function normalizeSignupZone(value) {
+        const raw = String(value || "").trim();
+        const suffix = /^(?:Zone\s*|Z\s*)?([A-F]|[1-6])$/i.exec(raw)?.[1];
+        if (!suffix) return raw;
+        const number = /^[1-6]$/.test(suffix)
+          ? Number(suffix)
+          : suffix.toUpperCase().charCodeAt(0) - 64;
+        return `Zone ${number}`;
+      }
+      function normalizeSignupAreas(rows) {
+        const areas = new Map(STANDARD_SIGNUP_ZONES.map((zone) => [zone, { zone }]));
+        for (const row of rows || []) {
+          const zone = normalizeSignupZone(row.zone);
+          if (!STANDARD_SIGNUP_ZONES.includes(zone)) continue;
+          areas.set(zone, { zone });
+        }
+        return [...areas.values()].sort(
+          (a, b) => STANDARD_SIGNUP_ZONES.indexOf(a.zone) - STANDARD_SIGNUP_ZONES.indexOf(b.zone),
+        );
+      }
+      function renderSignupAreas() {
+        for (const prefix of ["r", "c"]) {
+          const select = document.getElementById(prefix + "_zone");
+          const current = normalizeSignupZone(
+            select.value || (prefix === "c" ? window.EB?.state?.profile?.zone : ""),
+          );
+          const zones = [...new Set(signupAreas.map((area) => area.zone))];
+          if (current && !zones.includes(current)) zones.push(current);
+          select.replaceChildren(
+            new Option("Select zone", ""),
+            ...zones.map((zone) => new Option(zone, zone)),
+          );
+          if (zones.includes(current)) select.value = current;
+        }
+        renderRegistrationZoneChoices();
+      }
+      function renderRegistrationZoneChoices() {
+        const select = document.getElementById("r_zone");
+        const choices = document.getElementById("r_zone_choices");
+        if (!select || !choices) return;
+        const zones = [...select.options].map((option) => option.value).filter(Boolean);
+        choices.replaceChildren(
+          ...zones.map((zone) => {
+            const button = document.createElement("button");
+            button.type = "button";
+            button.className = "zone-choice";
+            button.textContent = zone;
+            button.setAttribute("aria-pressed", String(select.value === zone));
+            button.addEventListener("click", () => {
+              select.value = zone;
+              select.dispatchEvent(new Event("change", { bubbles: true }));
+              choices
+                .querySelectorAll(".zone-choice")
+                .forEach((choice) =>
+                  choice.setAttribute("aria-pressed", String(choice.textContent === zone)),
+                );
+            });
+            return button;
+          }),
+        );
+      }
+      async function loadSignupAreas() {
+        try {
+          const { data, error } = await window.EB.supabase
+            .from("service_areas")
+            .select("zone")
+            .eq("active", true)
+            .order("zone");
+          if (error) throw error;
+          signupAreas = normalizeSignupAreas(data);
+        } catch (error) {
+          console.warn("Could not load service areas:", error);
+        }
+        renderSignupAreas();
+      }
+      renderSignupAreas();
+      loadSignupAreas();
+      function showCompleteProfile() {
+        const state = window.EB.state;
+        const profile = state.profile || {};
+        const metadata = state.session?.user?.user_metadata || {};
+        const email = state.session?.user?.email || "";
+        const name =
+          profile.full_name && profile.full_name.toLowerCase() !== email.toLowerCase()
+            ? profile.full_name
+            : metadata.full_name || metadata.name || "";
+        document.getElementById("c_name").value = name;
+        document.getElementById("c_email").value = email;
+        document.getElementById("c_phone").value = String(profile.phone || "")
+          .replace(/\D/g, "")
+          .slice(0, 11);
+        const savedZone = normalizeSignupZone(profile.zone);
+        if (
+          savedZone &&
+          ![...document.getElementById("c_zone").options].some(
+            (option) => option.value === savedZone,
+          )
+        )
+          document.getElementById("c_zone").add(new Option(savedZone, savedZone));
+        document.getElementById("c_zone").value = savedZone;
+        document.getElementById("splash").style.display = "none";
+        document.getElementById("terms").style.display = "none";
+        document.getElementById("login").style.display = "none";
+        document.getElementById("register").style.display = "none";
+        document.getElementById("complete-profile").style.display = "block";
+        window.scrollTo(0, 0);
+      }
+      function showInvitedSetup() {
+        const state = window.EB.state;
+        const profile = state.profile || {};
+        const email = state.session?.user?.email || "";
+        document.getElementById("invited-name").value =
+          profile.full_name?.toLowerCase() === email.toLowerCase() ? "" : profile.full_name || "";
+        document.getElementById("invited-email").value = email;
+        document.getElementById("invited-phone").value = String(profile.phone || "")
+          .replace(/\D/g, "")
+          .slice(0, 11);
+        const position =
+          state.role === "collector"
+            ? "Waste collector"
+            : (profile.position || "Barangay official (position not assigned)").replaceAll(
+                "_",
+                " ",
+              );
+        document.getElementById("invited-position").value = position;
+        for (const id of ["invited-password", "invited-password-confirm"]) {
+          const input = document.getElementById(id);
+          input.value = "";
+          if (input.type === "text")
+            togglePassword(id, document.querySelector(`button[aria-controls="${id}"]`));
+        }
+        document.getElementById("invited-terms-check").checked = false;
+        document.getElementById("invited-error").classList.remove("show");
+        showAuthSection("invited-setup");
+      }
+      async function handleInvitedSetup(event) {
+        event.preventDefault();
+        const name = document.getElementById("invited-name").value.trim();
+        const phone = document.getElementById("invited-phone").value.trim();
+        const password = document.getElementById("invited-password").value;
+        const confirmation = document.getElementById("invited-password-confirm").value;
+        const accepted = document.getElementById("invited-terms-check").checked;
+        const errorBox = document.getElementById("invited-error");
+        if (
+          name.length < 2 ||
+          !/^\d{11}$/.test(phone) ||
+          password.length < 8 ||
+          password !== confirmation ||
+          !accepted
+        ) {
+          errorBox.textContent =
+            "Enter your name, an 11-digit phone number, matching passwords of at least 8 characters, and accept the terms.";
+          errorBox.classList.add("show");
+          return;
+        }
+        const button = document.getElementById("invited-submit");
+        button.disabled = true;
+        button.textContent = "Saving...";
+        errorBox.classList.remove("show");
+        try {
+          const { error } = await window.EB.supabase.auth.updateUser({ password });
+          if (error) throw error;
+          await window.EB.completeInvitedAccount({ name, phone, acceptTerms: accepted });
+          if (window.EB.needsInvitedSetup())
+            throw new Error("Setup was not saved. Please try again.");
+          routeByDbRole(window.EB.state.role);
+        } catch (error) {
+          errorBox.textContent = error.message || "Could not finish account setup.";
+          errorBox.classList.add("show");
+        } finally {
+          button.disabled = false;
+          button.textContent = "Save and Continue";
+        }
+      }
+      function routeByDbRole(dbRole) {
+        if (dbRole === "disabled") {
+          document.getElementById("splash").style.display = "none";
+          document.getElementById("terms").style.display = "none";
+          document.getElementById("login").style.display = "none";
+          document.getElementById("register").style.display = "none";
+          document.getElementById("complete-profile").style.display = "none";
+          document.getElementById("disabled-account").style.display = "block";
+        } else if (window.EB.needsInvitedSetup()) showInvitedSetup();
+        else if (dbRole === "collector" || dbRole === "resident") showAuthSection("invited-mobile-ready");
+        else if (dbRole === "admin") window.location.href = "/admin.html";
+        else if (dbRole === "official") window.location.href = "/official.html";
+        else showLogin();
+      }
+      async function handleCompleteProfile(event) {
+        event.preventDefault();
+        const name = document.getElementById("c_name").value.trim();
+        const phone = document.getElementById("c_phone").value.trim();
+        const zone = document.getElementById("c_zone").value.trim();
+        const err = document.getElementById("c_err");
+        if (!name || !/^\d{11}$/.test(phone) || !zone) {
+          err.textContent = "Enter your full name, an 11-digit phone number, and your zone.";
+          err.classList.add("show");
+          return;
+        }
+        err.classList.remove("show");
+        const button = document.getElementById("c_submit");
+        button.disabled = true;
+        button.textContent = "Saving...";
+        try {
+          await window.EB.updateSelfProfile({ name, phone, zone });
+          if (window.EB.needsResidentProfile())
+            throw new Error("Your profile was not saved. Please try again.");
+          routeByDbRole(window.EB.state.role);
+        } catch (error) {
+          err.textContent = error.message || "Could not save your profile.";
+          err.classList.add("show");
+          button.disabled = false;
+          button.textContent = "Save and Continue";
+        }
+      }
+      function waitForEB() {
+        return new Promise((res) => {
+          if (window.EB && window.EB.state.ready) return res();
+          document.addEventListener("eb:ready", () => res(), { once: true });
+        });
+      }
+      // If someone lands on signin while already authenticated, bounce them to the right app.
+      waitForEB().then(() => {
+        if (window.EB.state.passwordRecovery) {
+          showResetPassword();
+          return;
+        }
+        const callbackError =
+          new URLSearchParams(location.hash.slice(1)).get("error") ||
+          new URLSearchParams(location.search).get("error");
+        if (callbackError) {
+          showForgotPassword("This reset link is invalid or expired. Request a new link.");
+          return;
+        }
+        if (window.EB && window.EB.state.session) {
+          routeByDbRole(window.EB.state.role);
+        }
+      });
+      document.addEventListener("eb:password-recovery", showResetPassword);
+
+      async function handleGoogle() {
+        try {
+          await window.EB.signInWithGoogle();
+        } catch (err) {
+          const e = document.getElementById("err");
+          e.textContent = err.message || "Google sign-in failed.";
+          e.classList.add("show");
+        }
+      }
+      async function handleSignIn(e) {
+        e.preventDefault();
+        const button = document.getElementById("login-submit");
+        if (button.disabled) return;
+        const email = document.getElementById("email").value.trim();
+        const pass = document.getElementById("password").value;
+        const err = document.getElementById("err");
+        err.style.background = "rgba(127,29,29,.28)";
+        err.style.color = "#ffe4e6";
+        if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) || pass.length < 6) {
+          err.textContent = "Please enter a valid email and password (≥ 6 chars).";
+          err.classList.add("show");
+          return;
+        }
+        err.classList.remove("show");
+        button.disabled = true;
+        button.classList.add("is-loading");
+        button.setAttribute("aria-busy", "true");
+        button.querySelector(".signin-label").textContent = "Signing in...";
+        try {
+          await waitForEB();
+          await window.EB.signIn(email, pass);
+          const dbRole = window.EB.state.role;
+          routeByDbRole(dbRole);
+        } catch (ex) {
+          err.textContent = ex.message || "Sign in failed.";
+          err.classList.add("show");
+        } finally {
+          button.disabled = false;
+          button.classList.remove("is-loading");
+          button.setAttribute("aria-busy", "false");
+          button.querySelector(".signin-label").textContent = "Sign In";
+        }
+      }
+      async function handleRegister(e) {
+        e.preventDefault();
+        const name = document.getElementById("r_name").value.trim();
+        const email = document.getElementById("r_email").value.trim();
+        const phone = document.getElementById("r_phone").value.trim();
+        const zoneOrPos = document.getElementById("r_zone").value.trim();
+        const p1 = document.getElementById("r_password").value;
+        const p2 = document.getElementById("r_password2").value;
+        const err = document.getElementById("r_err");
+        if (
+          !name ||
+          !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) ||
+          !/^\d{11}$/.test(phone) ||
+          !zoneOrPos ||
+          p1.length < 6 ||
+          p1 !== p2
+        ) {
+          err.textContent =
+            p1 !== p2
+              ? "Passwords do not match."
+              : "Enter an 11-digit phone number and complete all required fields (password at least 6 characters).";
+          err.classList.add("show");
+          return;
+        }
+        err.classList.remove("show");
+        try {
+          await waitForEB();
+          await window.EB.signUp({
+            email,
+            password: p1,
+            full_name: name,
+            phone,
+            zone: zoneOrPos,
+          });
+          if (!window.EB.state.session) {
+            err.textContent = "Account created. Check your email to confirm, then sign in.";
+            err.style.background = "#dcfce7";
+            err.style.color = "#166534";
+            err.classList.add("show");
+            setTimeout(showLogin, 1200);
+            return;
+          }
+          routeByDbRole(window.EB.state.role);
+        } catch (ex) {
+          err.textContent = ex.message || "Registration failed.";
+          err.classList.add("show");
+        }
+      }
+    </script>
+  </body>
+</html>

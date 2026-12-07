@@ -1,0 +1,171 @@
+.invitation-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(280px, 380px);
+  gap: 24px;
+  align-items: start;
+  margin-top: 18px;
+}
+.invitation-layout #invite-form {
+  max-width: none;
+  margin: 0;
+}
+.invite-section {
+  border: 0;
+  border-bottom: 1px solid #dfebe3;
+  padding: 0 0 22px;
+  margin: 0 0 22px;
+  min-width: 0;
+}
+.invite-section legend,
+.invitation-review h4 {
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  color: #286448;
+  font-weight: 750;
+  margin-bottom: 14px;
+}
+.invite-fields {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+.invite-field-error {
+  display: block;
+  color: #a53627;
+  font-size: 12px;
+  line-height: 1.5;
+  margin-top: 5px;
+  min-height: 0;
+}
+.invite-field[aria-invalid="true"] {
+  border-color: #bc5c49;
+}
+.invitation-review {
+  padding: 22px;
+  border: 1px solid #d3e7da;
+  border-radius: 16px;
+  background: linear-gradient(145deg, #f7fcf9, #edf7f0);
+  min-width: 0;
+}
+.invitation-review h4 {
+  margin-top: 0;
+}
+.invitation-review dl,
+.invite-confirm dl,
+.invite-result dl {
+  display: grid;
+  grid-template-columns: minmax(95px, auto) minmax(0, 1fr);
+  gap: 10px 14px;
+  font-size: 14px;
+  line-height: 1.5;
+}
+.invitation-review dt,
+.invite-confirm dt,
+.invite-result dt {
+  color: #507063;
+}
+.invitation-review dd,
+.invite-confirm dd,
+.invite-result dd {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+.invite-helper {
+  font-size: 13px;
+  line-height: 1.6;
+  color: #507063;
+}
+.invite-access-list {
+  padding-left: 20px;
+  font-size: 14px;
+  line-height: 1.8;
+}
+.invite-confirm {
+  width: calc(100% - 32px);
+  max-width: 520px;
+  border: 1px solid #d7e8de;
+  border-radius: 18px;
+  padding: 26px;
+  color: #203c2a;
+  box-shadow: 0 15px 50px #14352630;
+}
+.invite-confirm::backdrop {
+  background: #132f2460;
+}
+.invite-confirm-actions,
+.invite-result-actions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 22px;
+}
+.invite-confirm-ack {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: 14px;
+  line-height: 1.5;
+}
+.invite-confirm-ack input {
+  margin-top: 4px;
+}
+.invite-result {
+  margin-top: 20px;
+  padding: 22px;
+  border: 1px solid #bedecb;
+  border-radius: 15px;
+  background: #f1faf4;
+}
+.invite-result[hidden],
+.invite-section[hidden],
+.invite-fields label[hidden],
+.invite-confirm-ack[hidden] {
+  display: none;
+}
+.invite-result-actions a {
+  text-decoration: none;
+}
+.invitation-unavailable {
+  margin-top: 20px;
+  font-size: 13px;
+  color: #577164;
+  line-height: 1.6;
+}
+.invite-confirm [role="alert"],
+#invite-request-error {
+  color: #a53627;
+  font-size: 14px;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+@media (max-width: 1000px) {
+  .invitation-layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+@media (max-width: 600px) {
+  .invite-fields {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .invitation-review,
+  .invite-result {
+    padding: 16px;
+  }
+  .invite-confirm {
+    padding: 20px;
+  }
+  .invite-confirm-actions button {
+    flex: 1;
+  }
+  .invitation-review dl,
+  .invite-confirm dl,
+  .invite-result dl {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 4px;
+  }
+  .invitation-review dd,
+  .invite-confirm dd,
+  .invite-result dd {
+    margin-bottom: 10px;
+  }
+}

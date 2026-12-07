@@ -1,0 +1,10 @@
+# Account roles
+
+- Residents register through `/signin.html`. Public signup assigns the `resident` role in the database, regardless of client metadata.
+- Collectors, officials, and admins use the same sign-in form. The database role routes them to `/collector.html`, `/official.html`, or `/admin.html`.
+- An existing admin invites a collector or official from the admin dashboard. The `admin-invite-user` Edge Function verifies the caller's Supabase session and admin role, sends the invitation, and assigns `collector` or `official`. For an existing account, the admin can use User accounts to change its role. The `admin_set_user_role` database function separately checks the caller's `admin` role. Officials and collectors cannot assign roles.
+- The admin dashboard shows live account counts, pending reports, unassigned routes, compliance items awaiting review, recent logs with actor names, invitations, and role changes. Admins can open the official portal for operational work; officials cannot open the admin dashboard.
+- Admins can disable a non-admin account from User accounts and enable it later. The saved role remains for restoration, but a disabled account is banned from new Supabase Auth sign-ins and its app data access is denied by RLS while older access tokens expire. The `admin-account-status` Edge Function performs the action; admins cannot disable themselves or another admin through this page.
+- The collector dashboard displays only schedules assigned to the signed-in collector. The migration also limits collector schedule reads at the database level.
+
+The hosted deployment state is not currently confirmed. Deploy pending migrations in order through `20260924190000_rename_staff_role_to_official.sql`, then deploy the current `admin-invite-user` and `admin-account-status` Edge Functions. Add the site's `/signin.html` URL to Supabase Auth redirect URLs for invitations. The existing trusted administrator must provision the first admin account. The repository includes both web interfaces and an Expo mobile application.

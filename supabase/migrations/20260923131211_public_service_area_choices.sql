@@ -1,0 +1,1 @@
+GRANT SELECT ON public.service_areas TO anon; DROP POLICY IF EXISTS service_areas_read ON public.service_areas; CREATE POLICY service_areas_read ON public.service_areas FOR SELECT TO anon, authenticated USING (active = true OR public.has_role((SELECT auth.uid()),'admin'));;
